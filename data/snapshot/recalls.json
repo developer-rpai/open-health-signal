@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "recall_number": "D-0187-2027",
+      "product_description": "Sumatriptan and Naproxen Sodium Tablets, 85mg/500mg, 9-count bottle, Rx only, Northstar Healthcase Holdings Ltd., NDC 16714-891-01.",
+      "reason": "Failed Dissolution Specifications: (OOS) results was observed for dissolution Test during the analysis performed at the 12month Stability",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "recalling_firm": "SUN PHARMACEUTICAL INDUSTRIES INC",
+      "report_date": "20261125",
+      "matched_term": "naproxen",
+      "drug_class": "nsaid",
+      "drug_class_label": "NSAID"
+    },
+    {
+      "recall_number": "D-0186-2027",
+      "product_description": "Sumatriptan and Naproxen Sodium Tablets, 85mg/500mg,9-count bottle,  Rx only, SUN PHARMA, NDC 47335-410-22.",
+      "reason": "Failed Dissolution Specifications: (OOS) results was observed for dissolution Test during the analysis performed at the 12month Stability",
+      "status": "Ongoing",
+      "classification": "Class II",
+      "recalling_firm": "SUN PHARMACEUTICAL INDUSTRIES INC",
+      "report_date": "20261125",
+      "matched_term": "naproxen",
+      "drug_class": "nsaid",
+      "drug_class_label": "NSAID"
+    },
+    {
+      "recall_number": "D-0112-2027",
+      "product_description": "Children's Motrin (Ibuprofen) Oral Suspension, 150 mg per 7.5 mL, Delivers: 7.5 mL, Conc: 20 mg/mL, Oral Syringes, Berry Flavor/Alcohol Free, Mfg By: MCNEIL, Pkg by: Safecor, Woburn, MA",
+      "reason": "Product Mixup; syringe filled with Atovaquone instead of Ibuprofen",
+      "status": "Ongoing",
+      "classification": "Class I",
+      "recalling_firm": "Safecor Health, LLC",
+      "report_date": "20260902",
+      "matched_term": "motrin",
+      "drug_class": "nsaid",
+      "drug_class_label": "NSAID"
+    },
+    {
       "recall_number": "D-0827-2026",
       "product_description": "Tyenne (tocilizumab-aazg) Injection, 400 mg/20 mL (20 mg/mL), 20 mL vial, Rx Only, Manufactured  by Fresenius Kabi USA, LLC,  Lake Zurich, Illinois, 60047, NDC 65219-594-20.",
       "reason": "Presence of particulate matter:An internal investigation at the firm found the product to contain glass particles.",

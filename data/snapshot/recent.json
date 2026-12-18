@@ -1,148 +1,196 @@
 {
   "publications": [
     {
-      "pmid": "42580209",
-      "title": "Rapid fecal lipidome profiling in inflammatory bowel disease: A novel approach for exploratory disease molecular characterization and therapeutic monitoring",
-      "journal": "J Pharm Biomed Anal",
+      "pmid": "43044511",
+      "title": "Inflammation-targeted delivery of dexamethasone via anti-inflammatory p-coumaric acid polymer nanocarrier for combined therapy of rheumatoid arthritis with high biosafety",
+      "journal": "Biomaterials",
+      "published": "2027 Apr",
+      "topic": "rheumatoid_arthritis",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43044511/"
+    },
+    {
+      "pmid": "43062002",
+      "title": "Anti-inflammatory effects of the injectable hydrogen-releasing material Mg2Si on rheumatoid foot",
+      "journal": "Med Gas Res",
+      "published": "2027 Mar-Apr 01",
+      "topic": "rheumatoid_arthritis",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43062002/"
+    },
+    {
+      "pmid": "42777453",
+      "title": "Upadacitinib and shikonin co-loaded nanodrug for rheumatoid arthritis therapy via attenuating inflammation and protecting cartilage",
+      "journal": "Biomaterials",
+      "published": "2027 Mar",
+      "topic": "rheumatoid_arthritis",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/42777453/"
+    },
+    {
+      "pmid": "42748790",
+      "title": "The miR-6538 in extracellular vesicles derived from lycorine-pretreated mesenchymal stem cells enhances therapeutic efficacy in rheumatoid arthritis",
+      "journal": "Biomaterials",
+      "published": "2027 Mar",
+      "topic": "rheumatoid_arthritis",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/42748790/"
+    },
+    {
+      "pmid": "43110065",
+      "title": "The water extract of Sarcandra glabra improves rheumatoid arthritis by suppressing synovial hyperplasia, inflammation and modulating the HIF-1 signaling pathway",
+      "journal": "J Ethnopharmacol",
+      "published": "2027 Feb 28",
+      "topic": "rheumatoid_arthritis",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43110065/"
+    },
+    {
+      "pmid": "43110062",
+      "title": "(-)-Asarinin alleviates experimental rheumatoid arthritis and modulates CaMKIIβ protein homeostasis and PI3K/AKT/mTOR signaling: A multi-omics study",
+      "journal": "J Ethnopharmacol",
+      "published": "2027 Feb 28",
+      "topic": "rheumatoid_arthritis",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43110062/"
+    },
+    {
+      "pmid": "42868784",
+      "title": "Integrative transcriptomic analysis and explainable machine learning reveal the potential mechanisms of acupuncture in Crohn's disease",
+      "journal": "Comput Biol Chem",
+      "published": "2027 Feb",
+      "topic": "crohns_disease",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/42868784/"
+    },
+    {
+      "pmid": "43160228",
+      "title": "A novel classification system for non-fistulising perianal Crohn's disease: a systematic review and modified nominal group technique expert consensus process",
+      "journal": "Lancet Gastroenterol Hepatol",
+      "published": "2027 Jan",
+      "topic": "crohns_disease",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43160228/"
+    },
+    {
+      "pmid": "43057417",
+      "title": "Itaconate alleviates intestinal inflammation and epithelial barrier disruption in Crohn's disease through S100a8/PI3K/AKT signaling pathway",
+      "journal": "Life Sci",
       "published": "2027 Jan 1",
       "topic": "crohns_disease",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42580209/"
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43057417/"
     },
     {
-      "pmid": "42424228",
-      "title": "Human gut flagellome profiling using FlaPro reveals TLR5-related phenotype-specific alterations in IBD",
-      "journal": "Gut Microbes",
-      "published": "2026 Dec 31",
+      "pmid": "42950525",
+      "title": "Prospective evaluation of an optimized low-dose CT enterography protocol for patients with Crohn's disease",
+      "journal": "Eur J Radiol",
+      "published": "2027 Jan",
       "topic": "crohns_disease",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42424228/"
+      "link": "https://pubmed.ncbi.nlm.nih.gov/42950525/"
     },
     {
-      "pmid": "42310970",
-      "title": "High thrombin activity associated with crohn's disease induces microbiota pathogenicity contributing to mucosal inflammation",
-      "journal": "Gut Microbes",
-      "published": "2026 Dec 31",
+      "pmid": "42906527",
+      "title": "Bidirectional associations between depression and inflammatory bowel disease in a nationwide Korean cohort",
+      "journal": "Psychiatry Res",
+      "published": "2027 Jan",
       "topic": "crohns_disease",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42310970/"
+      "link": "https://pubmed.ncbi.nlm.nih.gov/42906527/"
     },
     {
-      "pmid": "41688878",
-      "title": "Responses of intestinal organoids to infection by Mycobacterium avium resemble symptoms observed in Crohn's disease",
-      "journal": "Gut Microbes",
-      "published": "2026 Dec 31",
+      "pmid": "42860841",
+      "title": "Clinical Course and Predictors of Biologic Therapy, Hospitalisation and Surgery: A Five-Year Prospective Study in Newly Diagnosed Inflammatory Bowel Disease",
+      "journal": "Aliment Pharmacol Ther",
+      "published": "2027 Jan",
       "topic": "crohns_disease",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/41688878/"
+      "link": "https://pubmed.ncbi.nlm.nih.gov/42860841/"
     },
     {
-      "pmid": "41427586",
-      "title": "Miniature bioreactor arrays for modeling functional and structural dysbiosis in inflammatory bowel disease",
-      "journal": "Gut Microbes",
-      "published": "2026 Dec 31",
-      "topic": "crohns_disease",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/41427586/"
-    },
-    {
-      "pmid": "42727524",
-      "title": "Leveraging electronic health records for subtype-dependent directionality in depression and gastrointestinal disease: a retrospective cohort study",
-      "journal": "J Psychosom Res",
-      "published": "2026 Dec",
-      "topic": "crohns_disease",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42727524/"
-    },
-    {
-      "pmid": "42556455",
-      "title": "Integrated DIA proteomics of tissue and exudate reveals screening markers for early detection of ulcerative colitis and colorectal cancer",
-      "journal": "Clin Chim Acta",
-      "published": "2027 Feb 15",
-      "topic": "ulcerative_colitis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42556455/"
-    },
-    {
-      "pmid": "42486317",
-      "title": "Reduced fecal GP2 levels in ulcerative colitis associate with inflammatory activity and microbial composition",
-      "journal": "Clin Chim Acta",
-      "published": "2027 Feb 15",
-      "topic": "ulcerative_colitis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42486317/"
-    },
-    {
-      "pmid": "42700497",
-      "title": "Peroxynitrite-activated near-infrared fluorescence sensing platform for early non-invasive IBD diagnosis, herbal formula efficacy evaluation and anti-enteritis bioactive components screening",
+      "pmid": "42994316",
+      "title": "Ulcerative colitis imaging via a ratiometric fluorescent probe with large emission shift for SO(2) sensing",
       "journal": "Talanta",
-      "published": "2027 Feb 1",
+      "published": "2027 Apr 1",
       "topic": "ulcerative_colitis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42700497/"
+      "link": "https://pubmed.ncbi.nlm.nih.gov/42994316/"
     },
     {
-      "pmid": "42476206",
-      "title": "Callistephus A from Callistephus chinensis alleviates DSS-induced ulcerative colitis and gut-liver axis disruption by targeting the JAK2/STAT1 pathway and remodeling gut microbiota",
+      "pmid": "43153901",
+      "title": "Gut microbiota-mediated biosynthesis of 12-ketolithocholic acid alleviates ulcerative colitis through FXR-dependent ILC3 reprogramming during herbal intervention",
+      "journal": "Microbiol Res",
+      "published": "2027 Mar",
+      "topic": "ulcerative_colitis",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43153901/"
+    },
+    {
+      "pmid": "43078025",
+      "title": "Fucoidan-functionalized Prussian blue nanozymes loaded with baicalin for ulcerative colitis therapy via intracellular-extracellular ROS regulation",
+      "journal": "Biomater Adv",
+      "published": "2027 Mar",
+      "topic": "ulcerative_colitis",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43078025/"
+    },
+    {
+      "pmid": "43110069",
+      "title": "Therapeutic effects and mechanistic insights of Salvia miltiorrhiza-derived interventions in experimental ulcerative colitis: A systematic review and meta-analysis of animal studies",
       "journal": "J Ethnopharmacol",
-      "published": "2027 Jan 10",
+      "published": "2027 Feb 28",
       "topic": "ulcerative_colitis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42476206/"
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43110069/"
     },
     {
-      "pmid": "42425376",
-      "title": "Orientin alleviates ulcerative colitis by regulating ferroptosis and glycolysis via the ROS/HIF-1α/GLUT1 signaling axis",
+      "pmid": "43085601",
+      "title": "High-fat diet aggravates dampness-heat ulcerative colitis via palmitic acid-mediated trained immunity and the regulatory effect of Shaoyao Decoction",
       "journal": "J Ethnopharmacol",
-      "published": "2027 Jan 10",
+      "published": "2027 Feb 28",
       "topic": "ulcerative_colitis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42425376/"
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43085601/"
     },
     {
-      "pmid": "42401248",
-      "title": "Cortex Phellodendri total alkaloids ameliorate ulcerative colitis by restoring intestinal barrier integrity via modulation of the ER-mitochondria axis",
+      "pmid": "43067535",
+      "title": "Traditional Chinese medicine ameliorates ulcerative colitis through multi-target regulation of the NLRP3 inflammasome: A systematic review",
       "journal": "J Ethnopharmacol",
-      "published": "2027 Jan 10",
+      "published": "2027 Feb 28",
       "topic": "ulcerative_colitis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42401248/"
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43067535/"
     },
     {
-      "pmid": "42546583",
-      "title": "Inflammation-triggered nanodrug delivery microneedles targeting pathogenic COX2(+) endothelial cell-mediated glycocalyx degradation to ameliorate psoriasis",
+      "pmid": "43209053",
+      "title": "Clinical efficacy and tolerability of apremilast in Chinese patients with moderate plaque psoriasis: a prospective real-world study",
+      "journal": "J Dermatolog Treat",
+      "published": "2027 Dec",
+      "topic": "psoriasis",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43209053/"
+    },
+    {
+      "pmid": "42998477",
+      "title": "Local immunoregulatory therapy of psoriasiform dermatitis using IL-10-loaded chitosan-coated PLGA nanoparticles: Modulation of langerhans cell-associated immune homeostasis and molecular mechanisms",
+      "journal": "Biomater Adv",
+      "published": "2027 Mar",
+      "topic": "psoriasis",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/42998477/"
+    },
+    {
+      "pmid": "42994371",
+      "title": "Dual-layer silk fibroin microneedles with differential solubility for sequential methotrexate release: A topical treatment strategy for psoriasis",
+      "journal": "Biomater Adv",
+      "published": "2027 Mar",
+      "topic": "psoriasis",
+      "link": "https://pubmed.ncbi.nlm.nih.gov/42994371/"
+    },
+    {
+      "pmid": "42893685",
+      "title": "Microneedle-guided ultraviolet phototherapy with local calcipotriol delivery for enhanced psoriasis treatment",
       "journal": "Biomaterials",
-      "published": "2027 Feb",
+      "published": "2027 Mar",
       "topic": "psoriasis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42546583/"
+      "link": "https://pubmed.ncbi.nlm.nih.gov/42893685/"
     },
     {
-      "pmid": "42486458",
-      "title": "Xiegan Liangxue Jiedu Decoction ameliorates psychiatric comorbidities in psoriasis via regulation of sphingolipid metabolism",
-      "journal": "J Ethnopharmacol",
-      "published": "2027 Jan 10",
-      "topic": "psoriasis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42486458/"
-    },
-    {
-      "pmid": "42531968",
-      "title": "FTIR spectroscopy-based differentiation of seborrheic dermatitis and scalp psoriasis using clinically normal fingernails",
+      "pmid": "42925688",
+      "title": "Lightweight interpretable support vector machine SERS (LiSVM-SERS) learning framework for serological diagnosis of psoriatic arthritis and biomarker identification",
       "journal": "Spectrochim Acta A Mol Biomol Spectrosc",
-      "published": "2027 Jan 5",
+      "published": "2027 Feb 15",
       "topic": "psoriasis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42531968/"
+      "link": "https://pubmed.ncbi.nlm.nih.gov/42925688/"
     },
     {
-      "pmid": "42461117",
-      "title": "Gut-derived genistein from Parabacteroides distasonis alleviates psoriatic inflammation via CD200-mediated NF-κB inhibition in mice",
-      "journal": "Gut Microbes",
-      "published": "2026 Dec 31",
-      "topic": "psoriasis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42461117/"
-    },
-    {
-      "pmid": "41482938",
-      "title": "Long-term management of psoriasis recurrence via modulation of cutaneous microbiome: synergistic topical therapy with blue light and aptamer-functionalized curcumin formulation",
-      "journal": "Drug Deliv",
-      "published": "2026 Dec 31",
-      "topic": "psoriasis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/41482938/"
-    },
-    {
-      "pmid": "42379535",
-      "title": "Elucidating the therapeutic mechanism of Gomisin G from Guomin Gecoction for psoriasis treatment through targeting the PI3K-AKT/JAK3-STAT3 pathway",
+      "pmid": "42772617",
+      "title": "Standardized Curcuma longa-Cannabis sativa extract derived from a traditional Thai formulation for psoriasis: anti-inflammatory activity, keratinocyte modulation, and skin-targeted delivery",
       "journal": "J Ethnopharmacol",
-      "published": "2026 Dec 6",
+      "published": "2027 Feb 10",
       "topic": "psoriasis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42379535/"
+      "link": "https://pubmed.ncbi.nlm.nih.gov/42772617/"
     },
     {
       "pmid": "42468728",
@@ -153,328 +201,478 @@
       "link": "https://pubmed.ncbi.nlm.nih.gov/42468728/"
     },
     {
-      "pmid": "42834216",
-      "title": "AA in Rheumatoid Arthritis and Lupus",
-      "journal": "Rev Physiol Biochem Pharmacol",
-      "published": "2027",
+      "pmid": "42777434",
+      "title": "A lightweight dual-representation cross-attention framework for urinary FTIR classification of lupus nephritis and subtype discrimination",
+      "journal": "Spectrochim Acta A Mol Biomol Spectrosc",
+      "published": "2027 Feb 5",
       "topic": "lupus",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42834216/"
+      "link": "https://pubmed.ncbi.nlm.nih.gov/42777434/"
     },
     {
-      "pmid": "42747315",
-      "title": "Gut microbiota functional remodeling and butyrate depletion amplify anti-Ro/La antibody-driven type I interferon activation in neonatal lupus",
-      "journal": "Gut Microbes",
-      "published": "2026 Dec 31",
+      "pmid": "43045329",
+      "title": "Systemic Lupus and Other Autoimmune Disorders During Pregnancy",
+      "journal": "Rheum Dis Clin North Am",
+      "published": "2027 Feb",
       "topic": "lupus",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42747315/"
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43045329/"
     },
     {
-      "pmid": "42733187",
-      "title": "Reducing glucocorticoid burden in lupus with omega-3 fatty acids: docosahexaenoic acid augments prednisone efficacy in maintaining cyclophosphamide-induced remission of preclinical lupus nephritis",
-      "journal": "Autoimmunity",
-      "published": "2026 Dec 31",
+      "pmid": "43000102",
+      "title": "Auxiliary role of gut microbiota alterations in the pathogenesis of resiquimod-induced autoimmune disease",
+      "journal": "Immunol Lett",
+      "published": "2027 Feb",
       "topic": "lupus",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42733187/"
+      "link": "https://pubmed.ncbi.nlm.nih.gov/43000102/"
     },
     {
-      "pmid": "42691090",
-      "title": "The m6A reader IGF2BP2 promotes proinflammatory signaling in Lupus nephritis by recognizing STAT1 m6A modifications",
-      "journal": "Autoimmunity",
-      "published": "2026 Dec 31",
+      "pmid": "42892168",
+      "title": "Predictive and mechanistic evaluation of ODE-informed machine learning for systemic lupus erythematosus disease-activity stratification",
+      "journal": "Comput Biol Chem",
+      "published": "2027 Feb",
       "topic": "lupus",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42691090/"
+      "link": "https://pubmed.ncbi.nlm.nih.gov/42892168/"
     },
     {
-      "pmid": "42687341",
-      "title": "Androgen-associated remodeling of pulmonary NK cells and sex-biased susceptibility in lupus-associated diffuse alveolar hemorrhage",
-      "journal": "Autoimmunity",
-      "published": "2026 Dec 31",
+      "pmid": "42790599",
+      "title": "A severely affected MRL/Lpr mouse exhibits a divergent clinical-immune profile associated with profound metabolic alteration",
+      "journal": "Immunol Lett",
+      "published": "2027 Feb",
       "topic": "lupus",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42687341/"
-    },
-    {
-      "pmid": "42767510",
-      "title": "Long-term monitoring reveals immobility-defined sleep fragmentation and behavioural alterations in collagen-induced arthritis mouse model of both sexes",
-      "journal": "Behav Brain Res",
-      "published": "2027 Jan 5",
-      "topic": "rheumatoid_arthritis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42767510/"
-    },
-    {
-      "pmid": "42472488",
-      "title": "Biomimetic nanosystem rewires microRNA-mediated inflammatory circuits and disrupts ROS crosstalk for multifaceted rheumatoid arthritis therapy",
-      "journal": "Biomaterials",
-      "published": "2027 Jan",
-      "topic": "rheumatoid_arthritis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42472488/"
-    },
-    {
-      "pmid": "42413298",
-      "title": "A dual-response near-infrared fluorescent probe for hypochlorite and viscosity detection in ferroptosis and rheumatoid arthritis model",
-      "journal": "Talanta",
-      "published": "2027 Jan 1",
-      "topic": "rheumatoid_arthritis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42413298/"
-    },
-    {
-      "pmid": "42888947",
-      "title": "Targeted intestinal ROS scavenging alleviated rheumatoid arthritis by microbial metabolite kynurenic acid mediated Treg/Th17 balance through AhR pathway activation",
-      "journal": "Gut Microbes",
-      "published": "2026 Dec 31",
-      "topic": "rheumatoid_arthritis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42888947/"
-    },
-    {
-      "pmid": "42815948",
-      "title": "Temporal dynamics of systemic immune cell networks in C57BL/6 mice with collagen-induced arthritis",
-      "journal": "Autoimmunity",
-      "published": "2026 Dec 31",
-      "topic": "rheumatoid_arthritis",
-      "link": "https://pubmed.ncbi.nlm.nih.gov/42815948/"
+      "link": "https://pubmed.ncbi.nlm.nih.gov/42790599/"
     }
   ],
   "trials": [
     {
-      "nct_id": "NCT06293365",
-      "title": "Two-period Crossover Study to Demonstrate the Comparability of Pharmacokinetics of Subcutaneous Ianalumab Between 2mL Auto-injector/2mL PFS with1mL Pre-filled Syringe in Adult Participants With Autoimmune Disease",
+      "nct_id": "NCT05927688",
+      "title": "Assessment of Physician Consideration of ePRO's, From Patients With Gout, Rheumatoid Arthritis, Sjogren's Syndrome or Systemic Lupus, on the Frequency of Therapeutic Adjustments",
+      "status": "RECRUITING",
+      "phase": "",
+      "conditions": "Gout; Rheumatoid Arthritis; Sjogren's Syndrome; Systemic Lupus Erythematosus",
+      "start_date": "2023-07-18",
+      "last_update": "2026-12-18",
+      "topic": "rheumatoid_arthritis",
+      "link": "https://clinicaltrials.gov/study/NCT05927688",
+      "interventions": [
+        {
+          "type": "BEHAVIORAL",
+          "name": "Therapeutic management following access by the physician to his patient's ePROs"
+        }
+      ],
+      "sponsor": "University Hospital, Strasbourg, France"
+    },
+    {
+      "nct_id": "NCT06741969",
+      "title": "Nipocalimab in Moderate to Severe Sjogren's Disease",
       "status": "ACTIVE_NOT_RECRUITING",
-      "phase": "PHASE2",
-      "conditions": "Sjögrens Disease; Systemic Lupus Erythematosus; Rheumatoid Arthritis",
-      "start_date": "2024-07-02",
-      "last_update": "2026-10-14",
-      "topic": "rheumatoid_arthritis",
-      "link": "https://clinicaltrials.gov/study/NCT06293365"
-    },
-    {
-      "nct_id": "NCT07829497",
-      "title": "Pain Phenotyping of Rheumatic Diseases - An Observational Study",
-      "status": "NOT_YET_RECRUITING",
-      "phase": "",
-      "conditions": "Rheumatic Diseases; Lupus Erythematosus, Systemic; Lupus Vasculitis, Central Nervous System; Arthritis; Spondylarthritis; Ankylosing Spondylarthritis",
-      "start_date": "2026-10-19",
-      "last_update": "2026-10-14",
-      "topic": "rheumatoid_arthritis",
-      "link": "https://clinicaltrials.gov/study/NCT07829497"
-    },
-    {
-      "nct_id": "NCT07245992",
-      "title": "A Study of F8IL10 Intra-articular Treatment in Rheumatoid Arthritis",
-      "status": "RECRUITING",
-      "phase": "PHASE1",
-      "conditions": "Rheumatoid Arthritis (RA)",
-      "start_date": "2026-03-04",
-      "last_update": "2026-10-14",
-      "topic": "rheumatoid_arthritis",
-      "link": "https://clinicaltrials.gov/study/NCT07245992"
-    },
-    {
-      "nct_id": "NCT07873931",
-      "title": "A Study of BMS-986553 in Participants With Refractory Autoimmune Diseases",
-      "status": "NOT_YET_RECRUITING",
-      "phase": "PHASE1",
-      "conditions": "Systemic Lupus Erythematosus; Sjögren's Disease; Rheumatoid Arthritis; Idiopathic Inflammatory Myopathies; Systemic Sclerosis; Lupus Nephritis",
-      "start_date": "2026-10-30",
-      "last_update": "2026-10-14",
-      "topic": "rheumatoid_arthritis",
-      "link": "https://clinicaltrials.gov/study/NCT07873931"
-    },
-    {
-      "nct_id": "NCT07704580",
-      "title": "Phase 1b/2 Study of IV Sarilumab in Adult With RA",
-      "status": "RECRUITING",
-      "phase": "PHASE1, PHASE2",
-      "conditions": "Rheumatoid Arthritis",
-      "start_date": "2026-07-02",
-      "last_update": "2026-10-13",
-      "topic": "rheumatoid_arthritis",
-      "link": "https://clinicaltrials.gov/study/NCT07704580"
-    },
-    {
-      "nct_id": "NCT07607964",
-      "title": "A Study to Assess Adverse Events, How the Drug Moves Through the Body and Effectiveness of Intravenous Infusions and Subcutaneous Injections of ABBV-519 in Adult Participants With Systemic Lupus Erythematosus (SLE) or Rheumatoid Arthritis (RA)",
-      "status": "RECRUITING",
-      "phase": "PHASE1",
-      "conditions": "Systemic Lupus Erythematosus; Rheumatoid Arthritis",
-      "start_date": "2026-05-28",
-      "last_update": "2026-10-13",
-      "topic": "rheumatoid_arthritis",
-      "link": "https://clinicaltrials.gov/study/NCT07607964"
-    },
-    {
-      "nct_id": "NCT07621809",
-      "title": "Two Arm, Double-blind, Phase III Study Assessing Efficacy and Safety of Ianalumab Versus Placebo, in Participants With Sjögren's Disease With High Symptom Burden",
-      "status": "RECRUITING",
       "phase": "PHASE3",
-      "conditions": "Sjögren´s Disease",
-      "start_date": "2026-07-16",
-      "last_update": "2026-10-13",
+      "conditions": "Sjogrens Syndrome",
+      "start_date": "2024-12-04",
+      "last_update": "2026-12-18",
       "topic": "rheumatoid_arthritis",
-      "link": "https://clinicaltrials.gov/study/NCT07621809"
+      "link": "https://clinicaltrials.gov/study/NCT06741969",
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Nipocalimab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Standard of care treatment"
+        }
+      ],
+      "sponsor": "Janssen Research & Development, LLC"
     },
     {
-      "nct_id": "NCT01425892",
-      "title": "The Pathogenesis and Natural History of Sjogren's Disease",
-      "status": "RECRUITING",
-      "phase": "",
-      "conditions": "Sjogren's Syndrome; Salivary Gland; Pathogenesis",
-      "start_date": "2012-01-18",
-      "last_update": "2026-10-13",
-      "topic": "rheumatoid_arthritis",
-      "link": "https://clinicaltrials.gov/study/NCT01425892"
-    },
-    {
-      "nct_id": "NCT07619547",
-      "title": "Longitudinal Immunophenotyping of Patients With Inflammatory Bowel Disease",
-      "status": "RECRUITING",
-      "phase": "",
-      "conditions": "Inflammatory Bowel Disease; Crohn's Disease; Ulcerative Colitis",
-      "start_date": "2026-10-19",
-      "last_update": "2026-10-14",
-      "topic": "crohns_disease",
-      "link": "https://clinicaltrials.gov/study/NCT07619547"
-    },
-    {
-      "nct_id": "NCT07577843",
-      "title": "A Study of JNJ-78934804 in Participants With Moderately to Severely Active Crohn's Disease",
-      "status": "RECRUITING",
-      "phase": "PHASE3",
-      "conditions": "Crohn Disease",
-      "start_date": "2026-05-22",
-      "last_update": "2026-10-14",
-      "topic": "crohns_disease",
-      "link": "https://clinicaltrials.gov/study/NCT07577843"
-    },
-    {
-      "nct_id": "NCT07775352",
-      "title": "Intestinal Ultrasound Guided Management in Inflammatory Bowel Disease",
+      "nct_id": "NCT08001929",
+      "title": "Effectiveness of Pain Management Education in Individuals With Sjögren's Disease",
       "status": "RECRUITING",
       "phase": "NA",
-      "conditions": "Inflammatory Bowel Diseases; Crohn Disease; Colitis, Ulcerative",
-      "start_date": "2026-03-25",
-      "last_update": "2026-10-14",
-      "topic": "crohns_disease",
-      "link": "https://clinicaltrials.gov/study/NCT07775352"
+      "conditions": "Sjogren Syndrome; Pain Management",
+      "start_date": "2026-11-30",
+      "last_update": "2026-12-18",
+      "topic": "rheumatoid_arthritis",
+      "link": "https://clinicaltrials.gov/study/NCT08001929",
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Education"
+        }
+      ],
+      "sponsor": "Kahramanmaras Sutcu Imam University"
     },
     {
-      "nct_id": "NCT06581328",
-      "title": "A Study of Vedolizumab in Adults With Ulcerative Colitis (UC) or Crohn's Disease (CD) in the Community Setting",
-      "status": "RECRUITING",
-      "phase": "PHASE4",
-      "conditions": "Ulcerative Colitis; Crohn's Disease",
-      "start_date": "2025-03-27",
-      "last_update": "2026-10-14",
-      "topic": "crohns_disease",
-      "link": "https://clinicaltrials.gov/study/NCT06581328"
-    },
-    {
-      "nct_id": "NCT07828886",
-      "title": "Immune Aging and Advanced Therapy Outcomes in Older Adults With IBD",
-      "status": "NOT_YET_RECRUITING",
-      "phase": "",
-      "conditions": "Inflammatory Bowel Disease (Crohn&#39;s Disease and Ulcerative Colitis); Frailty; Immunosenescence",
-      "start_date": "2026-10-12",
-      "last_update": "2026-10-13",
-      "topic": "crohns_disease",
-      "link": "https://clinicaltrials.gov/study/NCT07828886"
-    },
-    {
-      "nct_id": "NCT07871383",
-      "title": "Effect of Intestinal Carriage of *Pilosibacter Rotomagensis* on Intestinal Inflammatory Activity",
-      "status": "NOT_YET_RECRUITING",
-      "phase": "",
-      "conditions": "Crohn's Diseases",
-      "start_date": "2026-10-01",
-      "last_update": "2026-10-13",
-      "topic": "crohns_disease",
-      "link": "https://clinicaltrials.gov/study/NCT07871383"
-    },
-    {
-      "nct_id": "NCT06430801",
-      "title": "A Study to Evaluate the Efficacy and Safety of Tulisokibart (MK-7240) in Participants With Moderate to Severe Crohn's Disease (MK-7240-008)",
-      "status": "RECRUITING",
-      "phase": "PHASE3",
-      "conditions": "Crohn's Disease",
-      "start_date": "2024-06-05",
-      "last_update": "2026-10-13",
-      "topic": "crohns_disease",
-      "link": "https://clinicaltrials.gov/study/NCT06430801"
-    },
-    {
-      "nct_id": "NCT05299931",
-      "title": "An Open-Label Extension and Long-term Efficacy and Safety Monitoring Study of Patients With Crohn's Disease Previously Included in the Loss of RESponse to Ustekinumab Treated by Dose Escalation Study",
-      "status": "COMPLETED",
-      "phase": "PHASE3",
-      "conditions": "Crohn Disease",
-      "start_date": "2021-09-10",
-      "last_update": "2026-10-13",
-      "topic": "crohns_disease",
-      "link": "https://clinicaltrials.gov/study/NCT05299931"
-    },
-    {
-      "nct_id": "NCT07619547",
-      "title": "Longitudinal Immunophenotyping of Patients With Inflammatory Bowel Disease",
-      "status": "RECRUITING",
-      "phase": "",
-      "conditions": "Inflammatory Bowel Disease; Crohn's Disease; Ulcerative Colitis",
-      "start_date": "2026-10-19",
-      "last_update": "2026-10-14",
-      "topic": "ulcerative_colitis",
-      "link": "https://clinicaltrials.gov/study/NCT07619547"
-    },
-    {
-      "nct_id": "NCT07775352",
-      "title": "Intestinal Ultrasound Guided Management in Inflammatory Bowel Disease",
-      "status": "RECRUITING",
-      "phase": "NA",
-      "conditions": "Inflammatory Bowel Diseases; Crohn Disease; Colitis, Ulcerative",
-      "start_date": "2026-03-25",
-      "last_update": "2026-10-14",
-      "topic": "ulcerative_colitis",
-      "link": "https://clinicaltrials.gov/study/NCT07775352"
-    },
-    {
-      "nct_id": "NCT06581328",
-      "title": "A Study of Vedolizumab in Adults With Ulcerative Colitis (UC) or Crohn's Disease (CD) in the Community Setting",
-      "status": "RECRUITING",
-      "phase": "PHASE4",
-      "conditions": "Ulcerative Colitis; Crohn's Disease",
-      "start_date": "2025-03-27",
-      "last_update": "2026-10-14",
-      "topic": "ulcerative_colitis",
-      "link": "https://clinicaltrials.gov/study/NCT06581328"
-    },
-    {
-      "nct_id": "NCT05988528",
-      "title": "Clinical Study to Evaluate the Possible Efficacy of Nifuroxazide in Patient With Ulcerative Colitis",
-      "status": "COMPLETED",
-      "phase": "PHASE2, PHASE3",
-      "conditions": "Inflammatory Bowel Diseases",
-      "start_date": "2023-08-20",
-      "last_update": "2026-10-13",
-      "topic": "ulcerative_colitis",
-      "link": "https://clinicaltrials.gov/study/NCT05988528"
-    },
-    {
-      "nct_id": "NCT05781698",
-      "title": "Repurposing Fenofibrate in Modulating AMPK/NLRP3 Inflammasome in Patients With Ulcerative Colitis",
+      "nct_id": "NCT04968912",
+      "title": "A Study of Nipocalimab in Adults With Primary Sjogren's Syndrome (pSS)",
       "status": "COMPLETED",
       "phase": "PHASE2",
-      "conditions": "Inflammatory Bowel Diseases",
-      "start_date": "2023-03-20",
-      "last_update": "2026-10-13",
-      "topic": "ulcerative_colitis",
-      "link": "https://clinicaltrials.gov/study/NCT05781698"
+      "conditions": "Sjogren's Syndrome",
+      "start_date": "2021-09-21",
+      "last_update": "2026-12-18",
+      "topic": "rheumatoid_arthritis",
+      "link": "https://clinicaltrials.gov/study/NCT04968912",
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Nipocalimab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Standard of Care Treatment"
+        }
+      ],
+      "sponsor": "Janssen Research & Development, LLC"
     },
     {
-      "nct_id": "NCT07828886",
-      "title": "Immune Aging and Advanced Therapy Outcomes in Older Adults With IBD",
+      "nct_id": "NCT08002540",
+      "title": "Treating Periodontal Disease in Rheumatoid Arthritis Patients: a One-year Follow-up Study",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phase": "NA",
+      "conditions": "Rheumatoid Arthritis (RA); Periodontitis",
+      "start_date": "2024-04-04",
+      "last_update": "2026-12-18",
+      "topic": "rheumatoid_arthritis",
+      "link": "https://clinicaltrials.gov/study/NCT08002540",
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Intensive periodontal treatment"
+        }
+      ],
+      "sponsor": "University of Copenhagen"
+    },
+    {
+      "nct_id": "NCT06631638",
+      "title": "EMPHASYS Cup Positioning in THA With Non-Invasive Navigation (Velys Hip Navigation (VHN))",
+      "status": "RECRUITING",
+      "phase": "NA",
+      "conditions": "Osteoarthritis; Traumatic Arthritis; Rheumatoid Arthritis; Congential Hip Dysplasia; Avascular Necrosis of the Femoral Head; Certain Cases of Ankylosis",
+      "start_date": "2025-10-24",
+      "last_update": "2026-12-18",
+      "topic": "rheumatoid_arthritis",
+      "link": "https://clinicaltrials.gov/study/NCT06631638",
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "EMPHASYS Cup with VHN"
+        }
+      ],
+      "sponsor": "DePuy Orthopaedics"
+    },
+    {
+      "nct_id": "NCT07825233",
+      "title": "Pix-Risk: Early Detection of Rheumatoid Arthritis Via the DETECTRA Platform",
+      "status": "NOT_YET_RECRUITING",
+      "phase": "NA",
+      "conditions": "Rheumatoid Arthritis (RA",
+      "start_date": "2026-12-28",
+      "last_update": "2026-12-18",
+      "topic": "rheumatoid_arthritis",
+      "link": "https://clinicaltrials.gov/study/NCT07825233",
+      "interventions": [
+        {
+          "type": "DEVICE",
+          "name": "DETECTRA"
+        },
+        {
+          "type": "OTHER",
+          "name": "Standard of Care (SOC)"
+        }
+      ],
+      "sponsor": "Centre Hospitalier Universitaire Vaudois"
+    },
+    {
+      "nct_id": "NCT07999914",
+      "title": "A Study of JNJ-95462978 in Participants With Difficult-to-Treat Rheumatoid Arthritis",
+      "status": "NOT_YET_RECRUITING",
+      "phase": "PHASE1",
+      "conditions": "Arthritis, Rheumatoid",
+      "start_date": "2026-12-22",
+      "last_update": "2026-12-18",
+      "topic": "rheumatoid_arthritis",
+      "link": "https://clinicaltrials.gov/study/NCT07999914",
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "JNJ-95462978"
+        }
+      ],
+      "sponsor": "Janssen Research & Development, LLC"
+    },
+    {
+      "nct_id": "NCT07541261",
+      "title": "A Real-World Study of Guselkumab in Ulcerative Colitis and Crohn's Disease in Saudi Arabia",
+      "status": "RECRUITING",
+      "phase": "",
+      "conditions": "Colitis; Ulcerative; Crohn Disease",
+      "start_date": "2026-05-12",
+      "last_update": "2026-12-18",
+      "topic": "crohns_disease",
+      "link": "https://clinicaltrials.gov/study/NCT07541261",
+      "interventions": [],
+      "sponsor": "Janssen Research & Development, LLC"
+    },
+    {
+      "nct_id": "NCT06663332",
+      "title": "A Long-term Extension (LTE) Study of Guselkumab in Pediatric Participants",
+      "status": "RECRUITING",
+      "phase": "PHASE3",
+      "conditions": "Crohns Disease; Colitis, Ulcerative; Arthritis, Psoriatic; Arthritis, Juvenile",
+      "start_date": "2024-10-29",
+      "last_update": "2026-12-18",
+      "topic": "crohns_disease",
+      "link": "https://clinicaltrials.gov/study/NCT06663332",
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Guselkumab"
+        }
+      ],
+      "sponsor": "Janssen Research & Development, LLC"
+    },
+    {
+      "nct_id": "NCT07654751",
+      "title": "A Remotely Conducted Study to Assess Concentration of TREMFYA in Breast Milk of Lactating Women Who Are Receiving TREMFYA Therapeutically",
+      "status": "RECRUITING",
+      "phase": "PHASE4",
+      "conditions": "Psoriasis; Colitis, Ulcerative; Crohn Disease; Arthritis, Psoriatic",
+      "start_date": "2026-08-07",
+      "last_update": "2026-12-18",
+      "topic": "crohns_disease",
+      "link": "https://clinicaltrials.gov/study/NCT07654751",
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Breast Milk Sample Collection"
+        },
+        {
+          "type": "DRUG",
+          "name": "Guselkumab"
+        }
+      ],
+      "sponsor": "Janssen Research & Development, LLC"
+    },
+    {
+      "nct_id": "NCT07982325",
+      "title": "A Study of Guselkumab in Participants With Crohn's Disease and Ulcerative Colitis in Korea",
+      "status": "RECRUITING",
+      "phase": "",
+      "conditions": "Crohn Disease; Ulcerative Colitis",
+      "start_date": "2026-11-25",
+      "last_update": "2026-12-18",
+      "topic": "crohns_disease",
+      "link": "https://clinicaltrials.gov/study/NCT07982325",
+      "interventions": [],
+      "sponsor": "Janssen Korea, Ltd., Korea"
+    },
+    {
+      "nct_id": "NCT06819891",
+      "title": "A Study to Assess the Efficacy and Safety of Induction Therapy With Afimkibart (RO7790121) in Participants With Moderately to Severely Active Crohn's Disease",
+      "status": "RECRUITING",
+      "phase": "PHASE3",
+      "conditions": "Moderately to Severely Active Crohns Disease",
+      "start_date": "2025-05-12",
+      "last_update": "2026-12-18",
+      "topic": "crohns_disease",
+      "link": "https://clinicaltrials.gov/study/NCT06819891",
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Afimkibart"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "sponsor": "Hoffmann-La Roche"
+    },
+    {
+      "nct_id": "NCT04372108",
+      "title": "A Study to Assess the Long-Term Safety of Ustekinumab Versus Other Biologics in Patients With Crohn's Disease and Ulcerative Colitis",
+      "status": "RECRUITING",
+      "phase": "",
+      "conditions": "Crohn Disease; Colitis, Ulcerative",
+      "start_date": "2021-06-24",
+      "last_update": "2026-12-18",
+      "topic": "crohns_disease",
+      "link": "https://clinicaltrials.gov/study/NCT04372108",
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Ustekinumab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Other Biologic Therapies"
+        }
+      ],
+      "sponsor": "Janssen Scientific Affairs, LLC"
+    },
+    {
+      "nct_id": "NCT08003697",
+      "title": "Colorectal Cancer Screening Use and Modalities in Adults Aged 50-74 Years With Crohn's Disease Without Colonic Involvement or With Ulcerative Proctitis",
       "status": "NOT_YET_RECRUITING",
       "phase": "",
-      "conditions": "Inflammatory Bowel Disease (Crohn&#39;s Disease and Ulcerative Colitis); Frailty; Immunosenescence",
-      "start_date": "2026-10-12",
-      "last_update": "2026-10-13",
+      "conditions": "Ulcerative Colitis (UC); Crohn's Disease of Terminal Ileum; Colorectal Cancer; Screening Strategy; IBD (Inflammatory Bowel Disease)",
+      "start_date": "2026-12-22",
+      "last_update": "2026-12-18",
+      "topic": "crohns_disease",
+      "link": "https://clinicaltrials.gov/study/NCT08003697",
+      "interventions": [],
+      "sponsor": "Central Hospital, Nancy, France"
+    },
+    {
+      "nct_id": "NCT06794944",
+      "title": "Use of Fidaxomicin Compared to Vancomycin for Decolonization of C. Difficile in Patients With Inflammatory Bowel Disease",
+      "status": "NOT_YET_RECRUITING",
+      "phase": "PHASE4",
+      "conditions": "Inflammatory Bowel Disease (IBD); Clostridioides Difficile Infection",
+      "start_date": "2027-07",
+      "last_update": "2026-12-18",
+      "topic": "crohns_disease",
+      "link": "https://clinicaltrials.gov/study/NCT06794944",
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Vancomycin (POC)"
+        },
+        {
+          "type": "DRUG",
+          "name": "Fidaxomicin"
+        }
+      ],
+      "sponsor": "Brigham and Women's Hospital"
+    },
+    {
+      "nct_id": "NCT07196748",
+      "title": "A Protocol of Icotrokinra Therapy in Adult and Adolescent Participants With Moderately to Severely Active Ulcerative Colitis",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phase": "PHASE3",
+      "conditions": "Colitis, Ulcerative",
+      "start_date": "2025-10-01",
+      "last_update": "2026-12-18",
       "topic": "ulcerative_colitis",
-      "link": "https://clinicaltrials.gov/study/NCT07828886"
+      "link": "https://clinicaltrials.gov/study/NCT07196748",
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Icotrokinra"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "sponsor": "Janssen Research & Development, LLC"
+    },
+    {
+      "nct_id": "NCT07541261",
+      "title": "A Real-World Study of Guselkumab in Ulcerative Colitis and Crohn's Disease in Saudi Arabia",
+      "status": "RECRUITING",
+      "phase": "",
+      "conditions": "Colitis; Ulcerative; Crohn Disease",
+      "start_date": "2026-05-12",
+      "last_update": "2026-12-18",
+      "topic": "ulcerative_colitis",
+      "link": "https://clinicaltrials.gov/study/NCT07541261",
+      "interventions": [],
+      "sponsor": "Janssen Research & Development, LLC"
+    },
+    {
+      "nct_id": "NCT06663332",
+      "title": "A Long-term Extension (LTE) Study of Guselkumab in Pediatric Participants",
+      "status": "RECRUITING",
+      "phase": "PHASE3",
+      "conditions": "Crohns Disease; Colitis, Ulcerative; Arthritis, Psoriatic; Arthritis, Juvenile",
+      "start_date": "2024-10-29",
+      "last_update": "2026-12-18",
+      "topic": "ulcerative_colitis",
+      "link": "https://clinicaltrials.gov/study/NCT06663332",
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Guselkumab"
+        }
+      ],
+      "sponsor": "Janssen Research & Development, LLC"
+    },
+    {
+      "nct_id": "NCT07654751",
+      "title": "A Remotely Conducted Study to Assess Concentration of TREMFYA in Breast Milk of Lactating Women Who Are Receiving TREMFYA Therapeutically",
+      "status": "RECRUITING",
+      "phase": "PHASE4",
+      "conditions": "Psoriasis; Colitis, Ulcerative; Crohn Disease; Arthritis, Psoriatic",
+      "start_date": "2026-08-07",
+      "last_update": "2026-12-18",
+      "topic": "ulcerative_colitis",
+      "link": "https://clinicaltrials.gov/study/NCT07654751",
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Breast Milk Sample Collection"
+        },
+        {
+          "type": "DRUG",
+          "name": "Guselkumab"
+        }
+      ],
+      "sponsor": "Janssen Research & Development, LLC"
+    },
+    {
+      "nct_id": "NCT02808780",
+      "title": "An Observational Prospective Long-term Exposure Registry of Adult Patients With Moderate-to-Severe Ulcerative Colitis",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phase": "",
+      "conditions": "Ulcerative Colitis",
+      "start_date": "2016-12-16",
+      "last_update": "2026-12-18",
+      "topic": "ulcerative_colitis",
+      "link": "https://clinicaltrials.gov/study/NCT02808780",
+      "interventions": [],
+      "sponsor": "Janssen Biotech, Inc."
+    },
+    {
+      "nct_id": "NCT07982325",
+      "title": "A Study of Guselkumab in Participants With Crohn's Disease and Ulcerative Colitis in Korea",
+      "status": "RECRUITING",
+      "phase": "",
+      "conditions": "Crohn Disease; Ulcerative Colitis",
+      "start_date": "2026-11-25",
+      "last_update": "2026-12-18",
+      "topic": "ulcerative_colitis",
+      "link": "https://clinicaltrials.gov/study/NCT07982325",
+      "interventions": [],
+      "sponsor": "Janssen Korea, Ltd., Korea"
+    },
+    {
+      "nct_id": "NCT04372108",
+      "title": "A Study to Assess the Long-Term Safety of Ustekinumab Versus Other Biologics in Patients With Crohn's Disease and Ulcerative Colitis",
+      "status": "RECRUITING",
+      "phase": "",
+      "conditions": "Crohn Disease; Colitis, Ulcerative",
+      "start_date": "2021-06-24",
+      "last_update": "2026-12-18",
+      "topic": "ulcerative_colitis",
+      "link": "https://clinicaltrials.gov/study/NCT04372108",
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Ustekinumab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Other Biologic Therapies"
+        }
+      ],
+      "sponsor": "Janssen Scientific Affairs, LLC"
     },
     {
       "nct_id": "NCT07577856",
@@ -483,196 +681,341 @@
       "phase": "PHASE3",
       "conditions": "Colitis, Ulcerative",
       "start_date": "2026-05-23",
-      "last_update": "2026-10-13",
+      "last_update": "2026-12-18",
       "topic": "ulcerative_colitis",
-      "link": "https://clinicaltrials.gov/study/NCT07577856"
+      "link": "https://clinicaltrials.gov/study/NCT07577856",
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "JNJ-78934804"
+        },
+        {
+          "type": "DRUG",
+          "name": "Guselkumab"
+        }
+      ],
+      "sponsor": "Janssen Research & Development, LLC"
     },
     {
-      "nct_id": "NCT06026449",
-      "title": "Gluten-free Diet in PSC and IBD",
-      "status": "COMPLETED",
-      "phase": "NA",
-      "conditions": "Primary Sclerosing Cholangitis; Ulcerative Colitis; Biliary Tract Diseases; Biliary Disease Tract; Intestinal Disease",
-      "start_date": "2023-01-01",
-      "last_update": "2026-10-13",
-      "topic": "ulcerative_colitis",
-      "link": "https://clinicaltrials.gov/study/NCT06026449"
-    },
-    {
-      "nct_id": "NCT06671483",
-      "title": "A Study of Zasocitinib in Adults With Psoriatic Arthritis Who Have Not Taken Biologic Medicines",
+      "nct_id": "NCT06663332",
+      "title": "A Long-term Extension (LTE) Study of Guselkumab in Pediatric Participants",
       "status": "RECRUITING",
       "phase": "PHASE3",
-      "conditions": "Psoriatic Arthritis",
-      "start_date": "2025-03-03",
-      "last_update": "2026-10-14",
+      "conditions": "Crohns Disease; Colitis, Ulcerative; Arthritis, Psoriatic; Arthritis, Juvenile",
+      "start_date": "2024-10-29",
+      "last_update": "2026-12-18",
       "topic": "psoriasis",
-      "link": "https://clinicaltrials.gov/study/NCT06671483"
+      "link": "https://clinicaltrials.gov/study/NCT06663332",
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Guselkumab"
+        }
+      ],
+      "sponsor": "Janssen Research & Development, LLC"
     },
     {
-      "nct_id": "NCT06671496",
-      "title": "A Study of Zasocitinib in Adults With Psoriatic Arthritis Who Have or Have Not Been Treated With Biologic Medicines",
+      "nct_id": "NCT07532226",
+      "title": "A Study of Guselkumab Treatment Persistence in Psoriatic Arthritis Participants",
+      "status": "RECRUITING",
+      "phase": "",
+      "conditions": "Arthritis, Psoriatic",
+      "start_date": "2026-04-17",
+      "last_update": "2026-12-18",
+      "topic": "psoriasis",
+      "link": "https://clinicaltrials.gov/study/NCT07532226",
+      "interventions": [],
+      "sponsor": "Janssen-Cilag Ltd."
+    },
+    {
+      "nct_id": "NCT07654751",
+      "title": "A Remotely Conducted Study to Assess Concentration of TREMFYA in Breast Milk of Lactating Women Who Are Receiving TREMFYA Therapeutically",
+      "status": "RECRUITING",
+      "phase": "PHASE4",
+      "conditions": "Psoriasis; Colitis, Ulcerative; Crohn Disease; Arthritis, Psoriatic",
+      "start_date": "2026-08-07",
+      "last_update": "2026-12-18",
+      "topic": "psoriasis",
+      "link": "https://clinicaltrials.gov/study/NCT07654751",
+      "interventions": [
+        {
+          "type": "PROCEDURE",
+          "name": "Breast Milk Sample Collection"
+        },
+        {
+          "type": "DRUG",
+          "name": "Guselkumab"
+        }
+      ],
+      "sponsor": "Janssen Research & Development, LLC"
+    },
+    {
+      "nct_id": "NCT04882098",
+      "title": "A Study of Guselkumab in Participants With Active Psoriatic Arthritis",
       "status": "ACTIVE_NOT_RECRUITING",
       "phase": "PHASE3",
-      "conditions": "Psoriatic Arthritis",
-      "start_date": "2025-03-10",
-      "last_update": "2026-10-14",
+      "conditions": "Arthritis, Psoriatic",
+      "start_date": "2021-06-17",
+      "last_update": "2026-12-18",
       "topic": "psoriasis",
-      "link": "https://clinicaltrials.gov/study/NCT06671496"
+      "link": "https://clinicaltrials.gov/study/NCT04882098",
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Guselkumab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "sponsor": "Janssen Research & Development, LLC"
     },
     {
-      "nct_id": "NCT05938361",
-      "title": "Efficacy of Tildrakizumab in Difficult-to-treat Areas in Psoriasis",
-      "status": "COMPLETED",
+      "nct_id": "NCT04929210",
+      "title": "A Study of Guselkumab Administered Subcutaneously in Bio-naive Participants With Active Psoriatic Arthritis Axial Disease",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phase": "PHASE4",
+      "conditions": "Arthritis, Psoriatic",
+      "start_date": "2021-08-30",
+      "last_update": "2026-12-18",
+      "topic": "psoriasis",
+      "link": "https://clinicaltrials.gov/study/NCT04929210",
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Guselkumab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "sponsor": "Janssen Research & Development, LLC"
+    },
+    {
+      "nct_id": "NCT06878404",
+      "title": "A Study to Evaluate the Efficacy and Safety of JNJ-77242113 (Icotrokinra) in Biologic-naïve Participants With Active Psoriatic Arthritis",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phase": "PHASE3",
+      "conditions": "Arthritis, Psoriatic",
+      "start_date": "2025-02-21",
+      "last_update": "2026-12-18",
+      "topic": "psoriasis",
+      "link": "https://clinicaltrials.gov/study/NCT06878404",
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Icotrokinra"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Active reference comparator"
+        }
+      ],
+      "sponsor": "Janssen Research & Development, LLC"
+    },
+    {
+      "nct_id": "NCT07582783",
+      "title": "A Study of Persistence to Guselkumab Treatment in Participants With Moderate-to-Severe Plaque Psoriasis in Romania",
+      "status": "RECRUITING",
       "phase": "",
-      "conditions": "Psoriasis Palmaris; Psoriasis Genital; Psoriasis of Scalp; Psoriasis Plantaris; Psoriasis Nail",
-      "start_date": "2023-06-01",
-      "last_update": "2026-10-14",
-      "topic": "psoriasis",
-      "link": "https://clinicaltrials.gov/study/NCT05938361"
-    },
-    {
-      "nct_id": "NCT07792928",
-      "title": "A Study of HCXT-2001 Tablets and HCXT-2001 Tablets(A) in Healthy Adults",
-      "status": "NOT_YET_RECRUITING",
-      "phase": "PHASE1",
       "conditions": "Psoriasis",
-      "start_date": "2026-10-14",
-      "last_update": "2026-10-13",
+      "start_date": "2026-05-15",
+      "last_update": "2026-12-18",
       "topic": "psoriasis",
-      "link": "https://clinicaltrials.gov/study/NCT07792928"
+      "link": "https://clinicaltrials.gov/study/NCT07582783",
+      "interventions": [],
+      "sponsor": "Janssen Research & Development, LLC"
     },
     {
-      "nct_id": "NCT07871721",
-      "title": "A Study of Zasocitinib in Adults With Psoriatic Arthritis (LATITUDE PsA NeXt)",
+      "nct_id": "NCT07220824",
+      "title": "A Study of Guselkumab in Participants With Psoriatic Arthritis (PsA) in a Real-World Setting",
+      "status": "RECRUITING",
+      "phase": "",
+      "conditions": "Arthritis, Psoriatic",
+      "start_date": "2025-12-04",
+      "last_update": "2026-12-18",
+      "topic": "psoriasis",
+      "link": "https://clinicaltrials.gov/study/NCT07220824",
+      "interventions": [],
+      "sponsor": "Janssen Research & Development, LLC"
+    },
+    {
+      "nct_id": "NCT05927688",
+      "title": "Assessment of Physician Consideration of ePRO's, From Patients With Gout, Rheumatoid Arthritis, Sjogren's Syndrome or Systemic Lupus, on the Frequency of Therapeutic Adjustments",
+      "status": "RECRUITING",
+      "phase": "",
+      "conditions": "Gout; Rheumatoid Arthritis; Sjogren's Syndrome; Systemic Lupus Erythematosus",
+      "start_date": "2023-07-18",
+      "last_update": "2026-12-18",
+      "topic": "lupus",
+      "link": "https://clinicaltrials.gov/study/NCT05927688",
+      "interventions": [
+        {
+          "type": "BEHAVIORAL",
+          "name": "Therapeutic management following access by the physician to his patient's ePROs"
+        }
+      ],
+      "sponsor": "University Hospital, Strasbourg, France"
+    },
+    {
+      "nct_id": "NCT08003983",
+      "title": "A Study to Evaluate Efficacy of LY3985297 in Systemic Lupus Erythematosus With Active Skin Manifestations",
       "status": "NOT_YET_RECRUITING",
-      "phase": "PHASE3",
-      "conditions": "Psoriatic Arthritis",
-      "start_date": "2027-01-11",
-      "last_update": "2026-10-13",
-      "topic": "psoriasis",
-      "link": "https://clinicaltrials.gov/study/NCT07871721"
+      "phase": "PHASE2",
+      "conditions": "Systemic Lupus Erythematosus; Cutaneous Lupus Erythematosus",
+      "start_date": "2026-12",
+      "last_update": "2026-12-18",
+      "topic": "lupus",
+      "link": "https://clinicaltrials.gov/study/NCT08003983",
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "LY3985297"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        }
+      ],
+      "sponsor": "Eli Lilly and Company"
     },
     {
-      "nct_id": "NCT07858591",
-      "title": "Retinal Capillary Vessel Density and Foveal Avascular Zone Size in Patients With Psoriatic Arthritis: A Case-Control Study.",
+      "nct_id": "NCT06527872",
+      "title": "Study to Assess Real-world Effectiveness of Belimumab for Treatment of Adults With LN",
       "status": "RECRUITING",
       "phase": "",
-      "conditions": "Arthritic Psoriasis; Psoriasis (PsO); Retinal Vessels",
-      "start_date": "2026-09-01",
-      "last_update": "2026-10-13",
-      "topic": "psoriasis",
-      "link": "https://clinicaltrials.gov/study/NCT07858591"
-    },
-    {
-      "nct_id": "NCT07780929",
-      "title": "A Prospective, Interventional, Exploratory Study Evaluating the Efficacy of Small-Molecule Compound XJH05 Ointment in the Treatment of Plaque Psoriasis",
-      "status": "RECRUITING",
-      "phase": "NA",
-      "conditions": "Psoriasis; Psoriasis (PsO)",
-      "start_date": "2025-11-17",
-      "last_update": "2026-10-13",
-      "topic": "psoriasis",
-      "link": "https://clinicaltrials.gov/study/NCT07780929"
-    },
-    {
-      "nct_id": "NCT07116967",
-      "title": "Long-Term Safety Study of Deucravacitinib Versus Ustekinumab in Participants With Psoriasis (PRAGMATYK)",
-      "status": "RECRUITING",
-      "phase": "PHASE3",
-      "conditions": "Plaque Psoriasis",
-      "start_date": "2025-09-22",
-      "last_update": "2026-10-13",
-      "topic": "psoriasis",
-      "link": "https://clinicaltrials.gov/study/NCT07116967"
-    },
-    {
-      "nct_id": "NCT06943937",
-      "title": "A Clinical Study of YTS109 Cell in R/R Systemic Lupus Erythematosus",
-      "status": "TERMINATED",
-      "phase": "PHASE1",
-      "conditions": "Lupus Nephritis (LN); Immune Thrombocytopenia (ITP)",
-      "start_date": "2025-04-16",
-      "last_update": "2026-10-14",
+      "conditions": "Lupus Nephritis",
+      "start_date": "2024-10-04",
+      "last_update": "2026-12-18",
       "topic": "lupus",
-      "link": "https://clinicaltrials.gov/study/NCT06943937"
+      "link": "https://clinicaltrials.gov/study/NCT06527872",
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "None (Observational study)"
+        }
+      ],
+      "sponsor": "GlaxoSmithKline"
     },
     {
-      "nct_id": "NCT05624749",
-      "title": "Phase 3 Study to Evaluate Ianalumab on Top of Standard-of-care Therapy in Patients With Systemic Lupus Erythematosus (SIRIUS-SLE 2)",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phase": "PHASE3",
-      "conditions": "Systemic Lupus Erythematosus",
-      "start_date": "2023-04-21",
-      "last_update": "2026-10-14",
-      "topic": "lupus",
-      "link": "https://clinicaltrials.gov/study/NCT05624749"
-    },
-    {
-      "nct_id": "NCT05639114",
-      "title": "Phase 3 Study to Evaluate Two Regimens of Ianalumab on Top of Standard-of-care Therapy in Patients With Systemic Lupus Erythematosus (SIRIUS-SLE 1)",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phase": "PHASE3",
-      "conditions": "Systemic Lupus Erythematosus",
-      "start_date": "2023-03-02",
-      "last_update": "2026-10-14",
-      "topic": "lupus",
-      "link": "https://clinicaltrials.gov/study/NCT05639114"
-    },
-    {
-      "nct_id": "NCT06293365",
-      "title": "Two-period Crossover Study to Demonstrate the Comparability of Pharmacokinetics of Subcutaneous Ianalumab Between 2mL Auto-injector/2mL PFS with1mL Pre-filled Syringe in Adult Participants With Autoimmune Disease",
-      "status": "ACTIVE_NOT_RECRUITING",
-      "phase": "PHASE2",
-      "conditions": "Sjögrens Disease; Systemic Lupus Erythematosus; Rheumatoid Arthritis",
-      "start_date": "2024-07-02",
-      "last_update": "2026-10-14",
-      "topic": "lupus",
-      "link": "https://clinicaltrials.gov/study/NCT06293365"
-    },
-    {
-      "nct_id": "NCT06948110",
-      "title": "Deciphering the Genetic Architecture of Autoimmune Diseases",
-      "status": "RECRUITING",
-      "phase": "",
-      "conditions": "Autoimmune Diseases",
-      "start_date": "2026-10-19",
-      "last_update": "2026-10-14",
-      "topic": "lupus",
-      "link": "https://clinicaltrials.gov/study/NCT06948110"
-    },
-    {
-      "nct_id": "NCT07409181",
-      "title": "A Study to Test Whether Different Doses of BI 3000202 Help People With Systemic Lupus Erythematosus (SLE)",
-      "status": "RECRUITING",
-      "phase": "PHASE2",
-      "conditions": "Systemic Lupus Erythematosus",
-      "start_date": "2026-04-20",
-      "last_update": "2026-10-14",
-      "topic": "lupus",
-      "link": "https://clinicaltrials.gov/study/NCT07409181"
-    },
-    {
-      "nct_id": "NCT06653556",
-      "title": "A Study of LCAR-AIO in Subjects With Relapsed/Refractory Systemic Lupus Erythematosus",
+      "nct_id": "NCT04882878",
+      "title": "A Study of Nipocalimab in Adult Participants With Active Systemic Lupus Erythematosus",
       "status": "COMPLETED",
-      "phase": "EARLY_PHASE1",
-      "conditions": "Systemic Lupus Erythematosus (SLE)",
-      "start_date": "2025-01-08",
-      "last_update": "2026-10-14",
+      "phase": "PHASE2",
+      "conditions": "Systemic Lupus Erythematosus",
+      "start_date": "2021-08-20",
+      "last_update": "2026-12-18",
       "topic": "lupus",
-      "link": "https://clinicaltrials.gov/study/NCT06653556"
+      "link": "https://clinicaltrials.gov/study/NCT04882878",
+      "interventions": [
+        {
+          "type": "OTHER",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Nipocalimab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Standard-of-care treatment"
+        }
+      ],
+      "sponsor": "Janssen Research & Development, LLC"
     },
     {
-      "nct_id": "NCT07829497",
-      "title": "Pain Phenotyping of Rheumatic Diseases - An Observational Study",
-      "status": "NOT_YET_RECRUITING",
-      "phase": "",
-      "conditions": "Rheumatic Diseases; Lupus Erythematosus, Systemic; Lupus Vasculitis, Central Nervous System; Arthritis; Spondylarthritis; Ankylosing Spondylarthritis",
-      "start_date": "2026-10-19",
-      "last_update": "2026-10-14",
+      "nct_id": "NCT07438496",
+      "title": "A Study of Nipocalimab in Adults With Moderate to Severe Systemic Lupus Erythematosus",
+      "status": "RECRUITING",
+      "phase": "PHASE3",
+      "conditions": "Lupus Erythematosus, Systemic",
+      "start_date": "2026-03-05",
+      "last_update": "2026-12-18",
       "topic": "lupus",
-      "link": "https://clinicaltrials.gov/study/NCT07829497"
+      "link": "https://clinicaltrials.gov/study/NCT07438496",
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Nipocalimab"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Standard of care treatment"
+        }
+      ],
+      "sponsor": "Janssen Research & Development, LLC"
+    },
+    {
+      "nct_id": "NCT07174843",
+      "title": "An Exploratory Study of CD19/CD22/BCMA CAR-T Cells (BZE2204) in Subjects With Relapsed or Refractory Autoimmune Diseases",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "phase": "EARLY_PHASE1",
+      "conditions": "Idiopathic Inflammatory Myopathies(IIM); Immune Thrombocytopenia(ITP); Systemic Lupus Erythematosus(SLE)",
+      "start_date": "2025-09-16",
+      "last_update": "2026-12-18",
+      "topic": "lupus",
+      "link": "https://clinicaltrials.gov/study/NCT07174843",
+      "interventions": [
+        {
+          "type": "BIOLOGICAL",
+          "name": "CD19/CD22/BCMA CAR-T cells(BZE2204)"
+        }
+      ],
+      "sponsor": "Shanghai Cell Therapy Group Co.,Ltd"
+    },
+    {
+      "nct_id": "NCT07840287",
+      "title": "A Long-Term Extension (LTE) Study Of Enpatoran In Cutaneous Manifestations Of Lupus With Or Without Systemic Disease [Elowen-LTE]",
+      "status": "RECRUITING",
+      "phase": "PHASE3",
+      "conditions": "Systemic Lupus Erythematosus (SLE); Cutaneous Lupus Erythematosus (CLE)",
+      "start_date": "2026-10-22",
+      "last_update": "2026-12-18",
+      "topic": "lupus",
+      "link": "https://clinicaltrials.gov/study/NCT07840287",
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Enpatoran"
+        }
+      ],
+      "sponsor": "EMD Serono Research & Development Institute, Inc."
+    },
+    {
+      "nct_id": "NCT07355218",
+      "title": "A Study of Enpatoran in Participants With Cutaneous Manifestations of Lupus With or Without Systemic Disease (ELOWEN-2)",
+      "status": "RECRUITING",
+      "phase": "PHASE3",
+      "conditions": "Systemic Lupus Erythematosus; Cutaneous Lupus Erythematosus",
+      "start_date": "2026-04-01",
+      "last_update": "2026-12-17",
+      "topic": "lupus",
+      "link": "https://clinicaltrials.gov/study/NCT07355218",
+      "interventions": [
+        {
+          "type": "DRUG",
+          "name": "Enpatoran"
+        },
+        {
+          "type": "DRUG",
+          "name": "Placebo"
+        },
+        {
+          "type": "DRUG",
+          "name": "Standard of care (SoC)"
+        }
+      ],
+      "sponsor": "EMD Serono Research & Development Institute, Inc."
     }
   ]
 }

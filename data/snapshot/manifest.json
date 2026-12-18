@@ -1,15 +1,15 @@
 {
   "product": "Inflammation Signal Monitor",
   "version": "0.1.0",
-  "generated_at": "2026-10-15T06:37:57+00:00",
+  "generated_at": "2026-12-18T22:27:40+00:00",
   "refresh_cadence": "weekly",
   "spike_grain": "week",
   "disclaimer": "For research and informational purposes only. Not medical advice. Do not stop or change any medication without talking to your doctor. FAERS is a spontaneous-report system with under-reporting, duplicate reports, and no exposure denominator. A disproportionality signal means a reaction was reported more often than expected. It is not an incidence rate. Report adverse events to FDA MedWatch.",
-  "openfda_last_updated": "2026-07-30",
-  "faers_report_total": 20692690,
-  "signal_rows": 721,
-  "high_signal_rows": 289,
-  "new_high_signals": 0,
+  "openfda_last_updated": "2026-10-28",
+  "faers_report_total": 21054159,
+  "signal_rows": 749,
+  "high_signal_rows": 290,
+  "new_high_signals": 4,
   "high_signal_baseline_run": false,
   "validation_recovered": 10,
   "validation_tested": 10,
@@ -18,22 +18,22 @@
       "id": "openfda_faers",
       "label": "openFDA drug/event",
       "status": "ok",
-      "detail": "openFDA drug/event last_updated=2026-07-30; database_n=20692690",
+      "detail": "openFDA drug/event last_updated=2026-10-28; database_n=21054159",
       "rows": 1068
     },
     {
       "id": "openfda_enforcement",
       "label": "openFDA drug/enforcement",
       "status": "ok",
-      "detail": "156 recalls across 50 product searches",
-      "rows": 156
+      "detail": "159 recalls across 50 product searches",
+      "rows": 159
     },
     {
       "id": "fda_rss",
       "label": "FDA MedWatch, Drugs RSS, and Drug Safety Communications",
       "status": "ok",
-      "detail": "FDA MedWatch RSS 20 items; FDA Drugs RSS 20 items; DSC RSS unavailable (HTTP 404); DSC HTML index 43 links",
-      "rows": 83
+      "detail": "FDA MedWatch RSS 20 items; FDA Drugs RSS 20 items; DSC RSS unavailable (HTTP 404); DSC HTML index 44 links",
+      "rows": 84
     },
     {
       "id": "clinicaltrials",
@@ -46,7 +46,7 @@
       "id": "pubmed",
       "label": "PubMed E-utilities",
       "status": "ok",
-      "detail": "190 publication counts, 24 recent citations, 0 failed queries",
+      "detail": "190 publication counts, 30 recent citations, 0 failed queries",
       "rows": 190
     },
     {

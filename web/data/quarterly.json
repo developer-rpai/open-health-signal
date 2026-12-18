@@ -2,9 +2,117 @@
   "rows": [
     {
       "drug_class": "nsaid",
+      "year": 2021,
+      "quarter": 1,
+      "report_count": 9808,
+      "partial": false,
+      "drug_class_label": "NSAID",
+      "period": "2021-Q1"
+    },
+    {
+      "drug_class": "nsaid",
+      "year": 2021,
+      "quarter": 2,
+      "report_count": 9952,
+      "partial": false,
+      "drug_class_label": "NSAID",
+      "period": "2021-Q2"
+    },
+    {
+      "drug_class": "nsaid",
+      "year": 2021,
+      "quarter": 3,
+      "report_count": 9399,
+      "partial": false,
+      "drug_class_label": "NSAID",
+      "period": "2021-Q3"
+    },
+    {
+      "drug_class": "nsaid",
+      "year": 2021,
+      "quarter": 4,
+      "report_count": 9761,
+      "partial": false,
+      "drug_class_label": "NSAID",
+      "period": "2021-Q4"
+    },
+    {
+      "drug_class": "nsaid",
+      "year": 2022,
+      "quarter": 1,
+      "report_count": 8687,
+      "partial": false,
+      "drug_class_label": "NSAID",
+      "period": "2022-Q1"
+    },
+    {
+      "drug_class": "nsaid",
+      "year": 2022,
+      "quarter": 2,
+      "report_count": 9199,
+      "partial": false,
+      "drug_class_label": "NSAID",
+      "period": "2022-Q2"
+    },
+    {
+      "drug_class": "nsaid",
+      "year": 2022,
+      "quarter": 3,
+      "report_count": 8279,
+      "partial": false,
+      "drug_class_label": "NSAID",
+      "period": "2022-Q3"
+    },
+    {
+      "drug_class": "nsaid",
+      "year": 2022,
+      "quarter": 4,
+      "report_count": 9119,
+      "partial": false,
+      "drug_class_label": "NSAID",
+      "period": "2022-Q4"
+    },
+    {
+      "drug_class": "nsaid",
+      "year": 2023,
+      "quarter": 1,
+      "report_count": 8872,
+      "partial": false,
+      "drug_class_label": "NSAID",
+      "period": "2023-Q1"
+    },
+    {
+      "drug_class": "nsaid",
+      "year": 2023,
+      "quarter": 2,
+      "report_count": 8789,
+      "partial": false,
+      "drug_class_label": "NSAID",
+      "period": "2023-Q2"
+    },
+    {
+      "drug_class": "nsaid",
+      "year": 2023,
+      "quarter": 3,
+      "report_count": 8270,
+      "partial": false,
+      "drug_class_label": "NSAID",
+      "period": "2023-Q3"
+    },
+    {
+      "drug_class": "nsaid",
+      "year": 2023,
+      "quarter": 4,
+      "report_count": 7350,
+      "partial": false,
+      "drug_class_label": "NSAID",
+      "period": "2023-Q4"
+    },
+    {
+      "drug_class": "nsaid",
       "year": 2024,
       "quarter": 1,
-      "report_count": 8149,
+      "report_count": 8152,
       "partial": false,
       "drug_class_label": "NSAID",
       "period": "2024-Q1"
@@ -13,7 +121,7 @@
       "drug_class": "nsaid",
       "year": 2024,
       "quarter": 2,
-      "report_count": 8142,
+      "report_count": 8143,
       "partial": false,
       "drug_class_label": "NSAID",
       "period": "2024-Q2"
@@ -22,7 +130,7 @@
       "drug_class": "nsaid",
       "year": 2024,
       "quarter": 3,
-      "report_count": 7671,
+      "report_count": 7677,
       "partial": false,
       "drug_class_label": "NSAID",
       "period": "2024-Q3"
@@ -31,7 +139,7 @@
       "drug_class": "nsaid",
       "year": 2024,
       "quarter": 4,
-      "report_count": 7966,
+      "report_count": 7974,
       "partial": false,
       "drug_class_label": "NSAID",
       "period": "2024-Q4"
@@ -40,7 +148,7 @@
       "drug_class": "nsaid",
       "year": 2025,
       "quarter": 1,
-      "report_count": 8002,
+      "report_count": 8004,
       "partial": false,
       "drug_class_label": "NSAID",
       "period": "2025-Q1"
@@ -49,7 +157,7 @@
       "drug_class": "nsaid",
       "year": 2025,
       "quarter": 2,
-      "report_count": 7686,
+      "report_count": 7695,
       "partial": false,
       "drug_class_label": "NSAID",
       "period": "2025-Q2"
@@ -58,7 +166,7 @@
       "drug_class": "nsaid",
       "year": 2025,
       "quarter": 3,
-      "report_count": 8819,
+      "report_count": 8831,
       "partial": false,
       "drug_class_label": "NSAID",
       "period": "2025-Q3"
@@ -67,7 +175,7 @@
       "drug_class": "nsaid",
       "year": 2025,
       "quarter": 4,
-      "report_count": 7517,
+      "report_count": 7537,
       "partial": false,
       "drug_class_label": "NSAID",
       "period": "2025-Q4"
@@ -76,7 +184,7 @@
       "drug_class": "nsaid",
       "year": 2026,
       "quarter": 1,
-      "report_count": 7131,
+      "report_count": 7198,
       "partial": false,
       "drug_class_label": "NSAID",
       "period": "2026-Q1"
@@ -85,7 +193,7 @@
       "drug_class": "nsaid",
       "year": 2026,
       "quarter": 2,
-      "report_count": 7343,
+      "report_count": 7738,
       "partial": false,
       "drug_class_label": "NSAID",
       "period": "2026-Q2"
@@ -94,16 +202,133 @@
       "drug_class": "nsaid",
       "year": 2026,
       "quarter": 3,
+      "report_count": 6713,
+      "partial": false,
+      "drug_class_label": "NSAID",
+      "period": "2026-Q3"
+    },
+    {
+      "drug_class": "nsaid",
+      "year": 2026,
+      "quarter": 4,
       "report_count": 0,
       "partial": true,
       "drug_class_label": "NSAID",
-      "period": "2026-Q3"
+      "period": "2026-Q4"
+    },
+    {
+      "drug_class": "corticosteroid",
+      "year": 2021,
+      "quarter": 1,
+      "report_count": 19822,
+      "partial": false,
+      "drug_class_label": "Corticosteroid",
+      "period": "2021-Q1"
+    },
+    {
+      "drug_class": "corticosteroid",
+      "year": 2021,
+      "quarter": 2,
+      "report_count": 20283,
+      "partial": false,
+      "drug_class_label": "Corticosteroid",
+      "period": "2021-Q2"
+    },
+    {
+      "drug_class": "corticosteroid",
+      "year": 2021,
+      "quarter": 3,
+      "report_count": 19616,
+      "partial": false,
+      "drug_class_label": "Corticosteroid",
+      "period": "2021-Q3"
+    },
+    {
+      "drug_class": "corticosteroid",
+      "year": 2021,
+      "quarter": 4,
+      "report_count": 19711,
+      "partial": false,
+      "drug_class_label": "Corticosteroid",
+      "period": "2021-Q4"
+    },
+    {
+      "drug_class": "corticosteroid",
+      "year": 2022,
+      "quarter": 1,
+      "report_count": 18509,
+      "partial": false,
+      "drug_class_label": "Corticosteroid",
+      "period": "2022-Q1"
+    },
+    {
+      "drug_class": "corticosteroid",
+      "year": 2022,
+      "quarter": 2,
+      "report_count": 19212,
+      "partial": false,
+      "drug_class_label": "Corticosteroid",
+      "period": "2022-Q2"
+    },
+    {
+      "drug_class": "corticosteroid",
+      "year": 2022,
+      "quarter": 3,
+      "report_count": 17672,
+      "partial": false,
+      "drug_class_label": "Corticosteroid",
+      "period": "2022-Q3"
+    },
+    {
+      "drug_class": "corticosteroid",
+      "year": 2022,
+      "quarter": 4,
+      "report_count": 19335,
+      "partial": false,
+      "drug_class_label": "Corticosteroid",
+      "period": "2022-Q4"
+    },
+    {
+      "drug_class": "corticosteroid",
+      "year": 2023,
+      "quarter": 1,
+      "report_count": 18225,
+      "partial": false,
+      "drug_class_label": "Corticosteroid",
+      "period": "2023-Q1"
+    },
+    {
+      "drug_class": "corticosteroid",
+      "year": 2023,
+      "quarter": 2,
+      "report_count": 18145,
+      "partial": false,
+      "drug_class_label": "Corticosteroid",
+      "period": "2023-Q2"
+    },
+    {
+      "drug_class": "corticosteroid",
+      "year": 2023,
+      "quarter": 3,
+      "report_count": 16567,
+      "partial": false,
+      "drug_class_label": "Corticosteroid",
+      "period": "2023-Q3"
+    },
+    {
+      "drug_class": "corticosteroid",
+      "year": 2023,
+      "quarter": 4,
+      "report_count": 16055,
+      "partial": false,
+      "drug_class_label": "Corticosteroid",
+      "period": "2023-Q4"
     },
     {
       "drug_class": "corticosteroid",
       "year": 2024,
       "quarter": 1,
-      "report_count": 15337,
+      "report_count": 15338,
       "partial": false,
       "drug_class_label": "Corticosteroid",
       "period": "2024-Q1"
@@ -112,7 +337,7 @@
       "drug_class": "corticosteroid",
       "year": 2024,
       "quarter": 2,
-      "report_count": 16638,
+      "report_count": 16644,
       "partial": false,
       "drug_class_label": "Corticosteroid",
       "period": "2024-Q2"
@@ -121,7 +346,7 @@
       "drug_class": "corticosteroid",
       "year": 2024,
       "quarter": 3,
-      "report_count": 16865,
+      "report_count": 16873,
       "partial": false,
       "drug_class_label": "Corticosteroid",
       "period": "2024-Q3"
@@ -130,7 +355,7 @@
       "drug_class": "corticosteroid",
       "year": 2024,
       "quarter": 4,
-      "report_count": 19664,
+      "report_count": 19672,
       "partial": false,
       "drug_class_label": "Corticosteroid",
       "period": "2024-Q4"
@@ -139,7 +364,7 @@
       "drug_class": "corticosteroid",
       "year": 2025,
       "quarter": 1,
-      "report_count": 15719,
+      "report_count": 15727,
       "partial": false,
       "drug_class_label": "Corticosteroid",
       "period": "2025-Q1"
@@ -148,7 +373,7 @@
       "drug_class": "corticosteroid",
       "year": 2025,
       "quarter": 2,
-      "report_count": 15475,
+      "report_count": 15492,
       "partial": false,
       "drug_class_label": "Corticosteroid",
       "period": "2025-Q2"
@@ -157,7 +382,7 @@
       "drug_class": "corticosteroid",
       "year": 2025,
       "quarter": 3,
-      "report_count": 17429,
+      "report_count": 17457,
       "partial": false,
       "drug_class_label": "Corticosteroid",
       "period": "2025-Q3"
@@ -166,7 +391,7 @@
       "drug_class": "corticosteroid",
       "year": 2025,
       "quarter": 4,
-      "report_count": 15031,
+      "report_count": 15074,
       "partial": false,
       "drug_class_label": "Corticosteroid",
       "period": "2025-Q4"
@@ -175,7 +400,7 @@
       "drug_class": "corticosteroid",
       "year": 2026,
       "quarter": 1,
-      "report_count": 14191,
+      "report_count": 14308,
       "partial": false,
       "drug_class_label": "Corticosteroid",
       "period": "2026-Q1"
@@ -184,7 +409,7 @@
       "drug_class": "corticosteroid",
       "year": 2026,
       "quarter": 2,
-      "report_count": 13888,
+      "report_count": 14558,
       "partial": false,
       "drug_class_label": "Corticosteroid",
       "period": "2026-Q2"
@@ -193,16 +418,133 @@
       "drug_class": "corticosteroid",
       "year": 2026,
       "quarter": 3,
+      "report_count": 12936,
+      "partial": false,
+      "drug_class_label": "Corticosteroid",
+      "period": "2026-Q3"
+    },
+    {
+      "drug_class": "corticosteroid",
+      "year": 2026,
+      "quarter": 4,
       "report_count": 0,
       "partial": true,
       "drug_class_label": "Corticosteroid",
-      "period": "2026-Q3"
+      "period": "2026-Q4"
+    },
+    {
+      "drug_class": "tnf_inhibitor",
+      "year": 2021,
+      "quarter": 1,
+      "report_count": 20752,
+      "partial": false,
+      "drug_class_label": "TNF inhibitor",
+      "period": "2021-Q1"
+    },
+    {
+      "drug_class": "tnf_inhibitor",
+      "year": 2021,
+      "quarter": 2,
+      "report_count": 18453,
+      "partial": false,
+      "drug_class_label": "TNF inhibitor",
+      "period": "2021-Q2"
+    },
+    {
+      "drug_class": "tnf_inhibitor",
+      "year": 2021,
+      "quarter": 3,
+      "report_count": 15359,
+      "partial": false,
+      "drug_class_label": "TNF inhibitor",
+      "period": "2021-Q3"
+    },
+    {
+      "drug_class": "tnf_inhibitor",
+      "year": 2021,
+      "quarter": 4,
+      "report_count": 15192,
+      "partial": false,
+      "drug_class_label": "TNF inhibitor",
+      "period": "2021-Q4"
+    },
+    {
+      "drug_class": "tnf_inhibitor",
+      "year": 2022,
+      "quarter": 1,
+      "report_count": 23179,
+      "partial": false,
+      "drug_class_label": "TNF inhibitor",
+      "period": "2022-Q1"
+    },
+    {
+      "drug_class": "tnf_inhibitor",
+      "year": 2022,
+      "quarter": 2,
+      "report_count": 20157,
+      "partial": false,
+      "drug_class_label": "TNF inhibitor",
+      "period": "2022-Q2"
+    },
+    {
+      "drug_class": "tnf_inhibitor",
+      "year": 2022,
+      "quarter": 3,
+      "report_count": 21539,
+      "partial": false,
+      "drug_class_label": "TNF inhibitor",
+      "period": "2022-Q3"
+    },
+    {
+      "drug_class": "tnf_inhibitor",
+      "year": 2022,
+      "quarter": 4,
+      "report_count": 54006,
+      "partial": false,
+      "drug_class_label": "TNF inhibitor",
+      "period": "2022-Q4"
+    },
+    {
+      "drug_class": "tnf_inhibitor",
+      "year": 2023,
+      "quarter": 1,
+      "report_count": 26670,
+      "partial": false,
+      "drug_class_label": "TNF inhibitor",
+      "period": "2023-Q1"
+    },
+    {
+      "drug_class": "tnf_inhibitor",
+      "year": 2023,
+      "quarter": 2,
+      "report_count": 20280,
+      "partial": false,
+      "drug_class_label": "TNF inhibitor",
+      "period": "2023-Q2"
+    },
+    {
+      "drug_class": "tnf_inhibitor",
+      "year": 2023,
+      "quarter": 3,
+      "report_count": 15886,
+      "partial": false,
+      "drug_class_label": "TNF inhibitor",
+      "period": "2023-Q3"
+    },
+    {
+      "drug_class": "tnf_inhibitor",
+      "year": 2023,
+      "quarter": 4,
+      "report_count": 14456,
+      "partial": false,
+      "drug_class_label": "TNF inhibitor",
+      "period": "2023-Q4"
     },
     {
       "drug_class": "tnf_inhibitor",
       "year": 2024,
       "quarter": 1,
-      "report_count": 13206,
+      "report_count": 14404,
       "partial": false,
       "drug_class_label": "TNF inhibitor",
       "period": "2024-Q1"
@@ -211,7 +553,7 @@
       "drug_class": "tnf_inhibitor",
       "year": 2024,
       "quarter": 2,
-      "report_count": 16981,
+      "report_count": 18167,
       "partial": false,
       "drug_class_label": "TNF inhibitor",
       "period": "2024-Q2"
@@ -220,7 +562,7 @@
       "drug_class": "tnf_inhibitor",
       "year": 2024,
       "quarter": 3,
-      "report_count": 11623,
+      "report_count": 12719,
       "partial": false,
       "drug_class_label": "TNF inhibitor",
       "period": "2024-Q3"
@@ -229,7 +571,7 @@
       "drug_class": "tnf_inhibitor",
       "year": 2024,
       "quarter": 4,
-      "report_count": 11738,
+      "report_count": 12771,
       "partial": false,
       "drug_class_label": "TNF inhibitor",
       "period": "2024-Q4"
@@ -238,7 +580,7 @@
       "drug_class": "tnf_inhibitor",
       "year": 2025,
       "quarter": 1,
-      "report_count": 10870,
+      "report_count": 11926,
       "partial": false,
       "drug_class_label": "TNF inhibitor",
       "period": "2025-Q1"
@@ -247,7 +589,7 @@
       "drug_class": "tnf_inhibitor",
       "year": 2025,
       "quarter": 2,
-      "report_count": 14835,
+      "report_count": 15871,
       "partial": false,
       "drug_class_label": "TNF inhibitor",
       "period": "2025-Q2"
@@ -256,7 +598,7 @@
       "drug_class": "tnf_inhibitor",
       "year": 2025,
       "quarter": 3,
-      "report_count": 10360,
+      "report_count": 11277,
       "partial": false,
       "drug_class_label": "TNF inhibitor",
       "period": "2025-Q3"
@@ -265,7 +607,7 @@
       "drug_class": "tnf_inhibitor",
       "year": 2025,
       "quarter": 4,
-      "report_count": 8962,
+      "report_count": 9937,
       "partial": false,
       "drug_class_label": "TNF inhibitor",
       "period": "2025-Q4"
@@ -274,7 +616,7 @@
       "drug_class": "tnf_inhibitor",
       "year": 2026,
       "quarter": 1,
-      "report_count": 7430,
+      "report_count": 8274,
       "partial": false,
       "drug_class_label": "TNF inhibitor",
       "period": "2026-Q1"
@@ -283,7 +625,7 @@
       "drug_class": "tnf_inhibitor",
       "year": 2026,
       "quarter": 2,
-      "report_count": 9063,
+      "report_count": 10253,
       "partial": false,
       "drug_class_label": "TNF inhibitor",
       "period": "2026-Q2"
@@ -292,16 +634,133 @@
       "drug_class": "tnf_inhibitor",
       "year": 2026,
       "quarter": 3,
+      "report_count": 10490,
+      "partial": false,
+      "drug_class_label": "TNF inhibitor",
+      "period": "2026-Q3"
+    },
+    {
+      "drug_class": "tnf_inhibitor",
+      "year": 2026,
+      "quarter": 4,
       "report_count": 0,
       "partial": true,
       "drug_class_label": "TNF inhibitor",
-      "period": "2026-Q3"
+      "period": "2026-Q4"
+    },
+    {
+      "drug_class": "il_inhibitor",
+      "year": 2021,
+      "quarter": 1,
+      "report_count": 10193,
+      "partial": false,
+      "drug_class_label": "Interleukin inhibitor",
+      "period": "2021-Q1"
+    },
+    {
+      "drug_class": "il_inhibitor",
+      "year": 2021,
+      "quarter": 2,
+      "report_count": 12072,
+      "partial": false,
+      "drug_class_label": "Interleukin inhibitor",
+      "period": "2021-Q2"
+    },
+    {
+      "drug_class": "il_inhibitor",
+      "year": 2021,
+      "quarter": 3,
+      "report_count": 10361,
+      "partial": false,
+      "drug_class_label": "Interleukin inhibitor",
+      "period": "2021-Q3"
+    },
+    {
+      "drug_class": "il_inhibitor",
+      "year": 2021,
+      "quarter": 4,
+      "report_count": 10192,
+      "partial": false,
+      "drug_class_label": "Interleukin inhibitor",
+      "period": "2021-Q4"
+    },
+    {
+      "drug_class": "il_inhibitor",
+      "year": 2022,
+      "quarter": 1,
+      "report_count": 11273,
+      "partial": false,
+      "drug_class_label": "Interleukin inhibitor",
+      "period": "2022-Q1"
+    },
+    {
+      "drug_class": "il_inhibitor",
+      "year": 2022,
+      "quarter": 2,
+      "report_count": 12227,
+      "partial": false,
+      "drug_class_label": "Interleukin inhibitor",
+      "period": "2022-Q2"
+    },
+    {
+      "drug_class": "il_inhibitor",
+      "year": 2022,
+      "quarter": 3,
+      "report_count": 12372,
+      "partial": false,
+      "drug_class_label": "Interleukin inhibitor",
+      "period": "2022-Q3"
+    },
+    {
+      "drug_class": "il_inhibitor",
+      "year": 2022,
+      "quarter": 4,
+      "report_count": 10817,
+      "partial": false,
+      "drug_class_label": "Interleukin inhibitor",
+      "period": "2022-Q4"
+    },
+    {
+      "drug_class": "il_inhibitor",
+      "year": 2023,
+      "quarter": 1,
+      "report_count": 11639,
+      "partial": false,
+      "drug_class_label": "Interleukin inhibitor",
+      "period": "2023-Q1"
+    },
+    {
+      "drug_class": "il_inhibitor",
+      "year": 2023,
+      "quarter": 2,
+      "report_count": 13323,
+      "partial": false,
+      "drug_class_label": "Interleukin inhibitor",
+      "period": "2023-Q2"
+    },
+    {
+      "drug_class": "il_inhibitor",
+      "year": 2023,
+      "quarter": 3,
+      "report_count": 11110,
+      "partial": false,
+      "drug_class_label": "Interleukin inhibitor",
+      "period": "2023-Q3"
+    },
+    {
+      "drug_class": "il_inhibitor",
+      "year": 2023,
+      "quarter": 4,
+      "report_count": 8858,
+      "partial": false,
+      "drug_class_label": "Interleukin inhibitor",
+      "period": "2023-Q4"
     },
     {
       "drug_class": "il_inhibitor",
       "year": 2024,
       "quarter": 1,
-      "report_count": 7912,
+      "report_count": 7911,
       "partial": false,
       "drug_class_label": "Interleukin inhibitor",
       "period": "2024-Q1"
@@ -310,7 +769,7 @@
       "drug_class": "il_inhibitor",
       "year": 2024,
       "quarter": 2,
-      "report_count": 10860,
+      "report_count": 10862,
       "partial": false,
       "drug_class_label": "Interleukin inhibitor",
       "period": "2024-Q2"
@@ -337,7 +796,7 @@
       "drug_class": "il_inhibitor",
       "year": 2025,
       "quarter": 1,
-      "report_count": 7957,
+      "report_count": 7958,
       "partial": false,
       "drug_class_label": "Interleukin inhibitor",
       "period": "2025-Q1"
@@ -346,7 +805,7 @@
       "drug_class": "il_inhibitor",
       "year": 2025,
       "quarter": 2,
-      "report_count": 7832,
+      "report_count": 7837,
       "partial": false,
       "drug_class_label": "Interleukin inhibitor",
       "period": "2025-Q2"
@@ -364,7 +823,7 @@
       "drug_class": "il_inhibitor",
       "year": 2025,
       "quarter": 4,
-      "report_count": 7398,
+      "report_count": 7403,
       "partial": false,
       "drug_class_label": "Interleukin inhibitor",
       "period": "2025-Q4"
@@ -373,7 +832,7 @@
       "drug_class": "il_inhibitor",
       "year": 2026,
       "quarter": 1,
-      "report_count": 6078,
+      "report_count": 6101,
       "partial": false,
       "drug_class_label": "Interleukin inhibitor",
       "period": "2026-Q1"
@@ -382,7 +841,7 @@
       "drug_class": "il_inhibitor",
       "year": 2026,
       "quarter": 2,
-      "report_count": 6733,
+      "report_count": 7110,
       "partial": false,
       "drug_class_label": "Interleukin inhibitor",
       "period": "2026-Q2"
@@ -391,16 +850,133 @@
       "drug_class": "il_inhibitor",
       "year": 2026,
       "quarter": 3,
+      "report_count": 6938,
+      "partial": false,
+      "drug_class_label": "Interleukin inhibitor",
+      "period": "2026-Q3"
+    },
+    {
+      "drug_class": "il_inhibitor",
+      "year": 2026,
+      "quarter": 4,
       "report_count": 0,
       "partial": true,
       "drug_class_label": "Interleukin inhibitor",
-      "period": "2026-Q3"
+      "period": "2026-Q4"
+    },
+    {
+      "drug_class": "jak_inhibitor",
+      "year": 2021,
+      "quarter": 1,
+      "report_count": 6810,
+      "partial": false,
+      "drug_class_label": "JAK inhibitor",
+      "period": "2021-Q1"
+    },
+    {
+      "drug_class": "jak_inhibitor",
+      "year": 2021,
+      "quarter": 2,
+      "report_count": 6495,
+      "partial": false,
+      "drug_class_label": "JAK inhibitor",
+      "period": "2021-Q2"
+    },
+    {
+      "drug_class": "jak_inhibitor",
+      "year": 2021,
+      "quarter": 3,
+      "report_count": 6137,
+      "partial": false,
+      "drug_class_label": "JAK inhibitor",
+      "period": "2021-Q3"
+    },
+    {
+      "drug_class": "jak_inhibitor",
+      "year": 2021,
+      "quarter": 4,
+      "report_count": 7073,
+      "partial": false,
+      "drug_class_label": "JAK inhibitor",
+      "period": "2021-Q4"
+    },
+    {
+      "drug_class": "jak_inhibitor",
+      "year": 2022,
+      "quarter": 1,
+      "report_count": 9247,
+      "partial": false,
+      "drug_class_label": "JAK inhibitor",
+      "period": "2022-Q1"
+    },
+    {
+      "drug_class": "jak_inhibitor",
+      "year": 2022,
+      "quarter": 2,
+      "report_count": 11263,
+      "partial": false,
+      "drug_class_label": "JAK inhibitor",
+      "period": "2022-Q2"
+    },
+    {
+      "drug_class": "jak_inhibitor",
+      "year": 2022,
+      "quarter": 3,
+      "report_count": 7554,
+      "partial": false,
+      "drug_class_label": "JAK inhibitor",
+      "period": "2022-Q3"
+    },
+    {
+      "drug_class": "jak_inhibitor",
+      "year": 2022,
+      "quarter": 4,
+      "report_count": 14415,
+      "partial": false,
+      "drug_class_label": "JAK inhibitor",
+      "period": "2022-Q4"
+    },
+    {
+      "drug_class": "jak_inhibitor",
+      "year": 2023,
+      "quarter": 1,
+      "report_count": 9973,
+      "partial": false,
+      "drug_class_label": "JAK inhibitor",
+      "period": "2023-Q1"
+    },
+    {
+      "drug_class": "jak_inhibitor",
+      "year": 2023,
+      "quarter": 2,
+      "report_count": 7262,
+      "partial": false,
+      "drug_class_label": "JAK inhibitor",
+      "period": "2023-Q2"
+    },
+    {
+      "drug_class": "jak_inhibitor",
+      "year": 2023,
+      "quarter": 3,
+      "report_count": 6598,
+      "partial": false,
+      "drug_class_label": "JAK inhibitor",
+      "period": "2023-Q3"
+    },
+    {
+      "drug_class": "jak_inhibitor",
+      "year": 2023,
+      "quarter": 4,
+      "report_count": 6624,
+      "partial": false,
+      "drug_class_label": "JAK inhibitor",
+      "period": "2023-Q4"
     },
     {
       "drug_class": "jak_inhibitor",
       "year": 2024,
       "quarter": 1,
-      "report_count": 6494,
+      "report_count": 6781,
       "partial": false,
       "drug_class_label": "JAK inhibitor",
       "period": "2024-Q1"
@@ -409,7 +985,7 @@
       "drug_class": "jak_inhibitor",
       "year": 2024,
       "quarter": 2,
-      "report_count": 6685,
+      "report_count": 6975,
       "partial": false,
       "drug_class_label": "JAK inhibitor",
       "period": "2024-Q2"
@@ -418,7 +994,7 @@
       "drug_class": "jak_inhibitor",
       "year": 2024,
       "quarter": 3,
-      "report_count": 6602,
+      "report_count": 6817,
       "partial": false,
       "drug_class_label": "JAK inhibitor",
       "period": "2024-Q3"
@@ -427,7 +1003,7 @@
       "drug_class": "jak_inhibitor",
       "year": 2024,
       "quarter": 4,
-      "report_count": 6937,
+      "report_count": 7143,
       "partial": false,
       "drug_class_label": "JAK inhibitor",
       "period": "2024-Q4"
@@ -436,7 +1012,7 @@
       "drug_class": "jak_inhibitor",
       "year": 2025,
       "quarter": 1,
-      "report_count": 6796,
+      "report_count": 6985,
       "partial": false,
       "drug_class_label": "JAK inhibitor",
       "period": "2025-Q1"
@@ -445,7 +1021,7 @@
       "drug_class": "jak_inhibitor",
       "year": 2025,
       "quarter": 2,
-      "report_count": 6469,
+      "report_count": 6631,
       "partial": false,
       "drug_class_label": "JAK inhibitor",
       "period": "2025-Q2"
@@ -454,7 +1030,7 @@
       "drug_class": "jak_inhibitor",
       "year": 2025,
       "quarter": 3,
-      "report_count": 6219,
+      "report_count": 6383,
       "partial": false,
       "drug_class_label": "JAK inhibitor",
       "period": "2025-Q3"
@@ -463,7 +1039,7 @@
       "drug_class": "jak_inhibitor",
       "year": 2025,
       "quarter": 4,
-      "report_count": 5984,
+      "report_count": 6089,
       "partial": false,
       "drug_class_label": "JAK inhibitor",
       "period": "2025-Q4"
@@ -472,7 +1048,7 @@
       "drug_class": "jak_inhibitor",
       "year": 2026,
       "quarter": 1,
-      "report_count": 4848,
+      "report_count": 4917,
       "partial": false,
       "drug_class_label": "JAK inhibitor",
       "period": "2026-Q1"
@@ -481,7 +1057,7 @@
       "drug_class": "jak_inhibitor",
       "year": 2026,
       "quarter": 2,
-      "report_count": 4547,
+      "report_count": 4788,
       "partial": false,
       "drug_class_label": "JAK inhibitor",
       "period": "2026-Q2"
@@ -490,16 +1066,133 @@
       "drug_class": "jak_inhibitor",
       "year": 2026,
       "quarter": 3,
+      "report_count": 4744,
+      "partial": false,
+      "drug_class_label": "JAK inhibitor",
+      "period": "2026-Q3"
+    },
+    {
+      "drug_class": "jak_inhibitor",
+      "year": 2026,
+      "quarter": 4,
       "report_count": 0,
       "partial": true,
       "drug_class_label": "JAK inhibitor",
-      "period": "2026-Q3"
+      "period": "2026-Q4"
+    },
+    {
+      "drug_class": "other_immunomodulator",
+      "year": 2021,
+      "quarter": 1,
+      "report_count": 6295,
+      "partial": false,
+      "drug_class_label": "Other immunomodulator",
+      "period": "2021-Q1"
+    },
+    {
+      "drug_class": "other_immunomodulator",
+      "year": 2021,
+      "quarter": 2,
+      "report_count": 7053,
+      "partial": false,
+      "drug_class_label": "Other immunomodulator",
+      "period": "2021-Q2"
+    },
+    {
+      "drug_class": "other_immunomodulator",
+      "year": 2021,
+      "quarter": 3,
+      "report_count": 6660,
+      "partial": false,
+      "drug_class_label": "Other immunomodulator",
+      "period": "2021-Q3"
+    },
+    {
+      "drug_class": "other_immunomodulator",
+      "year": 2021,
+      "quarter": 4,
+      "report_count": 6630,
+      "partial": false,
+      "drug_class_label": "Other immunomodulator",
+      "period": "2021-Q4"
+    },
+    {
+      "drug_class": "other_immunomodulator",
+      "year": 2022,
+      "quarter": 1,
+      "report_count": 5825,
+      "partial": false,
+      "drug_class_label": "Other immunomodulator",
+      "period": "2022-Q1"
+    },
+    {
+      "drug_class": "other_immunomodulator",
+      "year": 2022,
+      "quarter": 2,
+      "report_count": 7150,
+      "partial": false,
+      "drug_class_label": "Other immunomodulator",
+      "period": "2022-Q2"
+    },
+    {
+      "drug_class": "other_immunomodulator",
+      "year": 2022,
+      "quarter": 3,
+      "report_count": 6519,
+      "partial": false,
+      "drug_class_label": "Other immunomodulator",
+      "period": "2022-Q3"
+    },
+    {
+      "drug_class": "other_immunomodulator",
+      "year": 2022,
+      "quarter": 4,
+      "report_count": 6030,
+      "partial": false,
+      "drug_class_label": "Other immunomodulator",
+      "period": "2022-Q4"
+    },
+    {
+      "drug_class": "other_immunomodulator",
+      "year": 2023,
+      "quarter": 1,
+      "report_count": 5858,
+      "partial": false,
+      "drug_class_label": "Other immunomodulator",
+      "period": "2023-Q1"
+    },
+    {
+      "drug_class": "other_immunomodulator",
+      "year": 2023,
+      "quarter": 2,
+      "report_count": 5984,
+      "partial": false,
+      "drug_class_label": "Other immunomodulator",
+      "period": "2023-Q2"
+    },
+    {
+      "drug_class": "other_immunomodulator",
+      "year": 2023,
+      "quarter": 3,
+      "report_count": 5772,
+      "partial": false,
+      "drug_class_label": "Other immunomodulator",
+      "period": "2023-Q3"
+    },
+    {
+      "drug_class": "other_immunomodulator",
+      "year": 2023,
+      "quarter": 4,
+      "report_count": 6254,
+      "partial": false,
+      "drug_class_label": "Other immunomodulator",
+      "period": "2023-Q4"
     },
     {
       "drug_class": "other_immunomodulator",
       "year": 2024,
       "quarter": 1,
-      "report_count": 6749,
+      "report_count": 6748,
       "partial": false,
       "drug_class_label": "Other immunomodulator",
       "period": "2024-Q1"
@@ -508,7 +1201,7 @@
       "drug_class": "other_immunomodulator",
       "year": 2024,
       "quarter": 2,
-      "report_count": 6624,
+      "report_count": 6625,
       "partial": false,
       "drug_class_label": "Other immunomodulator",
       "period": "2024-Q2"
@@ -517,7 +1210,7 @@
       "drug_class": "other_immunomodulator",
       "year": 2024,
       "quarter": 3,
-      "report_count": 6359,
+      "report_count": 6360,
       "partial": false,
       "drug_class_label": "Other immunomodulator",
       "period": "2024-Q3"
@@ -535,7 +1228,7 @@
       "drug_class": "other_immunomodulator",
       "year": 2025,
       "quarter": 1,
-      "report_count": 6056,
+      "report_count": 6061,
       "partial": false,
       "drug_class_label": "Other immunomodulator",
       "period": "2025-Q1"
@@ -544,7 +1237,7 @@
       "drug_class": "other_immunomodulator",
       "year": 2025,
       "quarter": 2,
-      "report_count": 6268,
+      "report_count": 6266,
       "partial": false,
       "drug_class_label": "Other immunomodulator",
       "period": "2025-Q2"
@@ -553,7 +1246,7 @@
       "drug_class": "other_immunomodulator",
       "year": 2025,
       "quarter": 3,
-      "report_count": 7577,
+      "report_count": 7583,
       "partial": false,
       "drug_class_label": "Other immunomodulator",
       "period": "2025-Q3"
@@ -562,7 +1255,7 @@
       "drug_class": "other_immunomodulator",
       "year": 2025,
       "quarter": 4,
-      "report_count": 5803,
+      "report_count": 5802,
       "partial": false,
       "drug_class_label": "Other immunomodulator",
       "period": "2025-Q4"
@@ -571,7 +1264,7 @@
       "drug_class": "other_immunomodulator",
       "year": 2026,
       "quarter": 1,
-      "report_count": 5949,
+      "report_count": 5964,
       "partial": false,
       "drug_class_label": "Other immunomodulator",
       "period": "2026-Q1"
@@ -580,7 +1273,7 @@
       "drug_class": "other_immunomodulator",
       "year": 2026,
       "quarter": 2,
-      "report_count": 4609,
+      "report_count": 4770,
       "partial": false,
       "drug_class_label": "Other immunomodulator",
       "period": "2026-Q2"
@@ -589,10 +1282,19 @@
       "drug_class": "other_immunomodulator",
       "year": 2026,
       "quarter": 3,
+      "report_count": 3799,
+      "partial": false,
+      "drug_class_label": "Other immunomodulator",
+      "period": "2026-Q3"
+    },
+    {
+      "drug_class": "other_immunomodulator",
+      "year": 2026,
+      "quarter": 4,
       "report_count": 0,
       "partial": true,
       "drug_class_label": "Other immunomodulator",
-      "period": "2026-Q3"
+      "period": "2026-Q4"
     }
   ]
 }

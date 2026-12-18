@@ -97,7 +97,7 @@
       "grain": "year",
       "period": "2025",
       "period_start": "2025-01-01",
-      "count": 3900,
+      "count": 3905,
       "partial": false
     },
     {
@@ -107,98 +107,8 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 2847,
+      "count": 3444,
       "partial": true
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W26",
-      "period_start": "2026-06-22",
-      "count": 64,
-      "partial": false
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W27",
-      "period_start": "2026-06-29",
-      "count": 235,
-      "partial": false
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W28",
-      "period_start": "2026-07-06",
-      "count": 52,
-      "partial": false
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W29",
-      "period_start": "2026-07-13",
-      "count": 50,
-      "partial": false
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W30",
-      "period_start": "2026-07-20",
-      "count": 55,
-      "partial": false
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W31",
-      "period_start": "2026-07-27",
-      "count": 184,
-      "partial": false
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W32",
-      "period_start": "2026-08-03",
-      "count": 46,
-      "partial": false
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W33",
-      "period_start": "2026-08-10",
-      "count": 32,
-      "partial": false
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W34",
-      "period_start": "2026-08-17",
-      "count": 39,
-      "partial": false
     },
     {
       "topic": "rheumatoid_arthritis",
@@ -207,7 +117,7 @@
       "grain": "week",
       "period": "2026-W35",
       "period_start": "2026-08-24",
-      "count": 36,
+      "count": 46,
       "partial": false
     },
     {
@@ -217,7 +127,7 @@
       "grain": "week",
       "period": "2026-W36",
       "period_start": "2026-08-31",
-      "count": 206,
+      "count": 226,
       "partial": false
     },
     {
@@ -227,7 +137,7 @@
       "grain": "week",
       "period": "2026-W37",
       "period_start": "2026-09-07",
-      "count": 26,
+      "count": 44,
       "partial": false
     },
     {
@@ -237,7 +147,7 @@
       "grain": "week",
       "period": "2026-W38",
       "period_start": "2026-09-14",
-      "count": 29,
+      "count": 50,
       "partial": false
     },
     {
@@ -247,7 +157,7 @@
       "grain": "week",
       "period": "2026-W39",
       "period_start": "2026-09-21",
-      "count": 29,
+      "count": 56,
       "partial": false
     },
     {
@@ -257,7 +167,7 @@
       "grain": "week",
       "period": "2026-W40",
       "period_start": "2026-09-28",
-      "count": 145,
+      "count": 205,
       "partial": false
     },
     {
@@ -267,7 +177,97 @@
       "grain": "week",
       "period": "2026-W41",
       "period_start": "2026-10-05",
-      "count": 11,
+      "count": 35,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W42",
+      "period_start": "2026-10-12",
+      "count": 52,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W43",
+      "period_start": "2026-10-19",
+      "count": 31,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W44",
+      "period_start": "2026-10-26",
+      "count": 160,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W45",
+      "period_start": "2026-11-02",
+      "count": 45,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W46",
+      "period_start": "2026-11-09",
+      "count": 40,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W47",
+      "period_start": "2026-11-16",
+      "count": 30,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W48",
+      "period_start": "2026-11-23",
+      "count": 24,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W49",
+      "period_start": "2026-11-30",
+      "count": 163,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W50",
+      "period_start": "2026-12-07",
+      "count": 7,
       "partial": false
     },
     {
@@ -367,7 +367,7 @@
       "grain": "year",
       "period": "2025",
       "period_start": "2025-01-01",
-      "count": 1743,
+      "count": 1745,
       "partial": false
     },
     {
@@ -377,98 +377,8 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1199,
+      "count": 1440,
       "partial": true
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W26",
-      "period_start": "2026-06-22",
-      "count": 23,
-      "partial": false
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W27",
-      "period_start": "2026-06-29",
-      "count": 84,
-      "partial": false
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W28",
-      "period_start": "2026-07-06",
-      "count": 29,
-      "partial": false
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W29",
-      "period_start": "2026-07-13",
-      "count": 18,
-      "partial": false
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W30",
-      "period_start": "2026-07-20",
-      "count": 15,
-      "partial": false
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W31",
-      "period_start": "2026-07-27",
-      "count": 91,
-      "partial": false
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W32",
-      "period_start": "2026-08-03",
-      "count": 7,
-      "partial": false
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W33",
-      "period_start": "2026-08-10",
-      "count": 14,
-      "partial": false
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W34",
-      "period_start": "2026-08-17",
-      "count": 10,
-      "partial": false
     },
     {
       "topic": "crohns_disease",
@@ -477,7 +387,7 @@
       "grain": "week",
       "period": "2026-W35",
       "period_start": "2026-08-24",
-      "count": 6,
+      "count": 12,
       "partial": false
     },
     {
@@ -487,7 +397,7 @@
       "grain": "week",
       "period": "2026-W36",
       "period_start": "2026-08-31",
-      "count": 79,
+      "count": 94,
       "partial": false
     },
     {
@@ -497,7 +407,7 @@
       "grain": "week",
       "period": "2026-W37",
       "period_start": "2026-09-07",
-      "count": 13,
+      "count": 17,
       "partial": false
     },
     {
@@ -507,7 +417,7 @@
       "grain": "week",
       "period": "2026-W38",
       "period_start": "2026-09-14",
-      "count": 7,
+      "count": 20,
       "partial": false
     },
     {
@@ -517,7 +427,7 @@
       "grain": "week",
       "period": "2026-W39",
       "period_start": "2026-09-21",
-      "count": 11,
+      "count": 27,
       "partial": false
     },
     {
@@ -527,7 +437,7 @@
       "grain": "week",
       "period": "2026-W40",
       "period_start": "2026-09-28",
-      "count": 52,
+      "count": 74,
       "partial": false
     },
     {
@@ -537,7 +447,97 @@
       "grain": "week",
       "period": "2026-W41",
       "period_start": "2026-10-05",
-      "count": 8,
+      "count": 22,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W42",
+      "period_start": "2026-10-12",
+      "count": 6,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W43",
+      "period_start": "2026-10-19",
+      "count": 14,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W44",
+      "period_start": "2026-10-26",
+      "count": 61,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W45",
+      "period_start": "2026-11-02",
+      "count": 18,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W46",
+      "period_start": "2026-11-09",
+      "count": 11,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W47",
+      "period_start": "2026-11-16",
+      "count": 3,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W48",
+      "period_start": "2026-11-23",
+      "count": 10,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W49",
+      "period_start": "2026-11-30",
+      "count": 60,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W50",
+      "period_start": "2026-12-07",
+      "count": 6,
       "partial": false
     },
     {
@@ -637,7 +637,7 @@
       "grain": "year",
       "period": "2025",
       "period_start": "2025-01-01",
-      "count": 2389,
+      "count": 2392,
       "partial": false
     },
     {
@@ -647,98 +647,8 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1613,
+      "count": 1997,
       "partial": true
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W26",
-      "period_start": "2026-06-22",
-      "count": 32,
-      "partial": false
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W27",
-      "period_start": "2026-06-29",
-      "count": 101,
-      "partial": false
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W28",
-      "period_start": "2026-07-06",
-      "count": 41,
-      "partial": false
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W29",
-      "period_start": "2026-07-13",
-      "count": 40,
-      "partial": false
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W30",
-      "period_start": "2026-07-20",
-      "count": 32,
-      "partial": false
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W31",
-      "period_start": "2026-07-27",
-      "count": 98,
-      "partial": false
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W32",
-      "period_start": "2026-08-03",
-      "count": 21,
-      "partial": false
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W33",
-      "period_start": "2026-08-10",
-      "count": 20,
-      "partial": false
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W34",
-      "period_start": "2026-08-17",
-      "count": 19,
-      "partial": false
     },
     {
       "topic": "ulcerative_colitis",
@@ -747,7 +657,7 @@
       "grain": "week",
       "period": "2026-W35",
       "period_start": "2026-08-24",
-      "count": 27,
+      "count": 39,
       "partial": false
     },
     {
@@ -757,7 +667,7 @@
       "grain": "week",
       "period": "2026-W36",
       "period_start": "2026-08-31",
-      "count": 98,
+      "count": 108,
       "partial": false
     },
     {
@@ -767,7 +677,7 @@
       "grain": "week",
       "period": "2026-W37",
       "period_start": "2026-09-07",
-      "count": 11,
+      "count": 20,
       "partial": false
     },
     {
@@ -777,7 +687,7 @@
       "grain": "week",
       "period": "2026-W38",
       "period_start": "2026-09-14",
-      "count": 21,
+      "count": 35,
       "partial": false
     },
     {
@@ -787,7 +697,7 @@
       "grain": "week",
       "period": "2026-W39",
       "period_start": "2026-09-21",
-      "count": 12,
+      "count": 34,
       "partial": false
     },
     {
@@ -797,7 +707,7 @@
       "grain": "week",
       "period": "2026-W40",
       "period_start": "2026-09-28",
-      "count": 69,
+      "count": 104,
       "partial": false
     },
     {
@@ -807,7 +717,97 @@
       "grain": "week",
       "period": "2026-W41",
       "period_start": "2026-10-05",
-      "count": 9,
+      "count": 31,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W42",
+      "period_start": "2026-10-12",
+      "count": 23,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W43",
+      "period_start": "2026-10-19",
+      "count": 29,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W44",
+      "period_start": "2026-10-26",
+      "count": 106,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W45",
+      "period_start": "2026-11-02",
+      "count": 24,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W46",
+      "period_start": "2026-11-09",
+      "count": 19,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W47",
+      "period_start": "2026-11-16",
+      "count": 21,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W48",
+      "period_start": "2026-11-23",
+      "count": 20,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W49",
+      "period_start": "2026-11-30",
+      "count": 95,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W50",
+      "period_start": "2026-12-07",
+      "count": 10,
       "partial": false
     },
     {
@@ -897,7 +897,7 @@
       "grain": "year",
       "period": "2024",
       "period_start": "2024-01-01",
-      "count": 2524,
+      "count": 2523,
       "partial": false
     },
     {
@@ -907,7 +907,7 @@
       "grain": "year",
       "period": "2025",
       "period_start": "2025-01-01",
-      "count": 2187,
+      "count": 2193,
       "partial": false
     },
     {
@@ -917,98 +917,8 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1443,
+      "count": 1795,
       "partial": true
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W26",
-      "period_start": "2026-06-22",
-      "count": 21,
-      "partial": false
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W27",
-      "period_start": "2026-06-29",
-      "count": 119,
-      "partial": false
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W28",
-      "period_start": "2026-07-06",
-      "count": 25,
-      "partial": false
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W29",
-      "period_start": "2026-07-13",
-      "count": 22,
-      "partial": false
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W30",
-      "period_start": "2026-07-20",
-      "count": 23,
-      "partial": false
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W31",
-      "period_start": "2026-07-27",
-      "count": 76,
-      "partial": false
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W32",
-      "period_start": "2026-08-03",
-      "count": 19,
-      "partial": false
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W33",
-      "period_start": "2026-08-10",
-      "count": 26,
-      "partial": false
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W34",
-      "period_start": "2026-08-17",
-      "count": 18,
-      "partial": false
     },
     {
       "topic": "psoriasis",
@@ -1017,7 +927,7 @@
       "grain": "week",
       "period": "2026-W35",
       "period_start": "2026-08-24",
-      "count": 17,
+      "count": 25,
       "partial": false
     },
     {
@@ -1027,7 +937,7 @@
       "grain": "week",
       "period": "2026-W36",
       "period_start": "2026-08-31",
-      "count": 104,
+      "count": 117,
       "partial": false
     },
     {
@@ -1037,7 +947,7 @@
       "grain": "week",
       "period": "2026-W37",
       "period_start": "2026-09-07",
-      "count": 16,
+      "count": 30,
       "partial": false
     },
     {
@@ -1047,7 +957,7 @@
       "grain": "week",
       "period": "2026-W38",
       "period_start": "2026-09-14",
-      "count": 12,
+      "count": 23,
       "partial": false
     },
     {
@@ -1057,7 +967,7 @@
       "grain": "week",
       "period": "2026-W39",
       "period_start": "2026-09-21",
-      "count": 6,
+      "count": 19,
       "partial": false
     },
     {
@@ -1067,7 +977,7 @@
       "grain": "week",
       "period": "2026-W40",
       "period_start": "2026-09-28",
-      "count": 64,
+      "count": 97,
       "partial": false
     },
     {
@@ -1077,7 +987,97 @@
       "grain": "week",
       "period": "2026-W41",
       "period_start": "2026-10-05",
-      "count": 6,
+      "count": 21,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W42",
+      "period_start": "2026-10-12",
+      "count": 24,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W43",
+      "period_start": "2026-10-19",
+      "count": 18,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W44",
+      "period_start": "2026-10-26",
+      "count": 101,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W45",
+      "period_start": "2026-11-02",
+      "count": 13,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W46",
+      "period_start": "2026-11-09",
+      "count": 17,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W47",
+      "period_start": "2026-11-16",
+      "count": 17,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W48",
+      "period_start": "2026-11-23",
+      "count": 9,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W49",
+      "period_start": "2026-11-30",
+      "count": 125,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W50",
+      "period_start": "2026-12-07",
+      "count": 9,
       "partial": false
     },
     {
@@ -1167,7 +1167,7 @@
       "grain": "year",
       "period": "2024",
       "period_start": "2024-01-01",
-      "count": 2289,
+      "count": 2290,
       "partial": false
     },
     {
@@ -1177,7 +1177,7 @@
       "grain": "year",
       "period": "2025",
       "period_start": "2025-01-01",
-      "count": 2213,
+      "count": 2214,
       "partial": false
     },
     {
@@ -1187,98 +1187,8 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1710,
+      "count": 2044,
       "partial": true
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W26",
-      "period_start": "2026-06-22",
-      "count": 32,
-      "partial": false
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W27",
-      "period_start": "2026-06-29",
-      "count": 142,
-      "partial": false
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W28",
-      "period_start": "2026-07-06",
-      "count": 34,
-      "partial": false
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W29",
-      "period_start": "2026-07-13",
-      "count": 26,
-      "partial": false
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W30",
-      "period_start": "2026-07-20",
-      "count": 31,
-      "partial": false
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W31",
-      "period_start": "2026-07-27",
-      "count": 99,
-      "partial": false
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W32",
-      "period_start": "2026-08-03",
-      "count": 21,
-      "partial": false
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W33",
-      "period_start": "2026-08-10",
-      "count": 31,
-      "partial": false
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W34",
-      "period_start": "2026-08-17",
-      "count": 30,
-      "partial": false
     },
     {
       "topic": "lupus",
@@ -1287,7 +1197,7 @@
       "grain": "week",
       "period": "2026-W35",
       "period_start": "2026-08-24",
-      "count": 24,
+      "count": 29,
       "partial": false
     },
     {
@@ -1297,7 +1207,7 @@
       "grain": "week",
       "period": "2026-W36",
       "period_start": "2026-08-31",
-      "count": 101,
+      "count": 112,
       "partial": false
     },
     {
@@ -1307,7 +1217,7 @@
       "grain": "week",
       "period": "2026-W37",
       "period_start": "2026-09-07",
-      "count": 23,
+      "count": 37,
       "partial": false
     },
     {
@@ -1317,7 +1227,7 @@
       "grain": "week",
       "period": "2026-W38",
       "period_start": "2026-09-14",
-      "count": 21,
+      "count": 33,
       "partial": false
     },
     {
@@ -1327,7 +1237,7 @@
       "grain": "week",
       "period": "2026-W39",
       "period_start": "2026-09-21",
-      "count": 27,
+      "count": 43,
       "partial": false
     },
     {
@@ -1337,7 +1247,7 @@
       "grain": "week",
       "period": "2026-W40",
       "period_start": "2026-09-28",
-      "count": 101,
+      "count": 130,
       "partial": false
     },
     {
@@ -1347,7 +1257,97 @@
       "grain": "week",
       "period": "2026-W41",
       "period_start": "2026-10-05",
-      "count": 4,
+      "count": 19,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W42",
+      "period_start": "2026-10-12",
+      "count": 17,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W43",
+      "period_start": "2026-10-19",
+      "count": 14,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W44",
+      "period_start": "2026-10-26",
+      "count": 90,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W45",
+      "period_start": "2026-11-02",
+      "count": 28,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W46",
+      "period_start": "2026-11-09",
+      "count": 17,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W47",
+      "period_start": "2026-11-16",
+      "count": 11,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W48",
+      "period_start": "2026-11-23",
+      "count": 13,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W49",
+      "period_start": "2026-11-30",
+      "count": 99,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W50",
+      "period_start": "2026-12-07",
+      "count": 7,
       "partial": false
     },
     {
@@ -1437,7 +1437,7 @@
       "grain": "year",
       "period": "2024",
       "period_start": "2024-01-01",
-      "count": 1484,
+      "count": 1486,
       "partial": false
     },
     {
@@ -1447,7 +1447,7 @@
       "grain": "year",
       "period": "2025",
       "period_start": "2025-01-01",
-      "count": 1633,
+      "count": 1640,
       "partial": false
     },
     {
@@ -1457,7 +1457,7 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1308,
+      "count": 1600,
       "partial": true
     },
     {
@@ -1567,7 +1567,7 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 162,
+      "count": 207,
       "partial": true
     },
     {
@@ -1647,7 +1647,7 @@
       "grain": "year",
       "period": "2023",
       "period_start": "2023-01-01",
-      "count": 2007,
+      "count": 2008,
       "partial": false
     },
     {
@@ -1657,7 +1657,7 @@
       "grain": "year",
       "period": "2024",
       "period_start": "2024-01-01",
-      "count": 1834,
+      "count": 1833,
       "partial": false
     },
     {
@@ -1667,7 +1667,7 @@
       "grain": "year",
       "period": "2025",
       "period_start": "2025-01-01",
-      "count": 1882,
+      "count": 1881,
       "partial": false
     },
     {
@@ -1677,7 +1677,7 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1521,
+      "count": 1869,
       "partial": true
     },
     {
@@ -1777,7 +1777,7 @@
       "grain": "year",
       "period": "2025",
       "period_start": "2025-01-01",
-      "count": 1885,
+      "count": 1886,
       "partial": false
     },
     {
@@ -1787,7 +1787,7 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1595,
+      "count": 1928,
       "partial": true
     },
     {
@@ -1867,7 +1867,7 @@
       "grain": "year",
       "period": "2023",
       "period_start": "2023-01-01",
-      "count": 1446,
+      "count": 1445,
       "partial": false
     },
     {
@@ -1887,7 +1887,7 @@
       "grain": "year",
       "period": "2025",
       "period_start": "2025-01-01",
-      "count": 1761,
+      "count": 1760,
       "partial": false
     },
     {
@@ -1897,7 +1897,7 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1542,
+      "count": 1928,
       "partial": true
     }
   ],
@@ -1999,7 +1999,7 @@
       "grain": "year",
       "period": "2025",
       "period_start": "2025-01-01",
-      "count": 3900,
+      "count": 3905,
       "partial": false
     },
     {
@@ -2009,98 +2009,8 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 2847,
+      "count": 3444,
       "partial": true
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W26",
-      "period_start": "2026-06-22",
-      "count": 64,
-      "partial": false
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W27",
-      "period_start": "2026-06-29",
-      "count": 235,
-      "partial": false
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W28",
-      "period_start": "2026-07-06",
-      "count": 52,
-      "partial": false
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W29",
-      "period_start": "2026-07-13",
-      "count": 50,
-      "partial": false
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W30",
-      "period_start": "2026-07-20",
-      "count": 55,
-      "partial": false
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W31",
-      "period_start": "2026-07-27",
-      "count": 184,
-      "partial": false
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W32",
-      "period_start": "2026-08-03",
-      "count": 46,
-      "partial": false
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W33",
-      "period_start": "2026-08-10",
-      "count": 32,
-      "partial": false
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W34",
-      "period_start": "2026-08-17",
-      "count": 39,
-      "partial": false
     },
     {
       "topic": "rheumatoid_arthritis",
@@ -2109,7 +2019,7 @@
       "grain": "week",
       "period": "2026-W35",
       "period_start": "2026-08-24",
-      "count": 36,
+      "count": 46,
       "partial": false
     },
     {
@@ -2119,7 +2029,7 @@
       "grain": "week",
       "period": "2026-W36",
       "period_start": "2026-08-31",
-      "count": 206,
+      "count": 226,
       "partial": false
     },
     {
@@ -2129,7 +2039,7 @@
       "grain": "week",
       "period": "2026-W37",
       "period_start": "2026-09-07",
-      "count": 26,
+      "count": 44,
       "partial": false
     },
     {
@@ -2139,7 +2049,7 @@
       "grain": "week",
       "period": "2026-W38",
       "period_start": "2026-09-14",
-      "count": 29,
+      "count": 50,
       "partial": false
     },
     {
@@ -2149,7 +2059,7 @@
       "grain": "week",
       "period": "2026-W39",
       "period_start": "2026-09-21",
-      "count": 29,
+      "count": 56,
       "partial": false
     },
     {
@@ -2159,7 +2069,7 @@
       "grain": "week",
       "period": "2026-W40",
       "period_start": "2026-09-28",
-      "count": 145,
+      "count": 205,
       "partial": false
     },
     {
@@ -2169,7 +2079,97 @@
       "grain": "week",
       "period": "2026-W41",
       "period_start": "2026-10-05",
-      "count": 11,
+      "count": 35,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W42",
+      "period_start": "2026-10-12",
+      "count": 52,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W43",
+      "period_start": "2026-10-19",
+      "count": 31,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W44",
+      "period_start": "2026-10-26",
+      "count": 160,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W45",
+      "period_start": "2026-11-02",
+      "count": 45,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W46",
+      "period_start": "2026-11-09",
+      "count": 40,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W47",
+      "period_start": "2026-11-16",
+      "count": 30,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W48",
+      "period_start": "2026-11-23",
+      "count": 24,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W49",
+      "period_start": "2026-11-30",
+      "count": 163,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W50",
+      "period_start": "2026-12-07",
+      "count": 7,
       "partial": false
     },
     {
@@ -2269,7 +2269,7 @@
       "grain": "year",
       "period": "2025",
       "period_start": "2025-01-01",
-      "count": 1743,
+      "count": 1745,
       "partial": false
     },
     {
@@ -2279,98 +2279,8 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1199,
+      "count": 1440,
       "partial": true
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W26",
-      "period_start": "2026-06-22",
-      "count": 23,
-      "partial": false
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W27",
-      "period_start": "2026-06-29",
-      "count": 84,
-      "partial": false
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W28",
-      "period_start": "2026-07-06",
-      "count": 29,
-      "partial": false
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W29",
-      "period_start": "2026-07-13",
-      "count": 18,
-      "partial": false
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W30",
-      "period_start": "2026-07-20",
-      "count": 15,
-      "partial": false
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W31",
-      "period_start": "2026-07-27",
-      "count": 91,
-      "partial": false
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W32",
-      "period_start": "2026-08-03",
-      "count": 7,
-      "partial": false
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W33",
-      "period_start": "2026-08-10",
-      "count": 14,
-      "partial": false
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W34",
-      "period_start": "2026-08-17",
-      "count": 10,
-      "partial": false
     },
     {
       "topic": "crohns_disease",
@@ -2379,7 +2289,7 @@
       "grain": "week",
       "period": "2026-W35",
       "period_start": "2026-08-24",
-      "count": 6,
+      "count": 12,
       "partial": false
     },
     {
@@ -2389,7 +2299,7 @@
       "grain": "week",
       "period": "2026-W36",
       "period_start": "2026-08-31",
-      "count": 79,
+      "count": 94,
       "partial": false
     },
     {
@@ -2399,7 +2309,7 @@
       "grain": "week",
       "period": "2026-W37",
       "period_start": "2026-09-07",
-      "count": 13,
+      "count": 17,
       "partial": false
     },
     {
@@ -2409,7 +2319,7 @@
       "grain": "week",
       "period": "2026-W38",
       "period_start": "2026-09-14",
-      "count": 7,
+      "count": 20,
       "partial": false
     },
     {
@@ -2419,7 +2329,7 @@
       "grain": "week",
       "period": "2026-W39",
       "period_start": "2026-09-21",
-      "count": 11,
+      "count": 27,
       "partial": false
     },
     {
@@ -2429,7 +2339,7 @@
       "grain": "week",
       "period": "2026-W40",
       "period_start": "2026-09-28",
-      "count": 52,
+      "count": 74,
       "partial": false
     },
     {
@@ -2439,7 +2349,97 @@
       "grain": "week",
       "period": "2026-W41",
       "period_start": "2026-10-05",
-      "count": 8,
+      "count": 22,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W42",
+      "period_start": "2026-10-12",
+      "count": 6,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W43",
+      "period_start": "2026-10-19",
+      "count": 14,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W44",
+      "period_start": "2026-10-26",
+      "count": 61,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W45",
+      "period_start": "2026-11-02",
+      "count": 18,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W46",
+      "period_start": "2026-11-09",
+      "count": 11,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W47",
+      "period_start": "2026-11-16",
+      "count": 3,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W48",
+      "period_start": "2026-11-23",
+      "count": 10,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W49",
+      "period_start": "2026-11-30",
+      "count": 60,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W50",
+      "period_start": "2026-12-07",
+      "count": 6,
       "partial": false
     },
     {
@@ -2539,7 +2539,7 @@
       "grain": "year",
       "period": "2025",
       "period_start": "2025-01-01",
-      "count": 2389,
+      "count": 2392,
       "partial": false
     },
     {
@@ -2549,98 +2549,8 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1613,
+      "count": 1997,
       "partial": true
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W26",
-      "period_start": "2026-06-22",
-      "count": 32,
-      "partial": false
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W27",
-      "period_start": "2026-06-29",
-      "count": 101,
-      "partial": false
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W28",
-      "period_start": "2026-07-06",
-      "count": 41,
-      "partial": false
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W29",
-      "period_start": "2026-07-13",
-      "count": 40,
-      "partial": false
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W30",
-      "period_start": "2026-07-20",
-      "count": 32,
-      "partial": false
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W31",
-      "period_start": "2026-07-27",
-      "count": 98,
-      "partial": false
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W32",
-      "period_start": "2026-08-03",
-      "count": 21,
-      "partial": false
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W33",
-      "period_start": "2026-08-10",
-      "count": 20,
-      "partial": false
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W34",
-      "period_start": "2026-08-17",
-      "count": 19,
-      "partial": false
     },
     {
       "topic": "ulcerative_colitis",
@@ -2649,7 +2559,7 @@
       "grain": "week",
       "period": "2026-W35",
       "period_start": "2026-08-24",
-      "count": 27,
+      "count": 39,
       "partial": false
     },
     {
@@ -2659,7 +2569,7 @@
       "grain": "week",
       "period": "2026-W36",
       "period_start": "2026-08-31",
-      "count": 98,
+      "count": 108,
       "partial": false
     },
     {
@@ -2669,7 +2579,7 @@
       "grain": "week",
       "period": "2026-W37",
       "period_start": "2026-09-07",
-      "count": 11,
+      "count": 20,
       "partial": false
     },
     {
@@ -2679,7 +2589,7 @@
       "grain": "week",
       "period": "2026-W38",
       "period_start": "2026-09-14",
-      "count": 21,
+      "count": 35,
       "partial": false
     },
     {
@@ -2689,7 +2599,7 @@
       "grain": "week",
       "period": "2026-W39",
       "period_start": "2026-09-21",
-      "count": 12,
+      "count": 34,
       "partial": false
     },
     {
@@ -2699,7 +2609,7 @@
       "grain": "week",
       "period": "2026-W40",
       "period_start": "2026-09-28",
-      "count": 69,
+      "count": 104,
       "partial": false
     },
     {
@@ -2709,7 +2619,97 @@
       "grain": "week",
       "period": "2026-W41",
       "period_start": "2026-10-05",
-      "count": 9,
+      "count": 31,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W42",
+      "period_start": "2026-10-12",
+      "count": 23,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W43",
+      "period_start": "2026-10-19",
+      "count": 29,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W44",
+      "period_start": "2026-10-26",
+      "count": 106,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W45",
+      "period_start": "2026-11-02",
+      "count": 24,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W46",
+      "period_start": "2026-11-09",
+      "count": 19,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W47",
+      "period_start": "2026-11-16",
+      "count": 21,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W48",
+      "period_start": "2026-11-23",
+      "count": 20,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W49",
+      "period_start": "2026-11-30",
+      "count": 95,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W50",
+      "period_start": "2026-12-07",
+      "count": 10,
       "partial": false
     },
     {
@@ -2799,7 +2799,7 @@
       "grain": "year",
       "period": "2024",
       "period_start": "2024-01-01",
-      "count": 2524,
+      "count": 2523,
       "partial": false
     },
     {
@@ -2809,7 +2809,7 @@
       "grain": "year",
       "period": "2025",
       "period_start": "2025-01-01",
-      "count": 2187,
+      "count": 2193,
       "partial": false
     },
     {
@@ -2819,98 +2819,8 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1443,
+      "count": 1795,
       "partial": true
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W26",
-      "period_start": "2026-06-22",
-      "count": 21,
-      "partial": false
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W27",
-      "period_start": "2026-06-29",
-      "count": 119,
-      "partial": false
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W28",
-      "period_start": "2026-07-06",
-      "count": 25,
-      "partial": false
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W29",
-      "period_start": "2026-07-13",
-      "count": 22,
-      "partial": false
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W30",
-      "period_start": "2026-07-20",
-      "count": 23,
-      "partial": false
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W31",
-      "period_start": "2026-07-27",
-      "count": 76,
-      "partial": false
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W32",
-      "period_start": "2026-08-03",
-      "count": 19,
-      "partial": false
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W33",
-      "period_start": "2026-08-10",
-      "count": 26,
-      "partial": false
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W34",
-      "period_start": "2026-08-17",
-      "count": 18,
-      "partial": false
     },
     {
       "topic": "psoriasis",
@@ -2919,7 +2829,7 @@
       "grain": "week",
       "period": "2026-W35",
       "period_start": "2026-08-24",
-      "count": 17,
+      "count": 25,
       "partial": false
     },
     {
@@ -2929,7 +2839,7 @@
       "grain": "week",
       "period": "2026-W36",
       "period_start": "2026-08-31",
-      "count": 104,
+      "count": 117,
       "partial": false
     },
     {
@@ -2939,7 +2849,7 @@
       "grain": "week",
       "period": "2026-W37",
       "period_start": "2026-09-07",
-      "count": 16,
+      "count": 30,
       "partial": false
     },
     {
@@ -2949,7 +2859,7 @@
       "grain": "week",
       "period": "2026-W38",
       "period_start": "2026-09-14",
-      "count": 12,
+      "count": 23,
       "partial": false
     },
     {
@@ -2959,7 +2869,7 @@
       "grain": "week",
       "period": "2026-W39",
       "period_start": "2026-09-21",
-      "count": 6,
+      "count": 19,
       "partial": false
     },
     {
@@ -2969,7 +2879,7 @@
       "grain": "week",
       "period": "2026-W40",
       "period_start": "2026-09-28",
-      "count": 64,
+      "count": 97,
       "partial": false
     },
     {
@@ -2979,7 +2889,97 @@
       "grain": "week",
       "period": "2026-W41",
       "period_start": "2026-10-05",
-      "count": 6,
+      "count": 21,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W42",
+      "period_start": "2026-10-12",
+      "count": 24,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W43",
+      "period_start": "2026-10-19",
+      "count": 18,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W44",
+      "period_start": "2026-10-26",
+      "count": 101,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W45",
+      "period_start": "2026-11-02",
+      "count": 13,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W46",
+      "period_start": "2026-11-09",
+      "count": 17,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W47",
+      "period_start": "2026-11-16",
+      "count": 17,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W48",
+      "period_start": "2026-11-23",
+      "count": 9,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W49",
+      "period_start": "2026-11-30",
+      "count": 125,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W50",
+      "period_start": "2026-12-07",
+      "count": 9,
       "partial": false
     },
     {
@@ -3069,7 +3069,7 @@
       "grain": "year",
       "period": "2024",
       "period_start": "2024-01-01",
-      "count": 2289,
+      "count": 2290,
       "partial": false
     },
     {
@@ -3079,7 +3079,7 @@
       "grain": "year",
       "period": "2025",
       "period_start": "2025-01-01",
-      "count": 2213,
+      "count": 2214,
       "partial": false
     },
     {
@@ -3089,98 +3089,8 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1710,
+      "count": 2044,
       "partial": true
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W26",
-      "period_start": "2026-06-22",
-      "count": 32,
-      "partial": false
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W27",
-      "period_start": "2026-06-29",
-      "count": 142,
-      "partial": false
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W28",
-      "period_start": "2026-07-06",
-      "count": 34,
-      "partial": false
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W29",
-      "period_start": "2026-07-13",
-      "count": 26,
-      "partial": false
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W30",
-      "period_start": "2026-07-20",
-      "count": 31,
-      "partial": false
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W31",
-      "period_start": "2026-07-27",
-      "count": 99,
-      "partial": false
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W32",
-      "period_start": "2026-08-03",
-      "count": 21,
-      "partial": false
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W33",
-      "period_start": "2026-08-10",
-      "count": 31,
-      "partial": false
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "topic_type": "condition",
-      "grain": "week",
-      "period": "2026-W34",
-      "period_start": "2026-08-17",
-      "count": 30,
-      "partial": false
     },
     {
       "topic": "lupus",
@@ -3189,7 +3099,7 @@
       "grain": "week",
       "period": "2026-W35",
       "period_start": "2026-08-24",
-      "count": 24,
+      "count": 29,
       "partial": false
     },
     {
@@ -3199,7 +3109,7 @@
       "grain": "week",
       "period": "2026-W36",
       "period_start": "2026-08-31",
-      "count": 101,
+      "count": 112,
       "partial": false
     },
     {
@@ -3209,7 +3119,7 @@
       "grain": "week",
       "period": "2026-W37",
       "period_start": "2026-09-07",
-      "count": 23,
+      "count": 37,
       "partial": false
     },
     {
@@ -3219,7 +3129,7 @@
       "grain": "week",
       "period": "2026-W38",
       "period_start": "2026-09-14",
-      "count": 21,
+      "count": 33,
       "partial": false
     },
     {
@@ -3229,7 +3139,7 @@
       "grain": "week",
       "period": "2026-W39",
       "period_start": "2026-09-21",
-      "count": 27,
+      "count": 43,
       "partial": false
     },
     {
@@ -3239,7 +3149,7 @@
       "grain": "week",
       "period": "2026-W40",
       "period_start": "2026-09-28",
-      "count": 101,
+      "count": 130,
       "partial": false
     },
     {
@@ -3249,7 +3159,97 @@
       "grain": "week",
       "period": "2026-W41",
       "period_start": "2026-10-05",
-      "count": 4,
+      "count": 19,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W42",
+      "period_start": "2026-10-12",
+      "count": 17,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W43",
+      "period_start": "2026-10-19",
+      "count": 14,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W44",
+      "period_start": "2026-10-26",
+      "count": 90,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W45",
+      "period_start": "2026-11-02",
+      "count": 28,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W46",
+      "period_start": "2026-11-09",
+      "count": 17,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W47",
+      "period_start": "2026-11-16",
+      "count": 11,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W48",
+      "period_start": "2026-11-23",
+      "count": 13,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W49",
+      "period_start": "2026-11-30",
+      "count": 99,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "topic_type": "condition",
+      "grain": "week",
+      "period": "2026-W50",
+      "period_start": "2026-12-07",
+      "count": 7,
       "partial": false
     },
     {
@@ -3339,7 +3339,7 @@
       "grain": "year",
       "period": "2024",
       "period_start": "2024-01-01",
-      "count": 1484,
+      "count": 1486,
       "partial": false
     },
     {
@@ -3349,7 +3349,7 @@
       "grain": "year",
       "period": "2025",
       "period_start": "2025-01-01",
-      "count": 1633,
+      "count": 1640,
       "partial": false
     },
     {
@@ -3359,7 +3359,7 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1308,
+      "count": 1600,
       "partial": true
     },
     {
@@ -3469,7 +3469,7 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 162,
+      "count": 207,
       "partial": true
     },
     {
@@ -3549,7 +3549,7 @@
       "grain": "year",
       "period": "2023",
       "period_start": "2023-01-01",
-      "count": 2007,
+      "count": 2008,
       "partial": false
     },
     {
@@ -3559,7 +3559,7 @@
       "grain": "year",
       "period": "2024",
       "period_start": "2024-01-01",
-      "count": 1834,
+      "count": 1833,
       "partial": false
     },
     {
@@ -3569,7 +3569,7 @@
       "grain": "year",
       "period": "2025",
       "period_start": "2025-01-01",
-      "count": 1882,
+      "count": 1881,
       "partial": false
     },
     {
@@ -3579,7 +3579,7 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1521,
+      "count": 1869,
       "partial": true
     },
     {
@@ -3679,7 +3679,7 @@
       "grain": "year",
       "period": "2025",
       "period_start": "2025-01-01",
-      "count": 1885,
+      "count": 1886,
       "partial": false
     },
     {
@@ -3689,7 +3689,7 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1595,
+      "count": 1928,
       "partial": true
     },
     {
@@ -3769,7 +3769,7 @@
       "grain": "year",
       "period": "2023",
       "period_start": "2023-01-01",
-      "count": 1446,
+      "count": 1445,
       "partial": false
     },
     {
@@ -3789,7 +3789,7 @@
       "grain": "year",
       "period": "2025",
       "period_start": "2025-01-01",
-      "count": 1761,
+      "count": 1760,
       "partial": false
     },
     {
@@ -3799,7 +3799,7 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1542,
+      "count": 1928,
       "partial": true
     }
   ],
@@ -3873,7 +3873,7 @@
       "grain": "year",
       "period": "2023",
       "period_start": "2023-01-01",
-      "count": 166,
+      "count": 165,
       "partial": false
     },
     {
@@ -3882,7 +3882,7 @@
       "grain": "year",
       "period": "2024",
       "period_start": "2024-01-01",
-      "count": 159,
+      "count": 165,
       "partial": false
     },
     {
@@ -3891,7 +3891,7 @@
       "grain": "year",
       "period": "2025",
       "period_start": "2025-01-01",
-      "count": 179,
+      "count": 183,
       "partial": false
     },
     {
@@ -3900,89 +3900,8 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 156,
+      "count": 174,
       "partial": true
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "grain": "week",
-      "period": "2026-W26",
-      "period_start": "2026-06-22",
-      "count": 1,
-      "partial": false
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "grain": "week",
-      "period": "2026-W27",
-      "period_start": "2026-06-29",
-      "count": 5,
-      "partial": false
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "grain": "week",
-      "period": "2026-W28",
-      "period_start": "2026-07-06",
-      "count": 1,
-      "partial": false
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "grain": "week",
-      "period": "2026-W29",
-      "period_start": "2026-07-13",
-      "count": 5,
-      "partial": false
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "grain": "week",
-      "period": "2026-W30",
-      "period_start": "2026-07-20",
-      "count": 2,
-      "partial": false
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "grain": "week",
-      "period": "2026-W31",
-      "period_start": "2026-07-27",
-      "count": 3,
-      "partial": false
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "grain": "week",
-      "period": "2026-W32",
-      "period_start": "2026-08-03",
-      "count": 0,
-      "partial": false
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "grain": "week",
-      "period": "2026-W33",
-      "period_start": "2026-08-10",
-      "count": 2,
-      "partial": false
-    },
-    {
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "grain": "week",
-      "period": "2026-W34",
-      "period_start": "2026-08-17",
-      "count": 2,
-      "partial": false
     },
     {
       "topic": "rheumatoid_arthritis",
@@ -3999,7 +3918,7 @@
       "grain": "week",
       "period": "2026-W36",
       "period_start": "2026-08-31",
-      "count": 13,
+      "count": 9,
       "partial": false
     },
     {
@@ -4017,7 +3936,7 @@
       "grain": "week",
       "period": "2026-W38",
       "period_start": "2026-09-14",
-      "count": 3,
+      "count": 2,
       "partial": false
     },
     {
@@ -4026,7 +3945,7 @@
       "grain": "week",
       "period": "2026-W39",
       "period_start": "2026-09-21",
-      "count": 2,
+      "count": 4,
       "partial": false
     },
     {
@@ -4035,7 +3954,7 @@
       "grain": "week",
       "period": "2026-W40",
       "period_start": "2026-09-28",
-      "count": 13,
+      "count": 12,
       "partial": false
     },
     {
@@ -4044,6 +3963,87 @@
       "grain": "week",
       "period": "2026-W41",
       "period_start": "2026-10-05",
+      "count": 1,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "grain": "week",
+      "period": "2026-W42",
+      "period_start": "2026-10-12",
+      "count": 4,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "grain": "week",
+      "period": "2026-W43",
+      "period_start": "2026-10-19",
+      "count": 1,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "grain": "week",
+      "period": "2026-W44",
+      "period_start": "2026-10-26",
+      "count": 4,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "grain": "week",
+      "period": "2026-W45",
+      "period_start": "2026-11-02",
+      "count": 1,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "grain": "week",
+      "period": "2026-W46",
+      "period_start": "2026-11-09",
+      "count": 2,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "grain": "week",
+      "period": "2026-W47",
+      "period_start": "2026-11-16",
+      "count": 2,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "grain": "week",
+      "period": "2026-W48",
+      "period_start": "2026-11-23",
+      "count": 4,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "grain": "week",
+      "period": "2026-W49",
+      "period_start": "2026-11-30",
+      "count": 15,
+      "partial": false
+    },
+    {
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "grain": "week",
+      "period": "2026-W50",
+      "period_start": "2026-12-07",
       "count": 1,
       "partial": false
     },
@@ -4089,7 +4089,7 @@
       "grain": "year",
       "period": "2020",
       "period_start": "2020-01-01",
-      "count": 114,
+      "count": 115,
       "partial": false
     },
     {
@@ -4107,7 +4107,7 @@
       "grain": "year",
       "period": "2022",
       "period_start": "2022-01-01",
-      "count": 129,
+      "count": 130,
       "partial": false
     },
     {
@@ -4116,7 +4116,7 @@
       "grain": "year",
       "period": "2023",
       "period_start": "2023-01-01",
-      "count": 106,
+      "count": 108,
       "partial": false
     },
     {
@@ -4134,7 +4134,7 @@
       "grain": "year",
       "period": "2025",
       "period_start": "2025-01-01",
-      "count": 144,
+      "count": 143,
       "partial": false
     },
     {
@@ -4143,89 +4143,8 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 135,
+      "count": 150,
       "partial": true
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "grain": "week",
-      "period": "2026-W26",
-      "period_start": "2026-06-22",
-      "count": 0,
-      "partial": false
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "grain": "week",
-      "period": "2026-W27",
-      "period_start": "2026-06-29",
-      "count": 1,
-      "partial": false
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "grain": "week",
-      "period": "2026-W28",
-      "period_start": "2026-07-06",
-      "count": 2,
-      "partial": false
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "grain": "week",
-      "period": "2026-W29",
-      "period_start": "2026-07-13",
-      "count": 1,
-      "partial": false
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "grain": "week",
-      "period": "2026-W30",
-      "period_start": "2026-07-20",
-      "count": 1,
-      "partial": false
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "grain": "week",
-      "period": "2026-W31",
-      "period_start": "2026-07-27",
-      "count": 6,
-      "partial": false
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "grain": "week",
-      "period": "2026-W32",
-      "period_start": "2026-08-03",
-      "count": 4,
-      "partial": false
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "grain": "week",
-      "period": "2026-W33",
-      "period_start": "2026-08-10",
-      "count": 3,
-      "partial": false
-    },
-    {
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "grain": "week",
-      "period": "2026-W34",
-      "period_start": "2026-08-17",
-      "count": 3,
-      "partial": false
     },
     {
       "topic": "crohns_disease",
@@ -4233,7 +4152,7 @@
       "grain": "week",
       "period": "2026-W35",
       "period_start": "2026-08-24",
-      "count": 1,
+      "count": 0,
       "partial": false
     },
     {
@@ -4242,7 +4161,7 @@
       "grain": "week",
       "period": "2026-W36",
       "period_start": "2026-08-31",
-      "count": 10,
+      "count": 8,
       "partial": false
     },
     {
@@ -4269,7 +4188,7 @@
       "grain": "week",
       "period": "2026-W39",
       "period_start": "2026-09-21",
-      "count": 2,
+      "count": 3,
       "partial": false
     },
     {
@@ -4278,7 +4197,7 @@
       "grain": "week",
       "period": "2026-W40",
       "period_start": "2026-09-28",
-      "count": 9,
+      "count": 11,
       "partial": false
     },
     {
@@ -4287,6 +4206,87 @@
       "grain": "week",
       "period": "2026-W41",
       "period_start": "2026-10-05",
+      "count": 1,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "grain": "week",
+      "period": "2026-W42",
+      "period_start": "2026-10-12",
+      "count": 2,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "grain": "week",
+      "period": "2026-W43",
+      "period_start": "2026-10-19",
+      "count": 1,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "grain": "week",
+      "period": "2026-W44",
+      "period_start": "2026-10-26",
+      "count": 9,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "grain": "week",
+      "period": "2026-W45",
+      "period_start": "2026-11-02",
+      "count": 5,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "grain": "week",
+      "period": "2026-W46",
+      "period_start": "2026-11-09",
+      "count": 3,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "grain": "week",
+      "period": "2026-W47",
+      "period_start": "2026-11-16",
+      "count": 0,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "grain": "week",
+      "period": "2026-W48",
+      "period_start": "2026-11-23",
+      "count": 3,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "grain": "week",
+      "period": "2026-W49",
+      "period_start": "2026-11-30",
+      "count": 2,
+      "partial": false
+    },
+    {
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "grain": "week",
+      "period": "2026-W50",
+      "period_start": "2026-12-07",
       "count": 1,
       "partial": false
     },
@@ -4323,7 +4323,7 @@
       "grain": "year",
       "period": "2019",
       "period_start": "2019-01-01",
-      "count": 115,
+      "count": 114,
       "partial": false
     },
     {
@@ -4341,7 +4341,7 @@
       "grain": "year",
       "period": "2021",
       "period_start": "2021-01-01",
-      "count": 111,
+      "count": 112,
       "partial": false
     },
     {
@@ -4350,7 +4350,7 @@
       "grain": "year",
       "period": "2022",
       "period_start": "2022-01-01",
-      "count": 119,
+      "count": 120,
       "partial": false
     },
     {
@@ -4359,7 +4359,7 @@
       "grain": "year",
       "period": "2023",
       "period_start": "2023-01-01",
-      "count": 113,
+      "count": 114,
       "partial": false
     },
     {
@@ -4368,7 +4368,7 @@
       "grain": "year",
       "period": "2024",
       "period_start": "2024-01-01",
-      "count": 136,
+      "count": 138,
       "partial": false
     },
     {
@@ -4377,7 +4377,7 @@
       "grain": "year",
       "period": "2025",
       "period_start": "2025-01-01",
-      "count": 146,
+      "count": 145,
       "partial": false
     },
     {
@@ -4386,89 +4386,8 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 156,
+      "count": 186,
       "partial": true
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "grain": "week",
-      "period": "2026-W26",
-      "period_start": "2026-06-22",
-      "count": 0,
-      "partial": false
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "grain": "week",
-      "period": "2026-W27",
-      "period_start": "2026-06-29",
-      "count": 3,
-      "partial": false
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "grain": "week",
-      "period": "2026-W28",
-      "period_start": "2026-07-06",
-      "count": 1,
-      "partial": false
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "grain": "week",
-      "period": "2026-W29",
-      "period_start": "2026-07-13",
-      "count": 1,
-      "partial": false
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "grain": "week",
-      "period": "2026-W30",
-      "period_start": "2026-07-20",
-      "count": 3,
-      "partial": false
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "grain": "week",
-      "period": "2026-W31",
-      "period_start": "2026-07-27",
-      "count": 11,
-      "partial": false
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "grain": "week",
-      "period": "2026-W32",
-      "period_start": "2026-08-03",
-      "count": 5,
-      "partial": false
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "grain": "week",
-      "period": "2026-W33",
-      "period_start": "2026-08-10",
-      "count": 4,
-      "partial": false
-    },
-    {
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "grain": "week",
-      "period": "2026-W34",
-      "period_start": "2026-08-17",
-      "count": 3,
-      "partial": false
     },
     {
       "topic": "ulcerative_colitis",
@@ -4476,7 +4395,7 @@
       "grain": "week",
       "period": "2026-W35",
       "period_start": "2026-08-24",
-      "count": 3,
+      "count": 2,
       "partial": false
     },
     {
@@ -4485,7 +4404,7 @@
       "grain": "week",
       "period": "2026-W36",
       "period_start": "2026-08-31",
-      "count": 8,
+      "count": 10,
       "partial": false
     },
     {
@@ -4494,7 +4413,7 @@
       "grain": "week",
       "period": "2026-W37",
       "period_start": "2026-09-07",
-      "count": 2,
+      "count": 4,
       "partial": false
     },
     {
@@ -4503,7 +4422,7 @@
       "grain": "week",
       "period": "2026-W38",
       "period_start": "2026-09-14",
-      "count": 3,
+      "count": 4,
       "partial": false
     },
     {
@@ -4521,7 +4440,7 @@
       "grain": "week",
       "period": "2026-W40",
       "period_start": "2026-09-28",
-      "count": 9,
+      "count": 11,
       "partial": false
     },
     {
@@ -4530,6 +4449,87 @@
       "grain": "week",
       "period": "2026-W41",
       "period_start": "2026-10-05",
+      "count": 2,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "grain": "week",
+      "period": "2026-W42",
+      "period_start": "2026-10-12",
+      "count": 2,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "grain": "week",
+      "period": "2026-W43",
+      "period_start": "2026-10-19",
+      "count": 1,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "grain": "week",
+      "period": "2026-W44",
+      "period_start": "2026-10-26",
+      "count": 10,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "grain": "week",
+      "period": "2026-W45",
+      "period_start": "2026-11-02",
+      "count": 5,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "grain": "week",
+      "period": "2026-W46",
+      "period_start": "2026-11-09",
+      "count": 3,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "grain": "week",
+      "period": "2026-W47",
+      "period_start": "2026-11-16",
+      "count": 0,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "grain": "week",
+      "period": "2026-W48",
+      "period_start": "2026-11-23",
+      "count": 2,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "grain": "week",
+      "period": "2026-W49",
+      "period_start": "2026-11-30",
+      "count": 7,
+      "partial": false
+    },
+    {
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "grain": "week",
+      "period": "2026-W50",
+      "period_start": "2026-12-07",
       "count": 2,
       "partial": false
     },
@@ -4602,7 +4602,7 @@
       "grain": "year",
       "period": "2023",
       "period_start": "2023-01-01",
-      "count": 136,
+      "count": 138,
       "partial": false
     },
     {
@@ -4611,7 +4611,7 @@
       "grain": "year",
       "period": "2024",
       "period_start": "2024-01-01",
-      "count": 121,
+      "count": 122,
       "partial": false
     },
     {
@@ -4620,7 +4620,7 @@
       "grain": "year",
       "period": "2025",
       "period_start": "2025-01-01",
-      "count": 155,
+      "count": 161,
       "partial": false
     },
     {
@@ -4629,89 +4629,8 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 123,
+      "count": 142,
       "partial": true
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "grain": "week",
-      "period": "2026-W26",
-      "period_start": "2026-06-22",
-      "count": 0,
-      "partial": false
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "grain": "week",
-      "period": "2026-W27",
-      "period_start": "2026-06-29",
-      "count": 1,
-      "partial": false
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "grain": "week",
-      "period": "2026-W28",
-      "period_start": "2026-07-06",
-      "count": 1,
-      "partial": false
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "grain": "week",
-      "period": "2026-W29",
-      "period_start": "2026-07-13",
-      "count": 3,
-      "partial": false
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "grain": "week",
-      "period": "2026-W30",
-      "period_start": "2026-07-20",
-      "count": 1,
-      "partial": false
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "grain": "week",
-      "period": "2026-W31",
-      "period_start": "2026-07-27",
-      "count": 8,
-      "partial": false
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "grain": "week",
-      "period": "2026-W32",
-      "period_start": "2026-08-03",
-      "count": 3,
-      "partial": false
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "grain": "week",
-      "period": "2026-W33",
-      "period_start": "2026-08-10",
-      "count": 1,
-      "partial": false
-    },
-    {
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "grain": "week",
-      "period": "2026-W34",
-      "period_start": "2026-08-17",
-      "count": 1,
-      "partial": false
     },
     {
       "topic": "psoriasis",
@@ -4719,7 +4638,7 @@
       "grain": "week",
       "period": "2026-W35",
       "period_start": "2026-08-24",
-      "count": 0,
+      "count": 1,
       "partial": false
     },
     {
@@ -4728,7 +4647,7 @@
       "grain": "week",
       "period": "2026-W36",
       "period_start": "2026-08-31",
-      "count": 9,
+      "count": 11,
       "partial": false
     },
     {
@@ -4764,7 +4683,7 @@
       "grain": "week",
       "period": "2026-W40",
       "period_start": "2026-09-28",
-      "count": 8,
+      "count": 6,
       "partial": false
     },
     {
@@ -4773,6 +4692,87 @@
       "grain": "week",
       "period": "2026-W41",
       "period_start": "2026-10-05",
+      "count": 2,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "grain": "week",
+      "period": "2026-W42",
+      "period_start": "2026-10-12",
+      "count": 1,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "grain": "week",
+      "period": "2026-W43",
+      "period_start": "2026-10-19",
+      "count": 5,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "grain": "week",
+      "period": "2026-W44",
+      "period_start": "2026-10-26",
+      "count": 7,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "grain": "week",
+      "period": "2026-W45",
+      "period_start": "2026-11-02",
+      "count": 1,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "grain": "week",
+      "period": "2026-W46",
+      "period_start": "2026-11-09",
+      "count": 1,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "grain": "week",
+      "period": "2026-W47",
+      "period_start": "2026-11-16",
+      "count": 1,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "grain": "week",
+      "period": "2026-W48",
+      "period_start": "2026-11-23",
+      "count": 2,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "grain": "week",
+      "period": "2026-W49",
+      "period_start": "2026-11-30",
+      "count": 4,
+      "partial": false
+    },
+    {
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "grain": "week",
+      "period": "2026-W50",
+      "period_start": "2026-12-07",
       "count": 1,
       "partial": false
     },
@@ -4845,7 +4845,7 @@
       "grain": "year",
       "period": "2023",
       "period_start": "2023-01-01",
-      "count": 100,
+      "count": 101,
       "partial": false
     },
     {
@@ -4863,7 +4863,7 @@
       "grain": "year",
       "period": "2025",
       "period_start": "2025-01-01",
-      "count": 152,
+      "count": 155,
       "partial": false
     },
     {
@@ -4872,89 +4872,8 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 163,
+      "count": 180,
       "partial": true
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "grain": "week",
-      "period": "2026-W26",
-      "period_start": "2026-06-22",
-      "count": 2,
-      "partial": false
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "grain": "week",
-      "period": "2026-W27",
-      "period_start": "2026-06-29",
-      "count": 15,
-      "partial": false
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "grain": "week",
-      "period": "2026-W28",
-      "period_start": "2026-07-06",
-      "count": 0,
-      "partial": false
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "grain": "week",
-      "period": "2026-W29",
-      "period_start": "2026-07-13",
-      "count": 1,
-      "partial": false
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "grain": "week",
-      "period": "2026-W30",
-      "period_start": "2026-07-20",
-      "count": 1,
-      "partial": false
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "grain": "week",
-      "period": "2026-W31",
-      "period_start": "2026-07-27",
-      "count": 2,
-      "partial": false
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "grain": "week",
-      "period": "2026-W32",
-      "period_start": "2026-08-03",
-      "count": 0,
-      "partial": false
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "grain": "week",
-      "period": "2026-W33",
-      "period_start": "2026-08-10",
-      "count": 1,
-      "partial": false
-    },
-    {
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "grain": "week",
-      "period": "2026-W34",
-      "period_start": "2026-08-17",
-      "count": 1,
-      "partial": false
     },
     {
       "topic": "lupus",
@@ -4962,7 +4881,7 @@
       "grain": "week",
       "period": "2026-W35",
       "period_start": "2026-08-24",
-      "count": 3,
+      "count": 4,
       "partial": false
     },
     {
@@ -4971,7 +4890,7 @@
       "grain": "week",
       "period": "2026-W36",
       "period_start": "2026-08-31",
-      "count": 12,
+      "count": 10,
       "partial": false
     },
     {
@@ -4998,7 +4917,7 @@
       "grain": "week",
       "period": "2026-W39",
       "period_start": "2026-09-21",
-      "count": 3,
+      "count": 4,
       "partial": false
     },
     {
@@ -5007,7 +4926,7 @@
       "grain": "week",
       "period": "2026-W40",
       "period_start": "2026-09-28",
-      "count": 11,
+      "count": 12,
       "partial": false
     },
     {
@@ -5016,6 +4935,87 @@
       "grain": "week",
       "period": "2026-W41",
       "period_start": "2026-10-05",
+      "count": 0,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "grain": "week",
+      "period": "2026-W42",
+      "period_start": "2026-10-12",
+      "count": 4,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "grain": "week",
+      "period": "2026-W43",
+      "period_start": "2026-10-19",
+      "count": 3,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "grain": "week",
+      "period": "2026-W44",
+      "period_start": "2026-10-26",
+      "count": 4,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "grain": "week",
+      "period": "2026-W45",
+      "period_start": "2026-11-02",
+      "count": 3,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "grain": "week",
+      "period": "2026-W46",
+      "period_start": "2026-11-09",
+      "count": 2,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "grain": "week",
+      "period": "2026-W47",
+      "period_start": "2026-11-16",
+      "count": 1,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "grain": "week",
+      "period": "2026-W48",
+      "period_start": "2026-11-23",
+      "count": 1,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "grain": "week",
+      "period": "2026-W49",
+      "period_start": "2026-11-30",
+      "count": 10,
+      "partial": false
+    },
+    {
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "grain": "week",
+      "period": "2026-W50",
+      "period_start": "2026-12-07",
       "count": 0,
       "partial": false
     }
@@ -5025,46 +5025,37 @@
       "topic": "fda_notices",
       "label": "FDA notices",
       "grain": "week",
-      "period_start": "2026-09-14",
-      "count": 1,
-      "partial": false,
-      "period": "2026-W38"
-    },
-    {
-      "topic": "fda_notices",
-      "label": "FDA notices",
-      "grain": "week",
-      "period_start": "2026-09-21",
-      "count": 9,
-      "partial": false,
-      "period": "2026-W39"
-    },
-    {
-      "topic": "fda_notices",
-      "label": "FDA notices",
-      "grain": "week",
-      "period_start": "2026-09-28",
+      "period_start": "2026-11-23",
       "count": 2,
       "partial": false,
-      "period": "2026-W40"
+      "period": "2026-W48"
     },
     {
       "topic": "fda_notices",
       "label": "FDA notices",
       "grain": "week",
-      "period_start": "2026-10-05",
-      "count": 4,
+      "period_start": "2026-11-30",
+      "count": 6,
       "partial": false,
-      "period": "2026-W41"
+      "period": "2026-W49"
     },
     {
       "topic": "fda_notices",
       "label": "FDA notices",
       "grain": "week",
-      "period_start": "2026-10-12",
-      "count": 24,
+      "period_start": "2026-12-07",
+      "count": 3,
       "partial": false,
-      "period": "2026-W42"
+      "period": "2026-W50"
+    },
+    {
+      "topic": "fda_notices",
+      "label": "FDA notices",
+      "grain": "week",
+      "period_start": "2026-12-14",
+      "count": 29,
+      "partial": false,
+      "period": "2026-W51"
     }
   ],
   "spikes": [
@@ -5072,26 +5063,26 @@
       "series": "publications",
       "topic": "rheumatoid_arthritis",
       "label": "Rheumatoid arthritis",
-      "period": "2026-W36",
-      "period_start": "2026-08-31",
-      "count": 206,
-      "baseline_mean": 61.75,
-      "baseline_sd": 50.053543,
-      "z": 2.881914,
-      "ratio": 3.336032,
+      "period": "2026-W49",
+      "period_start": "2026-11-30",
+      "count": 163,
+      "baseline_mean": 52.125,
+      "baseline_sd": 44.488963,
+      "z": 2.492191,
+      "ratio": 3.127098,
       "is_spike": true
     },
     {
       "series": "publications",
       "topic": "rheumatoid_arthritis",
       "label": "Rheumatoid arthritis",
-      "period": "2026-W41",
-      "period_start": "2026-10-05",
-      "count": 11,
-      "baseline_mean": 81.866667,
-      "baseline_sd": 72.036565,
-      "z": -0.98376,
-      "ratio": 0.134365,
+      "period": "2026-W50",
+      "period_start": "2026-12-07",
+      "count": 7,
+      "baseline_mean": 80.466667,
+      "baseline_sd": 69.603845,
+      "z": -1.055497,
+      "ratio": 0.086993,
       "is_spike": false,
       "latest": true,
       "reason": "within_baseline"
@@ -5100,179 +5091,153 @@
       "series": "publications",
       "topic": "crohns_disease",
       "label": "Crohn's disease",
-      "period": "2026-W41",
-      "period_start": "2026-10-05",
-      "count": 8,
-      "baseline_mean": 30.6,
-      "baseline_sd": 30.32632,
-      "z": -0.745227,
-      "ratio": 0.261438,
-      "is_spike": false,
-      "latest": true,
-      "reason": "within_baseline"
-    },
-    {
-      "series": "publications",
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "period": "2026-W36",
-      "period_start": "2026-08-31",
-      "count": 98,
-      "baseline_mean": 37.25,
-      "baseline_sd": 26.020596,
-      "z": 2.334689,
-      "ratio": 2.630872,
+      "period": "2026-W49",
+      "period_start": "2026-11-30",
+      "count": 60,
+      "baseline_mean": 18.125,
+      "baseline_sd": 18.372631,
+      "z": 2.279205,
+      "ratio": 3.310345,
       "is_spike": true
     },
     {
       "series": "publications",
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "period": "2026-W41",
-      "period_start": "2026-10-05",
-      "count": 9,
-      "baseline_mean": 42.8,
-      "baseline_sd": 32.357821,
-      "z": -1.04457,
-      "ratio": 0.21028,
-      "is_spike": false,
-      "latest": true,
-      "reason": "within_baseline"
-    },
-    {
-      "series": "publications",
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "period": "2026-W36",
-      "period_start": "2026-08-31",
-      "count": 104,
-      "baseline_mean": 28.25,
-      "baseline_sd": 19.56491,
-      "z": 3.871727,
-      "ratio": 3.681416,
-      "is_spike": true
-    },
-    {
-      "series": "publications",
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "period": "2026-W41",
-      "period_start": "2026-10-05",
+      "topic": "crohns_disease",
+      "label": "Crohn's disease",
+      "period": "2026-W50",
+      "period_start": "2026-12-07",
       "count": 6,
-      "baseline_mean": 37.866667,
-      "baseline_sd": 35.36113,
-      "z": -0.901178,
-      "ratio": 0.158451,
+      "baseline_mean": 29.933333,
+      "baseline_sd": 28.062346,
+      "z": -0.852863,
+      "ratio": 0.200445,
       "is_spike": false,
       "latest": true,
       "reason": "within_baseline"
     },
     {
       "series": "publications",
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "period": "2026-W36",
-      "period_start": "2026-08-31",
-      "count": 101,
-      "baseline_mean": 37.0,
-      "baseline_sd": 25.410909,
-      "z": 2.518603,
-      "ratio": 2.72973,
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "period": "2026-W49",
+      "period_start": "2026-11-30",
+      "count": 95,
+      "baseline_mean": 34.125,
+      "baseline_sd": 29.347365,
+      "z": 2.074292,
+      "ratio": 2.783883,
       "is_spike": true
     },
     {
       "series": "publications",
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "period": "2026-W40",
-      "period_start": "2026-09-28",
-      "count": 101,
-      "baseline_mean": 34.75,
-      "baseline_sd": 27.038333,
-      "z": 2.450225,
-      "ratio": 2.906475,
-      "is_spike": true
-    },
-    {
-      "series": "publications",
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "period": "2026-W41",
-      "period_start": "2026-10-05",
-      "count": 4,
-      "baseline_mean": 49.533333,
-      "baseline_sd": 39.60315,
-      "z": -1.14974,
-      "ratio": 0.080754,
-      "is_spike": false,
-      "latest": true,
-      "reason": "within_baseline"
-    },
-    {
-      "series": "trials",
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "period": "2026-W36",
-      "period_start": "2026-08-31",
-      "count": 13,
-      "baseline_mean": 2.0,
-      "baseline_sd": 1.511858,
-      "z": 7.275816,
-      "ratio": 6.5,
-      "is_spike": true
-    },
-    {
-      "series": "trials",
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "period": "2026-W40",
-      "period_start": "2026-09-28",
-      "count": 13,
-      "baseline_mean": 2.875,
-      "baseline_sd": 4.223658,
-      "z": 2.397211,
-      "ratio": 4.521739,
-      "is_spike": true
-    },
-    {
-      "series": "trials",
-      "topic": "rheumatoid_arthritis",
-      "label": "Rheumatoid arthritis",
-      "period": "2026-W41",
-      "period_start": "2026-10-05",
-      "count": 1,
-      "baseline_mean": 3.533333,
-      "baseline_sd": 4.120795,
-      "z": -0.614768,
-      "ratio": 0.283019,
-      "is_spike": false,
-      "latest": true,
-      "reason": "within_baseline"
-    },
-    {
-      "series": "trials",
-      "topic": "crohns_disease",
-      "label": "Crohn's disease",
-      "period": "2026-W36",
-      "period_start": "2026-08-31",
+      "topic": "ulcerative_colitis",
+      "label": "Ulcerative colitis",
+      "period": "2026-W50",
+      "period_start": "2026-12-07",
       "count": 10,
-      "baseline_mean": 2.625,
-      "baseline_sd": 1.767767,
-      "z": 4.17193,
-      "ratio": 3.809524,
+      "baseline_mean": 47.2,
+      "baseline_sd": 35.591331,
+      "z": -1.045198,
+      "ratio": 0.211864,
+      "is_spike": false,
+      "latest": true,
+      "reason": "within_baseline"
+    },
+    {
+      "series": "publications",
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "period": "2026-W49",
+      "period_start": "2026-11-30",
+      "count": 125,
+      "baseline_mean": 27.5,
+      "baseline_sd": 30.047581,
+      "z": 3.244854,
+      "ratio": 4.545455,
       "is_spike": true
+    },
+    {
+      "series": "publications",
+      "topic": "psoriasis",
+      "label": "Psoriasis",
+      "period": "2026-W50",
+      "period_start": "2026-12-07",
+      "count": 9,
+      "baseline_mean": 43.733333,
+      "baseline_sd": 42.104405,
+      "z": -0.824933,
+      "ratio": 0.205793,
+      "is_spike": false,
+      "latest": true,
+      "reason": "within_baseline"
+    },
+    {
+      "series": "publications",
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "period": "2026-W49",
+      "period_start": "2026-11-30",
+      "count": 99,
+      "baseline_mean": 26.125,
+      "baseline_sd": 26.319127,
+      "z": 2.768899,
+      "ratio": 3.789474,
+      "is_spike": true
+    },
+    {
+      "series": "publications",
+      "topic": "lupus",
+      "label": "Systemic lupus erythematosus",
+      "period": "2026-W50",
+      "period_start": "2026-12-07",
+      "count": 7,
+      "baseline_mean": 46.133333,
+      "baseline_sd": 40.335852,
+      "z": -0.970187,
+      "ratio": 0.151734,
+      "is_spike": false,
+      "latest": true,
+      "reason": "within_baseline"
+    },
+    {
+      "series": "trials",
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "period": "2026-W49",
+      "period_start": "2026-11-30",
+      "count": 15,
+      "baseline_mean": 2.375,
+      "baseline_sd": 1.407886,
+      "z": 8.967346,
+      "ratio": 6.315789,
+      "is_spike": true
+    },
+    {
+      "series": "trials",
+      "topic": "rheumatoid_arthritis",
+      "label": "Rheumatoid arthritis",
+      "period": "2026-W50",
+      "period_start": "2026-12-07",
+      "count": 1,
+      "baseline_mean": 4.133333,
+      "baseline_sd": 4.421807,
+      "z": -0.708609,
+      "ratio": 0.241935,
+      "is_spike": false,
+      "latest": true,
+      "reason": "within_baseline"
     },
     {
       "series": "trials",
       "topic": "crohns_disease",
       "label": "Crohn's disease",
-      "period": "2026-W41",
-      "period_start": "2026-10-05",
+      "period": "2026-W50",
+      "period_start": "2026-12-07",
       "count": 1,
-      "baseline_mean": 3.266667,
-      "baseline_sd": 2.939064,
-      "z": -0.771221,
-      "ratio": 0.306122,
+      "baseline_mean": 3.6,
+      "baseline_sd": 3.290679,
+      "z": -0.79011,
+      "ratio": 0.277778,
       "is_spike": false,
       "latest": true,
       "reason": "within_baseline"
@@ -5281,26 +5246,13 @@
       "series": "trials",
       "topic": "ulcerative_colitis",
       "label": "Ulcerative colitis",
-      "period": "2026-W40",
-      "period_start": "2026-09-28",
-      "count": 9,
-      "baseline_mean": 3.625,
-      "baseline_sd": 2.13391,
-      "z": 2.518851,
-      "ratio": 2.482759,
-      "is_spike": true
-    },
-    {
-      "series": "trials",
-      "topic": "ulcerative_colitis",
-      "label": "Ulcerative colitis",
-      "period": "2026-W41",
-      "period_start": "2026-10-05",
+      "period": "2026-W50",
+      "period_start": "2026-12-07",
       "count": 2,
-      "baseline_mean": 3.8,
-      "baseline_sd": 3.189268,
-      "z": -0.564393,
-      "ratio": 0.526316,
+      "baseline_mean": 4.266667,
+      "baseline_sd": 3.59497,
+      "z": -0.630511,
+      "ratio": 0.46875,
       "is_spike": false,
       "latest": true,
       "reason": "within_baseline"
@@ -5309,26 +5261,13 @@
       "series": "trials",
       "topic": "psoriasis",
       "label": "Psoriasis",
-      "period": "2026-W36",
-      "period_start": "2026-08-31",
-      "count": 9,
-      "baseline_mean": 2.25,
-      "baseline_sd": 2.54951,
-      "z": 2.647568,
-      "ratio": 4.0,
-      "is_spike": true
-    },
-    {
-      "series": "trials",
-      "topic": "psoriasis",
-      "label": "Psoriasis",
-      "period": "2026-W41",
-      "period_start": "2026-10-05",
+      "period": "2026-W50",
+      "period_start": "2026-12-07",
       "count": 1,
-      "baseline_mean": 2.6,
-      "baseline_sd": 3.112188,
-      "z": -0.514108,
-      "ratio": 0.384615,
+      "baseline_mean": 3.0,
+      "baseline_sd": 3.047247,
+      "z": -0.65633,
+      "ratio": 0.333333,
       "is_spike": false,
       "latest": true,
       "reason": "within_baseline"
@@ -5337,38 +5276,25 @@
       "series": "trials",
       "topic": "lupus",
       "label": "Systemic lupus erythematosus",
-      "period": "2026-W36",
-      "period_start": "2026-08-31",
-      "count": 12,
-      "baseline_mean": 1.125,
-      "baseline_sd": 0.991031,
-      "z": 10.973418,
-      "ratio": 10.666667,
+      "period": "2026-W49",
+      "period_start": "2026-11-30",
+      "count": 10,
+      "baseline_mean": 2.25,
+      "baseline_sd": 1.488048,
+      "z": 5.208167,
+      "ratio": 4.444444,
       "is_spike": true
     },
     {
       "series": "trials",
       "topic": "lupus",
       "label": "Systemic lupus erythematosus",
-      "period": "2026-W40",
-      "period_start": "2026-09-28",
-      "count": 11,
-      "baseline_mean": 3.125,
-      "baseline_sd": 3.758324,
-      "z": 2.095349,
-      "ratio": 3.52,
-      "is_spike": true
-    },
-    {
-      "series": "trials",
-      "topic": "lupus",
-      "label": "Systemic lupus erythematosus",
-      "period": "2026-W41",
-      "period_start": "2026-10-05",
+      "period": "2026-W50",
+      "period_start": "2026-12-07",
       "count": 0,
-      "baseline_mean": 3.8,
-      "baseline_sd": 4.753946,
-      "z": -0.799336,
+      "baseline_mean": 4.2,
+      "baseline_sd": 3.589668,
+      "z": -1.170025,
       "ratio": 0.0,
       "is_spike": false,
       "latest": true,
@@ -5378,16 +5304,16 @@
       "series": "alerts",
       "topic": "fda_notices",
       "label": "FDA notices",
-      "period": "2026-W42",
-      "period_start": "2026-10-12",
-      "count": 24,
-      "baseline_mean": 4.0,
-      "baseline_sd": 3.559026,
-      "z": 5.619515,
-      "ratio": 6.0,
-      "is_spike": true,
+      "period": "2026-W51",
+      "period_start": "2026-12-14",
+      "count": 29,
+      "baseline_mean": null,
+      "baseline_sd": null,
+      "z": null,
+      "ratio": null,
+      "is_spike": false,
       "latest": true,
-      "reason": "spike"
+      "reason": "insufficient_baseline"
     }
   ]
 }

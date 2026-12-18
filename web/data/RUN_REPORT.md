@@ -1,32 +1,32 @@
 # Ingestion report
 
-Generated 2026-10-15T06:37:57+00:00.
-openFDA extract last updated 2026-07-30.
-FAERS reports in the extract: 20692690.
+Generated 2026-12-18T22:27:40+00:00.
+openFDA extract last updated 2026-10-28.
+FAERS reports in the extract: 21054159.
 
 ## Sources
 
-- **openFDA drug/event** — ok. openFDA drug/event last_updated=2026-07-30; database_n=20692690
-- **openFDA drug/enforcement** — ok. 156 recalls across 50 product searches
-- **FDA MedWatch, Drugs RSS, and Drug Safety Communications** — ok. FDA MedWatch RSS 20 items; FDA Drugs RSS 20 items; DSC RSS unavailable (HTTP 404); DSC HTML index 43 links
+- **openFDA drug/event** — ok. openFDA drug/event last_updated=2026-10-28; database_n=21054159
+- **openFDA drug/enforcement** — ok. 159 recalls across 50 product searches
+- **FDA MedWatch, Drugs RSS, and Drug Safety Communications** — ok. FDA MedWatch RSS 20 items; FDA Drugs RSS 20 items; DSC RSS unavailable (HTTP 404); DSC HTML index 44 links
 - **ClinicalTrials.gov API v2** — ok. 135 trial counts, 40 recent studies, 0 failed queries
-- **PubMed E-utilities** — ok. 190 publication counts, 24 recent citations, 0 failed queries
+- **PubMed E-utilities** — ok. 190 publication counts, 30 recent citations, 0 failed queries
 - **CDC Chronic Disease Indicators hksd-2xuw** — ok. 7 US overall arthritis indicator rows. A data.cdc.gov catalog search for inflammatory bowel disease did not return a surveillance table comparable to Chronic Disease Indicators. IBD trends on this dashboard use ClinicalTrials.gov and PubMed.
 
 ## Known-signal sanity check
 
 A known signal is recovered when the prespecified 2×2 table has at least 3 reports in cell a and either an Evans signal (PRR ≥ 2 and χ² ≥ 4) or a ROR whose 95% lower bound is above 1. JAK thrombosis and MACE are compared with TNF inhibitors. TNF–tuberculosis and NSAID–gastrointestinal bleeding are compared with the rest of the openFDA FAERS extract.
 
-- Pulmonary embolism, JAK inhibitors versus TNF inhibitors: recovered. a=1732, PRR=2.308076 (2.182908–2.44042), ROR=2.316652 (2.190351–2.450236).
-- Deep vein thrombosis, JAK inhibitors versus TNF inhibitors: recovered. a=1145, PRR=2.547272 (2.375851–2.731061), ROR=2.553964 (2.381511–2.738904).
-- Thrombosis, JAK inhibitors versus TNF inhibitors: recovered. a=1941, PRR=2.239454 (2.125081–2.359983), ROR=2.248568 (2.133037–2.370357).
-- Myocardial infarction, JAK inhibitors versus TNF inhibitors: recovered. a=1692, PRR=1.238281 (1.174996–1.304974), ROR=1.239807 (1.176063–1.307006).
-- Cerebrovascular accident, JAK inhibitors versus TNF inhibitors: recovered. a=1948, PRR=1.576626 (1.499637–1.657567), ROR=1.580881 (1.503174–1.662606).
-- Tuberculosis, TNF inhibitors versus all other FAERS reports: recovered. a=4708, PRR=7.54179 (7.275316–7.818025), ROR=7.562393 (7.294631–7.839985).
-- Pulmonary tuberculosis, TNF inhibitors versus all other FAERS reports: recovered. a=1472, PRR=6.88615 (6.463551–7.33638), ROR=6.891934 (6.468697–7.342862).
-- Gastrointestinal haemorrhage, NSAIDs versus all other FAERS reports: recovered. a=5507, PRR=2.523204 (2.455482–2.592795), ROR=2.538145 (2.469389–2.608816).
-- Gastric ulcer, NSAIDs versus all other FAERS reports: recovered. a=2831, PRR=6.29842 (6.052154–6.554706), ROR=6.32501 (6.076643–6.583528).
-- Melaena, NSAIDs versus all other FAERS reports: recovered. a=2322, PRR=4.237757 (4.059586–4.423748), ROR=4.251072 (4.071681–4.438367).
+- Pulmonary embolism, JAK inhibitors versus TNF inhibitors: recovered. a=1906, PRR=2.436748 (2.309621–2.570872), ROR=2.446699 (2.318346–2.582158).
+- Deep vein thrombosis, JAK inhibitors versus TNF inhibitors: recovered. a=1261, PRR=2.632346 (2.462411–2.814008), ROR=2.639808 (2.468787–2.822676).
+- Thrombosis, JAK inhibitors versus TNF inhibitors: recovered. a=2023, PRR=2.2606 (2.147287–2.379893), ROR=2.269871 (2.155409–2.390413).
+- Myocardial infarction, JAK inhibitors versus TNF inhibitors: recovered. a=1785, PRR=1.256341 (1.193702–1.322267), ROR=1.258003 (1.1949–1.324439).
+- Cerebrovascular accident, JAK inhibitors versus TNF inhibitors: recovered. a=2043, PRR=1.580696 (1.505254–1.65992), ROR=1.58501 (1.508857–1.665005).
+- Tuberculosis, TNF inhibitors versus all other FAERS reports: recovered. a=5094, PRR=8.192289 (7.908124–8.486664), ROR=8.215834 (7.930255–8.511697).
+- Pulmonary tuberculosis, TNF inhibitors versus all other FAERS reports: recovered. a=1588, PRR=7.38754 (6.94321–7.860304), ROR=7.394044 (6.949025–7.867561).
+- Gastrointestinal haemorrhage, NSAIDs versus all other FAERS reports: recovered. a=5561, PRR=2.539337 (2.471504–2.609031), ROR=2.55439 (2.485524–2.625165).
+- Gastric ulcer, NSAIDs versus all other FAERS reports: recovered. a=2863, PRR=6.317276 (6.071661–6.572827), ROR=6.343921 (6.096212–6.601695).
+- Melaena, NSAIDs versus all other FAERS reports: recovered. a=2344, PRR=4.246542 (4.068847–4.431997), ROR=4.259849 (4.08094–4.446601).
 
 Recovered 10 of 10 prespecified checks.
 

@@ -1,0 +1,299 @@
+{
+  "product": "Open Health Signals",
+  "slug": "2026-12-18",
+  "cadence": "weekly",
+  "kind": "weekly",
+  "subject": "Baricitinib: new duodenal ulcer signal; Children's Class I recall",
+  "headline": "Baricitinib: new duodenal ulcer signal; Children's Class I recall",
+  "kicker": "Week of 18 December 2026",
+  "intro": "",
+  "highlights": [
+    {
+      "sentence": "Duodenal Ulcer is a new high signal with Baricitinib (PRR 3.36).",
+      "href": "http://127.0.0.1:43123/signals"
+    },
+    {
+      "sentence": "Children's is under a Class I recall for product mixup; syringe filled with atovaquone instead of ibuprofen.",
+      "href": "http://127.0.0.1:43123/newsletter/2026-12-18#recalls"
+    },
+    {
+      "sentence": "Vascular Guidewire Recall: Heraeus Medical Components Removes Vascular Guidewires.",
+      "href": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/vascular-guidewire-recall-heraeus-medical-components-removes-vascular-guidewires"
+    },
+    {
+      "sentence": "Spring Wire Guide Recall: Arrow International Removes Products Containing Spring Wire Guide Components.",
+      "href": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide"
+    },
+    {
+      "sentence": "Sumatriptan is under a Class II recall for failed dissolution specifications.",
+      "href": "http://127.0.0.1:43123/newsletter/2026-12-18#recalls"
+    }
+  ],
+  "preheader": "Also: an FDA recall of a drug and a Sumatriptan recall.",
+  "signal_caveat": "A reporting signal is not proof a drug caused an event.",
+  "snapshot_generated_at": "2026-12-18T22:27:40+00:00",
+  "openfda_last_updated": "2026-10-28",
+  "site_url": "http://127.0.0.1:43123",
+  "dashboard_url": "http://127.0.0.1:43123/",
+  "archive_path": "/newsletter/2026-12-18",
+  "disclaimer": "For research and informational purposes only. Not medical advice. Do not stop or change any medication without talking to your doctor. FAERS is a spontaneous-report system with under-reporting, duplicate reports, and no exposure denominator. A disproportionality signal means a reaction was reported more often than expected. It is not an incidence rate. Report adverse events to FDA MedWatch.",
+  "fda_caveat": "There is no certainty that the reported event was actually due to the product. The information in these reports has not been scientifically or otherwise verified as to a cause and effect relationship and cannot be used to estimate the incidence of these events.",
+  "research_line": "For research and informational purposes only. Not medical advice. Do not stop or change any medication without talking to your doctor.",
+  "fda_attribution": "Data provided by the U.S. Food and Drug Administration (https://open.fda.gov)",
+  "fda_independence": "This site is not affiliated with or endorsed by the U.S. Food and Drug Administration.",
+  "ncbi_disclaimer_url": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+  "postal_address": "",
+  "unsubscribe_page": "http://127.0.0.1:43123/unsubscribe",
+  "sections": [
+    {
+      "id": "alerts",
+      "heading": "New FDA safety alerts",
+      "empty": "None this week.",
+      "items": [
+        {
+          "title": "Vascular Guidewire Recall: Heraeus Medical Components Removes Vascular Guidewires",
+          "meta": "FDA MedWatch \u00b7 Thu, 17 Dec 2026 00:00:00 EST",
+          "body": "Vascular guidewire coating may displace or detach and enter patient bloodstream.",
+          "href": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/vascular-guidewire-recall-heraeus-medical-components-removes-vascular-guidewires",
+          "badge": "",
+          "tags": []
+        },
+        {
+          "title": "Spring Wire Guide Recall: Arrow International Removes Products Containing Spring Wire Guide Components",
+          "meta": "FDA MedWatch \u00b7 Tue, 15 Dec 2026 00:00:00 EST",
+          "body": "Spring Wire Guides containing hydrophilic coating may detach and release particles into the bloodstream, risking embolism.",
+          "href": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide",
+          "badge": "",
+          "tags": []
+        },
+        {
+          "title": "B. Braun Medical Inc. Issues Nationwide Recall of Certain B3 Low Volume Bloodlines Due to Potential Blood Leakage",
+          "meta": "FDA MedWatch \u00b7 Mon, 14 Dec 2026 00:00:00 EST",
+          "body": "FOR IMMEDIATE RELEASE \u2013 December 14, 2026\u2013 Bethlehem, PA, B. Braun Medical Inc. is recalling 11 lots of B3 Low Volume Bloodlines, product codes B3-3632M3705 (Low Vol, No Chamber 2.6mm Pump Segment) and B3-4630M4705 (Low Vol, No Chamber 4.8mm Pump Segment), to the hospital/healthcare facility level",
+          "href": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/b-braun-medical-inc-issues-nationwide-recall-certain-b3-low-volume-bloodlines-due-potential-blood",
+          "badge": "",
+          "tags": []
+        },
+        {
+          "title": "Gland Pharma Ltd. Issues Voluntary Nationwide Recall for Phytonadione Injectable Emulsion, USP 10 mg/mL, Single-Dose Ampul, 1 mL Due To Ampuls Breaking And Shattering Upon Opening",
+          "meta": "FDA MedWatch \u00b7 Tue, 08 Dec 2026 00:00:00 EST",
+          "body": "Gland Pharma Ltd., India, is voluntarily recalling two (2) batches of Phytonadione Injectable Emulsion, USP 10 mg/mL, single-dose ampul, 1 mL, to the user/hospital level. Gland\u2019s U.S. distribution partner, Glenmark Pharmaceuticals Inc., USA, has received customer complaints regarding difficulty brea",
+          "href": "http://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gland-pharma-ltd-issues-voluntary-nationwide-recall-phytonadione-injectable-emulsion-usp-10-mgml",
+          "badge": "",
+          "tags": []
+        },
+        {
+          "title": "Bag-Valve-Mask Resuscitator Recall: Compact Medical Removes and Updates Use Instructions for ButterflyBVM Bag-Valve-Mask Resuscitators",
+          "meta": "FDA MedWatch \u00b7 Thu, 03 Dec 2026 00:00:00 EST",
+          "body": "Compact Medical removes and updates use instructions for certain ButterflyBVM devices due to development of holes in bellows.",
+          "href": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/bag-valve-mask-resuscitator-recall-compact-medical-removes-and-updates-use-instructions-butterflybvm",
+          "badge": "",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "recalls",
+      "heading": "New recalls",
+      "empty": "None this week.",
+      "items": [
+        {
+          "title": "Children's Motrin (Ibuprofen) Oral Suspension, 150 mg per 7.5 mL, Delivers: 7.5 mL, Conc: 20 mg/mL, Oral Syringes, Berry Flavor/Alcohol Free, Mfg By: MCNEIL, Pkg by: Safecor, Woburn, MA",
+          "meta": "D-0112-2027 \u00b7 Class I \u00b7 Safecor Health, LLC \u00b7 reported 20260902",
+          "body": "Product mixup; syringe filled with atovaquone instead of ibuprofen",
+          "href": "",
+          "badge": "Class I"
+        },
+        {
+          "title": "Sumatriptan and Naproxen Sodium Tablets, 85mg/500mg, 9-count bottle, Rx only, Northstar Healthcase Holdings Ltd., NDC 16714-891-01.",
+          "meta": "D-0187-2027 \u00b7 Class II \u00b7 SUN PHARMACEUTICAL INDUSTRIES INC \u00b7 reported 20261125",
+          "body": "Failed dissolution specifications: (OOS) results was observed for dissolution Test during the analysis performed at the 12month Stability",
+          "href": "",
+          "badge": "Class II"
+        },
+        {
+          "title": "Sumatriptan and Naproxen Sodium Tablets, 85mg/500mg,9-count bottle, Rx only, SUN PHARMA, NDC 47335-410-22.",
+          "meta": "D-0186-2027 \u00b7 Class II \u00b7 SUN PHARMACEUTICAL INDUSTRIES INC \u00b7 reported 20261125",
+          "body": "Failed dissolution specifications: (OOS) results was observed for dissolution Test during the analysis performed at the 12month Stability",
+          "href": "",
+          "badge": "Class II"
+        }
+      ]
+    },
+    {
+      "id": "signals",
+      "heading": "New or strengthened drug-safety signals",
+      "empty": "None this week.",
+      "items": [
+        {
+          "title": "Baricitinib \u00b7 Duodenal Ulcer",
+          "meta": "PRR 3.36 (95% CI 1.86\u20136.06) \u00b7 ROR 3.36 (95% CI 1.86\u20136.07)",
+          "body": "This pair was not a high signal in the previous snapshot. Duodenal ulcer was reported more often than expected with Baricitinib than with all other FAERS reports (PRR 3.36, 95% CI 1.86\u20136.06). This is a disproportionality signal. The reporting odds ratio is 3.36 (95% CI 1.86\u20136.07). This meets the Evans screen: at least 3 reports, a PRR of at least 2, and a chi-square of at least 4. The ratio is not an incidence rate.",
+          "href": "",
+          "badge": "New \u00b7 Evans"
+        },
+        {
+          "title": "Baricitinib \u00b7 Gastric Ulcer",
+          "meta": "PRR 1.81 (95% CI 1.11\u20132.96) \u00b7 ROR 1.81 (95% CI 1.11\u20132.96)",
+          "body": "This pair was not a high signal in the previous snapshot. Gastric ulcer was reported more often than expected with Baricitinib than with all other FAERS reports (PRR 1.81, 95% CI 1.11\u20132.96). This is a disproportionality signal. The reporting odds ratio is 1.81 (95% CI 1.11\u20132.96). The reporting odds ratio has a 95% lower bound above 1, with at least 3 reports. The PRR is below 2, so this is not an Evans signal. The ratio is not an incidence rate.",
+          "href": "",
+          "badge": "New \u00b7 ROR only"
+        },
+        {
+          "title": "Baricitinib \u00b7 Lymphoma",
+          "meta": "PRR 1.81 (95% CI 1.05\u20133.12) \u00b7 ROR 1.81 (95% CI 1.05\u20133.12)",
+          "body": "This pair was not a high signal in the previous snapshot. Lymphoma was reported more often than expected with Baricitinib than with all other FAERS reports (PRR 1.81, 95% CI 1.05\u20133.12). This is a disproportionality signal. The reporting odds ratio is 1.81 (95% CI 1.05\u20133.12). The reporting odds ratio has a 95% lower bound above 1, with at least 3 reports. The PRR is below 2, so this is not an Evans signal. The ratio is not an incidence rate.",
+          "href": "",
+          "badge": "New \u00b7 ROR only"
+        },
+        {
+          "title": "JAK inhibitors \u00b7 Melaena",
+          "meta": "PRR 1.25 (95% CI 1.02\u20131.53) \u00b7 ROR 1.25 (95% CI 1.02\u20131.53)",
+          "body": "This pair was not a high signal in the previous snapshot. Melaena was reported more often than expected with JAK inhibitors than with TNF inhibitors (PRR 1.25, 95% CI 1.02\u20131.53). This is a disproportionality signal. The reporting odds ratio is 1.25 (95% CI 1.02\u20131.53). The reporting odds ratio has a 95% lower bound above 1, with at least 3 reports. The PRR is below 2, so this is not an Evans signal. The ratio is not an incidence rate.",
+          "href": "",
+          "badge": "New \u00b7 ROR only"
+        }
+      ]
+    },
+    {
+      "id": "trials",
+      "heading": "Notable new trials",
+      "empty": "None this week.",
+      "items": [
+        {
+          "title": "A Long-Term Extension (LTE) Study Of Enpatoran In Cutaneous Manifestations Of Lupus With Or Without Systemic Disease [Elowen-LTE]",
+          "meta": "NCT07840287 \u00b7 PHASE3 \u00b7 Recruiting \u00b7 Systemic lupus erythematosus \u00b7 start 2026-10-22",
+          "body": "Systemic Lupus Erythematosus (SLE); Cutaneous Lupus Erythematosus (CLE)",
+          "href": "https://clinicaltrials.gov/study/NCT07840287",
+          "badge": "",
+          "phase": "PHASE3",
+          "status": "RECRUITING",
+          "topic": "lupus",
+          "conditions": "Systemic Lupus Erythematosus (SLE); Cutaneous Lupus Erythematosus (CLE)",
+          "sponsor": "EMD Serono Research & Development Institute, Inc.",
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Enpatoran"
+            }
+          ]
+        },
+        {
+          "title": "A Protocol of Icotrokinra Therapy in Adult and Adolescent Participants With Moderately to Severely Active Ulcerative Colitis",
+          "meta": "NCT07196748 \u00b7 PHASE3 \u00b7 Active Not Recruiting \u00b7 Ulcerative colitis \u00b7 start 2025-10-01",
+          "body": "Colitis, Ulcerative",
+          "href": "https://clinicaltrials.gov/study/NCT07196748",
+          "badge": "",
+          "phase": "PHASE3",
+          "status": "ACTIVE_NOT_RECRUITING",
+          "topic": "ulcerative_colitis",
+          "conditions": "Colitis, Ulcerative",
+          "sponsor": "Janssen Research & Development, LLC",
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Icotrokinra"
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo"
+            }
+          ]
+        },
+        {
+          "title": "A Study of Enpatoran in Participants With Cutaneous Manifestations of Lupus With or Without Systemic Disease (ELOWEN-2)",
+          "meta": "NCT07355218 \u00b7 PHASE3 \u00b7 Recruiting \u00b7 Systemic lupus erythematosus \u00b7 start 2026-04-01",
+          "body": "Systemic Lupus Erythematosus; Cutaneous Lupus Erythematosus",
+          "href": "https://clinicaltrials.gov/study/NCT07355218",
+          "badge": "",
+          "phase": "PHASE3",
+          "status": "RECRUITING",
+          "topic": "lupus",
+          "conditions": "Systemic Lupus Erythematosus; Cutaneous Lupus Erythematosus",
+          "sponsor": "EMD Serono Research & Development Institute, Inc.",
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Enpatoran"
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo"
+            },
+            {
+              "type": "DRUG",
+              "name": "Standard of care (SoC)"
+            }
+          ]
+        },
+        {
+          "title": "A Study of Nipocalimab in Adults With Moderate to Severe Systemic Lupus Erythematosus",
+          "meta": "NCT07438496 \u00b7 PHASE3 \u00b7 Recruiting \u00b7 Systemic lupus erythematosus \u00b7 start 2026-03-05",
+          "body": "Lupus Erythematosus, Systemic",
+          "href": "https://clinicaltrials.gov/study/NCT07438496",
+          "badge": "",
+          "phase": "PHASE3",
+          "status": "RECRUITING",
+          "topic": "lupus",
+          "conditions": "Lupus Erythematosus, Systemic",
+          "sponsor": "Janssen Research & Development, LLC",
+          "interventions": [
+            {
+              "type": "DRUG",
+              "name": "Nipocalimab"
+            },
+            {
+              "type": "DRUG",
+              "name": "Placebo"
+            },
+            {
+              "type": "DRUG",
+              "name": "Standard of care treatment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "papers",
+      "heading": "Top new PubMed papers",
+      "empty": "None this week.",
+      "note": "Titles and links only. Abstracts are not shown. NCBI disclaimer: https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "items": [
+        {
+          "title": "Inflammation-targeted delivery of dexamethasone via anti-inflammatory p-coumaric acid polymer nanocarrier for combined therapy of rheumatoid arthritis with high biosafety",
+          "meta": "Biomaterials",
+          "body": "",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/43044511/",
+          "badge": ""
+        },
+        {
+          "title": "Integrative transcriptomic analysis and explainable machine learning reveal the potential mechanisms of acupuncture in Crohn's disease",
+          "meta": "Comput Biol Chem",
+          "body": "",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/42868784/",
+          "badge": ""
+        },
+        {
+          "title": "Ulcerative colitis imaging via a ratiometric fluorescent probe with large emission shift for SO(2) sensing",
+          "meta": "Talanta",
+          "body": "",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/42994316/",
+          "badge": ""
+        },
+        {
+          "title": "Clinical efficacy and tolerability of apremilast in Chinese patients with moderate plaque psoriasis: a prospective real-world study",
+          "meta": "J Dermatolog Treat",
+          "body": "",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/43209053/",
+          "badge": ""
+        }
+      ]
+    }
+  ],
+  "delivery": {
+    "mode": "dry-run",
+    "sent": false,
+    "provider": "resend"
+  }
+}
