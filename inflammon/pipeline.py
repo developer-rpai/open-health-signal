@@ -378,6 +378,15 @@ def refresh(force: bool = False) -> dict[str, Any]:
     logging.getLogger("httpx").setLevel(logging.WARNING)
     cache = HttpCache(force=force)
     pulled = asyncio.run(_pull(cache))
+    faers = pulled["faers"]
+    if not faers.get("database_n") or not faers.get("quarterly") or faers.get("errors"):
+        raise RuntimeError("Incomplete FAERS query set. Retaining the last published snapshot.")
+    previous = Path("web/data/high_signals.json")
+    if not STATE_PATH.exists() and previous.exists():
+        prior = json.loads(previous.read_text(encoding="utf8"))["items"]
+        if prior:
+            STATE_PATH.parent.mkdir(parents=True, exist_ok=True)
+            STATE_PATH.write_text(json.dumps({"keys": sorted({_signal_key(row) for row in prior})}))
     _store(pulled)
     payloads = build_payloads(pulled)
     payloads["run_report.json"]["http"] = {

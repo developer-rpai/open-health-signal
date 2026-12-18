@@ -26,7 +26,7 @@ Maintained by Rakesh Pai. Source: https://github.com/developer-rpai/open-health-
 
 ```mermaid
 flowchart TB
-  cron["GitHub Actions<br/>Monday 12:00 UTC<br/>or daily 14:00 UTC when NEWSLETTER_CADENCE=daily"]
+  cron["GitHub Actions<br/>Saturday 17:00 Pacific<br/>or daily 14:00 UTC when NEWSLETTER_CADENCE=daily"]
   cron --> refresh["make refresh"]
   refresh --> py["inflammon"]
   faers["openFDA drug/event"] --> py
@@ -47,7 +47,7 @@ flowchart TB
   py --> hook["New high signals to a webhook"]
 ```
 
-The Python package normalizes counts into DuckDB, then writes the JSON snapshot the site is built from. The dashboard is a static export. Subscribe, confirm, unsubscribe, contact, and issue approval call Supabase Edge Functions. GitHub Actions is the path that builds and sends. The default schedule is Monday. Set `NEWSLETTER_CADENCE=daily` for a temporary daily test; set it back to `weekly`, or delete it, to return to Monday only. The n8n workflow is an optional example and does not send mail. Spike detection runs on **weekly** counts of publications, trial starts, and dated FDA notices.
+The Python package normalizes counts into DuckDB, then writes the JSON snapshot the site is built from. The dashboard is a static export. Subscribe, confirm, unsubscribe, contact, and issue approval call Supabase Edge Functions. GitHub Actions is the path that builds and sends. The default schedule is Saturday. Set `NEWSLETTER_CADENCE=daily` for a temporary daily test; set it back to `weekly`, or delete it, to return to Saturday only. The n8n workflow is an optional example and does not send mail. Spike detection runs on **weekly** counts of publications, trial starts, and dated FDA notices.
 
 ## Quickstart
 
@@ -75,8 +75,8 @@ cd web && npm install && npm run build
 Weekly cron, from the repository root:
 
 ```bash
-# Monday 12:00 UTC
-0 12 * * 1 /path/to/repo/scripts/weekly_refresh.sh
+# Saturday 17:00 Pacific
+0 17 * * 6 /path/to/repo/scripts/weekly_refresh.sh
 ```
 
 ## Dashboard
@@ -166,7 +166,7 @@ Custom domain:
 2. At the DNS host, use the records Pages shows. On Cloudflare DNS that is usually a `CNAME` to `<project>.pages.dev` (the apex uses CNAME flattening).
 3. Wait until Pages reports the domain as active. The certificate is issued automatically.
 
-Any static host can serve `web/out/` the same way. GitHub Actions (`.github/workflows/weekly-refresh.yml`) reruns the pull on the newsletter cadence (Monday 12:00 UTC, or every day at 14:00 UTC while `NEWSLETTER_CADENCE=daily`) and commits the new snapshot; Pages rebuilds when that commit lands on the production branch.
+Any static host can serve `web/out/` the same way. GitHub Actions (`.github/workflows/weekly-refresh.yml`) reruns the pull on the newsletter cadence (Saturday 17:00 Pacific, or every day at 14:00 UTC while `NEWSLETTER_CADENCE=daily`) and commits the new snapshot; Pages rebuilds when that commit lands on the production branch.
 
 Run `make dashboard` to work locally. A live newsletter send is refused until `NEWSLETTER_POSTAL_ADDRESS` is a real postal address.
 
@@ -174,8 +174,8 @@ Run `make dashboard` to work locally. A live newsletter send is refused until `N
 
 | Piece | Schedule |
 | --- | --- |
-| `scripts/weekly_refresh.sh` and `make refresh` | Weekly. Example crontab: Monday 12:00 UTC. |
-| `.github/workflows/weekly-refresh.yml` | `0 12 * * 1` when `NEWSLETTER_CADENCE` is `weekly` or unset. `0 14 * * *` when it is `daily`. The job builds a draft. The owner approves it on `/approve`, which dispatches the send job. `NEWSLETTER_AUTO_SEND=1` skips the wait. Dry-run stays on unless `NEWSLETTER_DRY_RUN` is `0`. |
+| `scripts/weekly_refresh.sh` and `make refresh` | Weekly. Example crontab: Saturday 17:00 Pacific. |
+| `.github/workflows/weekly-refresh.yml` | `0 17 * * 6` when `NEWSLETTER_CADENCE` is `weekly` or unset. `0 14 * * *` when it is `daily`. The job builds a draft. The owner approves it on `/approve`, which dispatches the send job. `NEWSLETTER_AUTO_SEND=1` skips the wait. Dry-run stays on unless `NEWSLETTER_DRY_RUN` is `0`. |
 | `n8n/ism-weekly-refresh.json` | Optional example, not the path that sends. Self-hosted only. See `n8n/README.md`. |
 | `apify/fda-safety-pages/` | Actor stub for the Drug Safety Communications page and state health-department pages that have no API. |
 
@@ -198,7 +198,7 @@ Subscribe, confirm, and contact send their own short messages through the same R
 
 `NEWSLETTER_CADENCE` is `weekly` when the variable is missing. Set the GitHub Actions variable to exactly `daily` to test more often:
 
-- The same workflow also runs every day at **14:00 UTC**. The Monday 12:00 UTC cron skips while the variable is `daily`, so the two schedules do not both publish.
+- The same workflow also runs every day at **14:00 UTC**. The Saturday 17:00 Pacific cron skips while the variable is `daily`, so the two schedules do not both publish.
 - The issue is still the diff against the previous fingerprint. A thin diff is still archived and still eligible to send. The kicker and subject say **Daily test edition**. Empty sections say “None in this daily edition.”
 - Approval, suppression, and dry-run are unchanged. Leave `NEWSLETTER_AUTO_SEND` empty so the draft waits on `/approve`. Leave `NEWSLETTER_DRY_RUN` empty or `1` so Resend is not called. A manual `workflow_dispatch` and an `issue-approved` dispatch still run, on either cadence.
 
@@ -206,7 +206,7 @@ Switch back to weekly:
 
 1. GitHub → Settings → Secrets and variables → Actions → Variables.
 2. Set `NEWSLETTER_CADENCE` to `weekly`, or delete the variable.
-3. The next newsletter run is Monday at 12:00 UTC. The 14:00 UTC cron stays in the workflow and skips.
+3. The next newsletter run is Saturday at 17:00 Pacific. The 14:00 UTC cron stays in the workflow and skips.
 
 Locally, `NEWSLETTER_CADENCE=daily python -m inflammon newsletter` writes a daily test edition. Unset the variable, or set it to `weekly`, before the next normal build so the archive label returns to the weekly issue.
 
@@ -225,7 +225,7 @@ You need four accounts. Copy [`.env.example`](.env.example).
 | Supabase | Project, then `supabase db push` (or run `supabase/migrations` and `supabase/seed.sql` in the SQL editor). Add the owner email to `owner_allowlist`. Deploy `supabase/functions/*`. | `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_ANON_KEY` on Cloudflare Pages, before the build. `SUPABASE_URL` and `SUPABASE_SERVICE_ROLE_KEY` as GitHub secrets **and** as function secrets. `SUPABASE_ANON_KEY` as a function secret for `dispatch-send`. |
 | Resend | A verified domain and a webhook pointing at `https://<project-ref>.supabase.co/functions/v1/resend-webhook` for `email.bounced` and `email.complained`. | `RESEND_API_KEY` as a GitHub secret and a function secret. `NEWSLETTER_FROM` as a GitHub variable and a function secret. `RESEND_WEBHOOK_SECRET` (`whsec_…`) as a function secret only. |
 | Cloudflare Turnstile | A widget on the dashboard hostname. The test site key `1x00000000000000000000AA` and secret `1x0000000000000000000000000000000AA` always pass and are safe for a local dry run. | `NEXT_PUBLIC_TURNSTILE_SITE_KEY` on Cloudflare Pages. `TURNSTILE_SECRET_KEY` as a function secret. |
-| GitHub | Repository variables and secrets for the Monday workflow. A fine-grained token that can dispatch workflows, stored only as a function secret. | Listed below. |
+| GitHub | Repository variables and secrets for the Saturday workflow. A fine-grained token that can dispatch workflows, stored only as a function secret. | Listed below. |
 
 GitHub **secrets** (Settings → Secrets and variables → Actions → Secrets):
 
@@ -238,7 +238,7 @@ GitHub **secrets** (Settings → Secrets and variables → Actions → Secrets):
 GitHub **variables**:
 
 - `NCBI_EMAIL`, `SITE_URL`, `FUNCTIONS_BASE`, `NEWSLETTER_FROM`, `NEWSLETTER_POSTAL_ADDRESS`
-- `NEWSLETTER_CADENCE` — `weekly` or empty for Monday 12:00 UTC. `daily` for a temporary test at 14:00 UTC every day. Set it back to `weekly`, or delete it, to leave daily testing.
+- `NEWSLETTER_CADENCE` — `weekly` or empty for Saturday 17:00 Pacific. `daily` for a temporary test at 14:00 UTC every day. Set it back to `weekly`, or delete it, to leave daily testing.
 - `NEWSLETTER_AUTO_SEND` — `1` to send without approval, otherwise empty
 - `NEWSLETTER_DRY_RUN` — leave empty or `1` until a real send; set to `0` to allow Resend
 

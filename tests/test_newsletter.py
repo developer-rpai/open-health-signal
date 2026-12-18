@@ -170,12 +170,12 @@ def test_schedule_matches_only_the_selected_cadence():
     assert schedule_matches("repository_dispatch", DAILY_CRON, "weekly")
     assert schedule_matches("repository_dispatch", WEEKLY_CRON, "daily")
     assert DAILY_CRON == "0 14 * * *"
-    assert WEEKLY_CRON == "0 12 * * 1"
+    assert WEEKLY_CRON == "0 17 * * 6"
 
 
 def test_workflow_keeps_both_crons_and_the_approval_gate():
     text = (ROOT / ".github" / "workflows" / "weekly-refresh.yml").read_text(encoding="utf8")
-    assert 'cron: "0 12 * * 1"' in text
+    assert 'cron: "0 17 * * 6"' in text
     assert 'cron: "0 14 * * *"' in text
     assert "vars.NEWSLETTER_CADENCE == 'daily'" in text
     assert "github.event_name != 'schedule'" in text

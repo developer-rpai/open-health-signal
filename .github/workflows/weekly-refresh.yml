@@ -2,8 +2,9 @@ name: weekly-refresh
 
 on:
   schedule:
-    # Monday 12:00 UTC. This is the weekly cadence (the default).
-    - cron: "0 12 * * 1"
+    # Saturday 17:00 Pacific. This is the weekly cadence (the default).
+    - cron: "0 17 * * 6"
+      timezone: "America/Los_Angeles"
     # Every day at 14:00 UTC. Runs only when the repository variable
     # NEWSLETTER_CADENCE is exactly daily. Otherwise this schedule is skipped.
     - cron: "0 14 * * *"
@@ -20,16 +21,20 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: snapshot-and-draft
+  cancel-in-progress: false
+
 jobs:
   refresh:
     runs-on: ubuntu-latest
     # Manual runs and owner approval always proceed. A cron proceeds only when
-    # it matches NEWSLETTER_CADENCE (empty or weekly → Monday; daily → 14:00 UTC).
+    # it matches NEWSLETTER_CADENCE (empty or weekly → Saturday; daily → 14:00 UTC).
     # Keep this expression in step with inflammon.newsletter.cadence.schedule_matches.
     if: >-
       github.event_name != 'schedule' ||
       (github.event.schedule == '0 14 * * *' && vars.NEWSLETTER_CADENCE == 'daily') ||
-      (github.event.schedule == '0 12 * * 1' && (vars.NEWSLETTER_CADENCE == 'weekly' || vars.NEWSLETTER_CADENCE == ''))
+      (github.event.schedule == '0 17 * * 6' && (vars.NEWSLETTER_CADENCE == 'weekly' || vars.NEWSLETTER_CADENCE == ''))
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -40,7 +45,7 @@ jobs:
         run: pip install -e ".[dev]"
       - name: Test signal math, list tokens, and webhook verification
         run: |
-          pytest
+          python -m pytest
           node --test tests/mailing.test.mjs
       - name: Refresh public sources
         if: github.event_name != 'repository_dispatch'
@@ -48,7 +53,7 @@ jobs:
           OPENFDA_API_KEY: ${{ secrets.OPENFDA_API_KEY }}
           NCBI_EMAIL: ${{ vars.NCBI_EMAIL }}
           NCBI_TOOL: inflammon
-        run: python -m inflammon refresh
+        run: python -m inflammon refresh --force
       - name: Build the newsletter draft
         if: github.event_name != 'repository_dispatch' && vars.NEWSLETTER_AUTO_SEND != '1' && (github.event_name != 'workflow_dispatch' || inputs.auto_send == false)
         env:
@@ -65,6 +70,7 @@ jobs:
           git config user.name "inflammon-refresh"
           git config user.email "inflammon-refresh@users.noreply.github.com"
           git add data/snapshot web/data data/newsletter web/public/newsletter
+          git add -f data/state/seen_signal_keys.json
           git diff --staged --quiet || git commit -m "Refresh public-data snapshot and newsletter draft"
           git push
       - name: Send the approved issue

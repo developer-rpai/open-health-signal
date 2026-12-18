@@ -35,19 +35,18 @@ log = logging.getLogger(__name__)
 
 EVENT_URL = "https://api.fda.gov/drug/event.json"
 TOP_REACTION_LIMIT = 20
-QUARTER_START = (2024, 1)
+QUARTER_START = (2021, 1)
 MAX_EXTRA_REACTIONS = 30
 # OpenFDA's public extract is refreshed on its own cadence. The pipeline
 # marks a quarter partial when the extract's last_updated falls inside it.
 
 
 def _quarters(last_updated: str | None) -> list[dict[str, Any]]:
-    end_year = 2026
-    end_quarter = 3
-    if last_updated and len(last_updated) >= 7:
-        end_year = int(last_updated[0:4])
-        month = int(last_updated[5:7])
-        end_quarter = (month - 1) // 3 + 1
+    if not last_updated:
+        return []
+    updated = date.fromisoformat(last_updated[:10])
+    end_year = updated.year
+    end_quarter = (updated.month - 1) // 3 + 1
     year, quarter = QUARTER_START
     rows = []
     while (year, quarter) <= (end_year, end_quarter):
@@ -126,6 +125,7 @@ async def fetch_faers(cache: HttpCache) -> dict[str, Any]:
     errors: list[str] = []
 
     async with httpx.AsyncClient(timeout=60) as client:
+        _total.last_updated = None
         database_n = await _total(cache, client, limiter, None)
         last_updated = _total.last_updated  # type: ignore[attr-defined]
         if database_n is None:

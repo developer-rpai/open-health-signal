@@ -1,6 +1,6 @@
 """Newsletter schedule.
 
-``weekly`` is the default: Monday 12:00 UTC. ``daily`` is a temporary test
+``weekly`` is the default: Saturday 17:00 Pacific. ``daily`` is a temporary test
 mode: every day at 14:00 UTC. Approval, suppression, and dry-run do not
 change with the cadence.
 """
@@ -11,7 +11,7 @@ import os
 
 WEEKLY = "weekly"
 DAILY = "daily"
-WEEKLY_CRON = "0 12 * * 1"
+WEEKLY_CRON = "0 17 * * 6"
 DAILY_CRON = "0 14 * * *"
 
 
