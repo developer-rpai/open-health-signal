@@ -10,11 +10,11 @@
   "highlights": [
     {
       "sentence": "Duodenal Ulcer is a new high signal with Baricitinib (PRR 3.36).",
-      "href": "http://127.0.0.1:43123/signals"
+      "href": "https://openhealthsignals.org/signals"
     },
     {
       "sentence": "Children's is under a Class I recall for product mixup; syringe filled with atovaquone instead of ibuprofen.",
-      "href": "http://127.0.0.1:43123/newsletter/2026-12-18#recalls"
+      "href": "https://openhealthsignals.org/newsletter/2026-12-18#recalls"
     },
     {
       "sentence": "Vascular Guidewire Recall: Heraeus Medical Components Removes Vascular Guidewires.",
@@ -26,15 +26,15 @@
     },
     {
       "sentence": "Sumatriptan is under a Class II recall for failed dissolution specifications.",
-      "href": "http://127.0.0.1:43123/newsletter/2026-12-18#recalls"
+      "href": "https://openhealthsignals.org/newsletter/2026-12-18#recalls"
     }
   ],
   "preheader": "Also: an FDA recall of a drug and a Sumatriptan recall.",
   "signal_caveat": "A reporting signal is not proof a drug caused an event.",
   "snapshot_generated_at": "2026-12-18T22:27:40+00:00",
   "openfda_last_updated": "2026-10-28",
-  "site_url": "http://127.0.0.1:43123",
-  "dashboard_url": "http://127.0.0.1:43123/",
+  "site_url": "https://openhealthsignals.org",
+  "dashboard_url": "https://openhealthsignals.org/",
   "archive_path": "/newsletter/2026-12-18",
   "disclaimer": "For research and informational purposes only. Not medical advice. Do not stop or change any medication without talking to your doctor. FAERS is a spontaneous-report system with under-reporting, duplicate reports, and no exposure denominator. A disproportionality signal means a reaction was reported more often than expected. It is not an incidence rate. Report adverse events to FDA MedWatch.",
   "fda_caveat": "There is no certainty that the reported event was actually due to the product. The information in these reports has not been scientifically or otherwise verified as to a cause and effect relationship and cannot be used to estimate the incidence of these events.",
@@ -43,7 +43,7 @@
   "fda_independence": "This site is not affiliated with or endorsed by the U.S. Food and Drug Administration.",
   "ncbi_disclaimer_url": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
   "postal_address": "",
-  "unsubscribe_page": "http://127.0.0.1:43123/unsubscribe",
+  "unsubscribe_page": "https://openhealthsignals.org/unsubscribe",
   "sections": [
     {
       "id": "alerts",

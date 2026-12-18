@@ -6,15 +6,15 @@ Baricitinib: new duodenal ulcer signal; Children's Class I recall
 
 This week
 - Duodenal Ulcer is a new high signal with Baricitinib (PRR 3.36).
-  http://127.0.0.1:43123/signals
+  https://openhealthsignals.org/signals
 - Children's is under a Class I recall for product mixup; syringe filled with atovaquone instead of ibuprofen.
-  http://127.0.0.1:43123/newsletter/2026-12-18#recalls
+  https://openhealthsignals.org/newsletter/2026-12-18#recalls
 - Vascular Guidewire Recall: Heraeus Medical Components Removes Vascular Guidewires.
   http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/vascular-guidewire-recall-heraeus-medical-components-removes-vascular-guidewires
 - Spring Wire Guide Recall: Arrow International Removes Products Containing Spring Wire Guide Components.
   http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide
 - Sumatriptan is under a Class II recall for failed dissolution specifications.
-  http://127.0.0.1:43123/newsletter/2026-12-18#recalls
+  https://openhealthsignals.org/newsletter/2026-12-18#recalls
 
 FAERS data as of 2026-10-28.
 
@@ -120,10 +120,10 @@ Titles and links only. Abstracts are not shown. NCBI disclaimer: https://www.ncb
   J Dermatolog Treat
   https://pubmed.ncbi.nlm.nih.gov/43209053/
 
-Open the dashboard: http://127.0.0.1:43123/
-Read this issue on the site: http://127.0.0.1:43123/newsletter/2026-12-18
-How these numbers are made: http://127.0.0.1:43123/methods
+Open the dashboard: https://openhealthsignals.org/
+Read this issue on the site: https://openhealthsignals.org/newsletter/2026-12-18
+How these numbers are made: https://openhealthsignals.org/methods
 
 Informational only, not medical advice. FAERS reports don't prove a drug caused an event.
 Data: U.S. FDA (open.fda.gov). Not affiliated with or endorsed by FDA.
-You're getting this because you subscribed. Unsubscribe: http://127.0.0.1:43123/unsubscribe
+You're getting this because you subscribed. Unsubscribe: https://openhealthsignals.org/unsubscribe

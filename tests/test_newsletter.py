@@ -888,8 +888,18 @@ def test_duplicate_trial_records_collapse_to_one_study():
     assert "Other study" in titles
 
 
-def test_real_snapshot_mentions_tuberculosis_and_gastrointestinal_haemorrhage():
+def test_latest_snapshot_can_generate_a_briefing():
     snapshot = load_snapshot(ROOT / "data" / "snapshot")
+    issue = compose_issue(snapshot, None, site_url="https://openhealthsignals.org")
+    assert issue["snapshot_generated_at"] == snapshot["manifest"]["generated_at"]
+    assert issue["subject"] and len(issue["subject"]) <= 70
+    assert issue["highlights"] and issue["headline"]
+    assert "viewport" in render_html(issue, unsubscribe_href="https://openhealthsignals.org/unsubscribe")
+
+
+def test_october_snapshot_mentions_tuberculosis_and_gastrointestinal_haemorrhage():
+    # Keep specific editorial expectations independent of the rotating public feed.
+    snapshot = json.loads((ROOT / "tests/fixtures/October2026.json").read_text(encoding="utf8"))
     issue = compose_issue(snapshot, None, site_url="http://127.0.0.1:43123")
     blob = json.dumps(issue).lower()
     assert "tuberculosis" in blob
