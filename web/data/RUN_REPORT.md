@@ -1,6 +1,6 @@
 # Ingestion report
 
-Generated 2026-12-18T22:27:40+00:00.
+Generated 2026-12-20T05:59:11+00:00.
 openFDA extract last updated 2026-10-28.
 FAERS reports in the extract: 21054159.
 

@@ -361,6 +361,30 @@
     },
     {
       "source": "FDA Drugs",
+      "title": "External Engagement with FDA",
+      "link": "http://www.fda.gov/science-research/science-and-research-special-topics/external-engagement-fda",
+      "published": "Fri, 18 Dec 2026 19:22:41 EST",
+      "summary": "External Engagement with FDA",
+      "tags": []
+    },
+    {
+      "source": "FDA Drugs",
+      "title": "Digital Health Technologies for Drug Development: Demonstration Projects",
+      "link": "http://www.fda.gov/science-research/science-and-research-special-topics/digital-health-technologies-drug-development-demonstration-projects",
+      "published": "Fri, 18 Dec 2026 19:22:38 EST",
+      "summary": "Digital Health Technologies for Drug Development Demonstration Projects",
+      "tags": []
+    },
+    {
+      "source": "FDA Drugs",
+      "title": "Digital Health Technologies (DHTs) for Drug Development",
+      "link": "http://www.fda.gov/science-research/science-and-research-special-topics/digital-health-technologies-dhts-drug-development",
+      "published": "Fri, 18 Dec 2026 19:22:35 EST",
+      "summary": "Digital Health Technologies (DHTs) for Drug Development",
+      "tags": []
+    },
+    {
+      "source": "FDA Drugs",
       "title": "Nonprescription (Over-the-Counter) Drugs | Consumer Information",
       "link": "http://www.fda.gov/drugs/buying-using-medicine-safely/nonprescription-over-counter-drugs-consumer-information",
       "published": "Fri, 18 Dec 2026 15:07:38 EST",
@@ -496,38 +520,6 @@
       "tags": []
     },
     {
-      "source": "FDA Drugs",
-      "title": "2027 Meeting Materials, Peripheral and Central Nervous System Drugs Advisory Committee",
-      "link": "http://www.fda.gov/advisory-committees/peripheral-and-central-nervous-system-drugs-advisory-committee/2027-meeting-materials-peripheral-and-central-nervous-system-drugs-advisory-committee",
-      "published": "Wed, 16 Dec 2026 15:12:49 EST",
-      "summary": "This is the main page for the 2027 Meeting Materials, Peripheral and Central Nervous System Drugs Advisory Committee.",
-      "tags": []
-    },
-    {
-      "source": "FDA Drugs",
-      "title": "February 8, 2027| Peripheral and Central Nervous System Drugs Advisory Committee Meeting Announcement - 02/08/2027",
-      "link": "http://www.fda.gov/advisory-committees/advisory-committee-calendar/february-8-2027-peripheral-and-central-nervous-system-drugs-advisory-committee-meeting-announcement",
-      "published": "Wed, 16 Dec 2026 15:11:42 EST",
-      "summary": "This is the February 8, 2027| Peripheral and Central Nervous System Drugs Advisory Committee Meeting Announcement and meeting materials main page.",
-      "tags": []
-    },
-    {
-      "source": "FDA Drugs",
-      "title": "List of Off-Patent, Off-Exclusivity Drugs without an Approved Generic",
-      "link": "http://www.fda.gov/drugs/abbreviated-new-drug-application-anda/list-patent-exclusivity-drugs-without-approved-generic",
-      "published": "Wed, 16 Dec 2026 12:02:22 EST",
-      "summary": "FDA maintains a list of approved new drug application (NDA) drug products that are no longer protected by patents or exclusivities, and for which the FDA has not approved an ANDA referencing that NDA drug product.",
-      "tags": []
-    },
-    {
-      "source": "FDA MedWatch",
-      "title": "Ventilator Correction: React Health Updates Use Instructions, Inspection Procedures for VOCSN Ventilators",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/ventilator-correction-react-health-updates-use-instructions-inspection-procedures-vocsn-ventilators",
-      "published": "Fri, 18 Dec 2026 00:00:00 EST",
-      "summary": "IFT cable connector on VOCSN devices may become unseated and lose communication with internal flow transducer board leading to reboots, System Fault 10 Alarms.",
-      "tags": []
-    },
-    {
       "source": "FDA MedWatch",
       "title": "Hemodialysis System Correction: Outset Medical Updates Use Instructions for the Tablo Console and the TabloCart with Prefiltration Drawer",
       "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/hemodialysis-system-correction-outset-medical-updates-use-instructions-tablo-console-and-tablocart",
@@ -541,6 +533,22 @@
       "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-b-braun-medical-inc-removes-low-volume-bloodlines",
       "published": "Fri, 18 Dec 2026 00:00:00 EST",
       "summary": "Certain B3 low volume bloodlines may leak blood during hemodialysis, risking blood loss, treatment interruption, or microbial contamination.",
+      "tags": []
+    },
+    {
+      "source": "FDA MedWatch",
+      "title": "Ventilator Correction: React Health Updates Use Instructions, Inspection Procedures for VOCSN Ventilators",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/ventilator-correction-react-health-updates-use-instructions-inspection-procedures-vocsn-ventilators",
+      "published": "Fri, 18 Dec 2026 00:00:00 EST",
+      "summary": "IFT cable connector on VOCSN devices may become unseated and lose communication with internal flow transducer board leading to reboots, System Fault 10 Alarms.",
+      "tags": []
+    },
+    {
+      "source": "FDA MedWatch",
+      "title": "Vascular Guidewire Recall: Heraeus Medical Components Removes Vascular Guidewires",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/vascular-guidewire-recall-heraeus-medical-components-removes-vascular-guidewires",
+      "published": "Thu, 17 Dec 2026 00:00:00 EST",
+      "summary": "Vascular guidewire coating may displace or detach and enter patient bloodstream.",
       "tags": []
     },
     {
@@ -561,10 +569,10 @@
     },
     {
       "source": "FDA MedWatch",
-      "title": "Vascular Guidewire Recall: Heraeus Medical Components Removes Vascular Guidewires",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/vascular-guidewire-recall-heraeus-medical-components-removes-vascular-guidewires",
-      "published": "Thu, 17 Dec 2026 00:00:00 EST",
-      "summary": "Vascular guidewire coating may displace or detach and enter patient bloodstream.",
+      "title": "Early Alert: Edwards Lifesciences Removes ECLIPTIS Left Atrial Appendage Exclusion System",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-edwards-lifesciences-removes-ecliptis-left-atrial-appendage-exclusion-system",
+      "published": "Tue, 15 Dec 2026 00:00:00 EST",
+      "summary": "The ECLIPTIS LAA exclusion system clip may be displaced or detach, which could require surgical intervention and increase the risk of stroke and cardiac injury.",
       "tags": []
     },
     {
@@ -573,14 +581,6 @@
       "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/spring-wire-guide-recall-arrow-international-removes-products-containing-spring-wire-guide",
       "published": "Tue, 15 Dec 2026 00:00:00 EST",
       "summary": "Spring Wire Guides containing hydrophilic coating may detach and release particles into the bloodstream, risking embolism.",
-      "tags": []
-    },
-    {
-      "source": "FDA MedWatch",
-      "title": "Early Alert: Edwards Lifesciences Removes ECLIPTIS Left Atrial Appendage Exclusion System",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/early-alert-edwards-lifesciences-removes-ecliptis-left-atrial-appendage-exclusion-system",
-      "published": "Tue, 15 Dec 2026 00:00:00 EST",
-      "summary": "The ECLIPTIS LAA exclusion system clip may be displaced or detach, which could require surgical intervention and increase the risk of stroke and cardiac injury.",
       "tags": []
     },
     {
@@ -601,18 +601,18 @@
     },
     {
       "source": "FDA MedWatch",
-      "title": "Balloon Pump Correction: Datascope/Getinge Updates Use Instructions for Cardiosave Hybrid and Cardiosave Rescue Intra-Aortic Balloon Pump",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-updates-use-instructions-cardiosave-hybrid-and-cardiosave",
-      "published": "Mon, 07 Dec 2026 00:00:00 EST",
-      "summary": "Cardiosave intra-aortic balloon pump software version D.03 may trigger an Autofill Failure Alarm, interrupting therapy and risking hemodynamic instability.",
-      "tags": []
-    },
-    {
-      "source": "FDA MedWatch",
       "title": "Positive Airway Pressure Device Correction: BMC Medical and React Health Update Firmware for Luna G3 APAP Devices",
       "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/positive-airway-pressure-device-correction-bmc-medical-and-react-health-update-firmware-luna-g3-apap",
       "published": "Mon, 07 Dec 2026 00:00:00 EST",
       "summary": "2024 firmware issue caused unexpected error and shutdown in Luna G3 APAP devices; some devices may not have firmware update and should be replaced",
+      "tags": []
+    },
+    {
+      "source": "FDA MedWatch",
+      "title": "Balloon Pump Correction: Datascope/Getinge Updates Use Instructions for Cardiosave Hybrid and Cardiosave Rescue Intra-Aortic Balloon Pump",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/balloon-pump-correction-datascopegetinge-updates-use-instructions-cardiosave-hybrid-and-cardiosave",
+      "published": "Mon, 07 Dec 2026 00:00:00 EST",
+      "summary": "Cardiosave intra-aortic balloon pump software version D.03 may trigger an Autofill Failure Alarm, interrupting therapy and risking hemodynamic instability.",
       "tags": []
     },
     {
@@ -665,18 +665,18 @@
     },
     {
       "source": "FDA MedWatch",
-      "title": "Breathing Systems Recall: Intersurgical Inc. Removes 22mm Smoothbore Breathing Tubes and Systems",
-      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/breathing-systems-recall-intersurgical-inc-removes-22mm-smoothbore-breathing-tubes-and-systems",
-      "published": "Wed, 25 Nov 2026 00:00:00 EST",
-      "summary": "Intersurgical removes 22mm Smoothbore breathing tubes and systems because connectors may detach, causing ventilation loss, brain damage, or death.",
-      "tags": []
-    },
-    {
-      "source": "FDA MedWatch",
       "title": "Insulin Pump Recall: Tandem Diabetes Removes Tandem Mobi Insulin Pumps",
       "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/insulin-pump-recall-tandem-diabetes-removes-tandem-mobi-insulin-pumps",
       "published": "Wed, 25 Nov 2026 00:00:00 EST",
       "summary": "Certain Tandem Mobi insulin pumps may generate false-positive occlusion alarms and incorrectly suspend insulin delivery.",
+      "tags": []
+    },
+    {
+      "source": "FDA MedWatch",
+      "title": "Breathing Systems Recall: Intersurgical Inc. Removes 22mm Smoothbore Breathing Tubes and Systems",
+      "link": "http://www.fda.gov/medical-devices/medical-device-recalls-and-early-alerts/breathing-systems-recall-intersurgical-inc-removes-22mm-smoothbore-breathing-tubes-and-systems",
+      "published": "Wed, 25 Nov 2026 00:00:00 EST",
+      "summary": "Intersurgical removes 22mm Smoothbore breathing tubes and systems because connectors may detach, causing ventilation loss, brain damage, or death.",
       "tags": []
     }
   ]

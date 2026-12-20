@@ -1,0 +1,25 @@
+OPEN HEALTH SIGNALS
+Inflammation Signal Monitor
+Week of 20 December 2026
+
+Open Health Signals, 20 December 2026
+
+FAERS data as of 2026-10-28.
+
+TOP NEW PUBMED PAPERS
+Titles and links only. Abstracts are not shown. NCBI disclaimer: https://www.ncbi.nlm.nih.gov/home/about/policies/
+- Predicting 12-month renal non-response in childhood-onset lupus nephritis: added value of kidney biopsy pathology
+  Pediatr Nephrol
+  https://pubmed.ncbi.nlm.nih.gov/42955329/
+
+- Early renal response and baseline serum albumin in childhood proliferative lupus nephritis managed with a mycophenolate mofetil-first, response-guided strategy
+  Pediatr Nephrol
+  https://pubmed.ncbi.nlm.nih.gov/42895575/
+
+Open the dashboard: https://openhealthsignals.org/
+Read this issue on the site: https://openhealthsignals.org/newsletter/2026-12-20
+How these numbers are made: https://openhealthsignals.org/methods
+
+Informational only, not medical advice. FAERS reports don't prove a drug caused an event.
+Data: U.S. FDA (open.fda.gov). Not affiliated with or endorsed by FDA.
+You're getting this because you subscribed. Unsubscribe: https://openhealthsignals.org/unsubscribe

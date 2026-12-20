@@ -2,6 +2,14 @@
   "product": "Open Health Signals",
   "issues": [
     {
+      "slug": "2026-12-20",
+      "headline": "Open Health Signals, 20 December 2026",
+      "kind": "weekly",
+      "kicker": "Week of 20 December 2026",
+      "subject": "Open Health Signals, 20 December 2026",
+      "snapshot_generated_at": "2026-12-20T05:59:11+00:00"
+    },
+    {
       "slug": "2026-12-18",
       "headline": "Baricitinib: new duodenal ulcer signal; Children's Class I recall",
       "kind": "weekly",

@@ -1,7 +1,7 @@
 {
   "product": "Inflammation Signal Monitor",
   "version": "0.1.0",
-  "generated_at": "2026-12-18T22:27:40+00:00",
+  "generated_at": "2026-12-20T05:59:11+00:00",
   "refresh_cadence": "weekly",
   "spike_grain": "week",
   "disclaimer": "For research and informational purposes only. Not medical advice. Do not stop or change any medication without talking to your doctor. FAERS is a spontaneous-report system with under-reporting, duplicate reports, and no exposure denominator. A disproportionality signal means a reaction was reported more often than expected. It is not an incidence rate. Report adverse events to FDA MedWatch.",
@@ -9,7 +9,7 @@
   "faers_report_total": 21054159,
   "signal_rows": 749,
   "high_signal_rows": 290,
-  "new_high_signals": 4,
+  "new_high_signals": 0,
   "high_signal_baseline_run": false,
   "validation_recovered": 10,
   "validation_tested": 10,

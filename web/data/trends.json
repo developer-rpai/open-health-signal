@@ -107,7 +107,7 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 3444,
+      "count": 3470,
       "partial": true
     },
     {
@@ -117,7 +117,7 @@
       "grain": "week",
       "period": "2026-W35",
       "period_start": "2026-08-24",
-      "count": 46,
+      "count": 47,
       "partial": false
     },
     {
@@ -127,7 +127,7 @@
       "grain": "week",
       "period": "2026-W36",
       "period_start": "2026-08-31",
-      "count": 226,
+      "count": 228,
       "partial": false
     },
     {
@@ -137,7 +137,7 @@
       "grain": "week",
       "period": "2026-W37",
       "period_start": "2026-09-07",
-      "count": 44,
+      "count": 45,
       "partial": false
     },
     {
@@ -147,7 +147,7 @@
       "grain": "week",
       "period": "2026-W38",
       "period_start": "2026-09-14",
-      "count": 50,
+      "count": 51,
       "partial": false
     },
     {
@@ -177,7 +177,7 @@
       "grain": "week",
       "period": "2026-W41",
       "period_start": "2026-10-05",
-      "count": 35,
+      "count": 36,
       "partial": false
     },
     {
@@ -207,7 +207,7 @@
       "grain": "week",
       "period": "2026-W44",
       "period_start": "2026-10-26",
-      "count": 160,
+      "count": 161,
       "partial": false
     },
     {
@@ -227,7 +227,7 @@
       "grain": "week",
       "period": "2026-W46",
       "period_start": "2026-11-09",
-      "count": 40,
+      "count": 42,
       "partial": false
     },
     {
@@ -247,7 +247,7 @@
       "grain": "week",
       "period": "2026-W48",
       "period_start": "2026-11-23",
-      "count": 24,
+      "count": 25,
       "partial": false
     },
     {
@@ -257,7 +257,7 @@
       "grain": "week",
       "period": "2026-W49",
       "period_start": "2026-11-30",
-      "count": 163,
+      "count": 174,
       "partial": false
     },
     {
@@ -377,7 +377,7 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1440,
+      "count": 1443,
       "partial": true
     },
     {
@@ -647,7 +647,7 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1997,
+      "count": 2008,
       "partial": true
     },
     {
@@ -697,7 +697,7 @@
       "grain": "week",
       "period": "2026-W39",
       "period_start": "2026-09-21",
-      "count": 34,
+      "count": 35,
       "partial": false
     },
     {
@@ -767,7 +767,7 @@
       "grain": "week",
       "period": "2026-W46",
       "period_start": "2026-11-09",
-      "count": 19,
+      "count": 20,
       "partial": false
     },
     {
@@ -777,7 +777,7 @@
       "grain": "week",
       "period": "2026-W47",
       "period_start": "2026-11-16",
-      "count": 21,
+      "count": 22,
       "partial": false
     },
     {
@@ -787,7 +787,7 @@
       "grain": "week",
       "period": "2026-W48",
       "period_start": "2026-11-23",
-      "count": 20,
+      "count": 22,
       "partial": false
     },
     {
@@ -797,7 +797,7 @@
       "grain": "week",
       "period": "2026-W49",
       "period_start": "2026-11-30",
-      "count": 95,
+      "count": 99,
       "partial": false
     },
     {
@@ -917,7 +917,7 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1795,
+      "count": 1810,
       "partial": true
     },
     {
@@ -987,7 +987,7 @@
       "grain": "week",
       "period": "2026-W41",
       "period_start": "2026-10-05",
-      "count": 21,
+      "count": 22,
       "partial": false
     },
     {
@@ -997,7 +997,7 @@
       "grain": "week",
       "period": "2026-W42",
       "period_start": "2026-10-12",
-      "count": 24,
+      "count": 25,
       "partial": false
     },
     {
@@ -1017,7 +1017,7 @@
       "grain": "week",
       "period": "2026-W44",
       "period_start": "2026-10-26",
-      "count": 101,
+      "count": 104,
       "partial": false
     },
     {
@@ -1037,7 +1037,7 @@
       "grain": "week",
       "period": "2026-W46",
       "period_start": "2026-11-09",
-      "count": 17,
+      "count": 18,
       "partial": false
     },
     {
@@ -1067,7 +1067,7 @@
       "grain": "week",
       "period": "2026-W49",
       "period_start": "2026-11-30",
-      "count": 125,
+      "count": 131,
       "partial": false
     },
     {
@@ -1187,7 +1187,7 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 2044,
+      "count": 2064,
       "partial": true
     },
     {
@@ -1237,7 +1237,7 @@
       "grain": "week",
       "period": "2026-W39",
       "period_start": "2026-09-21",
-      "count": 43,
+      "count": 44,
       "partial": false
     },
     {
@@ -1247,7 +1247,7 @@
       "grain": "week",
       "period": "2026-W40",
       "period_start": "2026-09-28",
-      "count": 130,
+      "count": 131,
       "partial": false
     },
     {
@@ -1257,7 +1257,7 @@
       "grain": "week",
       "period": "2026-W41",
       "period_start": "2026-10-05",
-      "count": 19,
+      "count": 20,
       "partial": false
     },
     {
@@ -1267,7 +1267,7 @@
       "grain": "week",
       "period": "2026-W42",
       "period_start": "2026-10-12",
-      "count": 17,
+      "count": 20,
       "partial": false
     },
     {
@@ -1277,7 +1277,7 @@
       "grain": "week",
       "period": "2026-W43",
       "period_start": "2026-10-19",
-      "count": 14,
+      "count": 16,
       "partial": false
     },
     {
@@ -1287,7 +1287,7 @@
       "grain": "week",
       "period": "2026-W44",
       "period_start": "2026-10-26",
-      "count": 90,
+      "count": 91,
       "partial": false
     },
     {
@@ -1307,7 +1307,7 @@
       "grain": "week",
       "period": "2026-W46",
       "period_start": "2026-11-09",
-      "count": 17,
+      "count": 18,
       "partial": false
     },
     {
@@ -1317,7 +1317,7 @@
       "grain": "week",
       "period": "2026-W47",
       "period_start": "2026-11-16",
-      "count": 11,
+      "count": 12,
       "partial": false
     },
     {
@@ -1327,7 +1327,7 @@
       "grain": "week",
       "period": "2026-W48",
       "period_start": "2026-11-23",
-      "count": 13,
+      "count": 14,
       "partial": false
     },
     {
@@ -1337,7 +1337,7 @@
       "grain": "week",
       "period": "2026-W49",
       "period_start": "2026-11-30",
-      "count": 99,
+      "count": 106,
       "partial": false
     },
     {
@@ -1457,7 +1457,7 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1600,
+      "count": 1609,
       "partial": true
     },
     {
@@ -1787,7 +1787,7 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1928,
+      "count": 1934,
       "partial": true
     },
     {
@@ -1897,7 +1897,7 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1928,
+      "count": 1933,
       "partial": true
     }
   ],
@@ -2009,7 +2009,7 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 3444,
+      "count": 3470,
       "partial": true
     },
     {
@@ -2019,7 +2019,7 @@
       "grain": "week",
       "period": "2026-W35",
       "period_start": "2026-08-24",
-      "count": 46,
+      "count": 47,
       "partial": false
     },
     {
@@ -2029,7 +2029,7 @@
       "grain": "week",
       "period": "2026-W36",
       "period_start": "2026-08-31",
-      "count": 226,
+      "count": 228,
       "partial": false
     },
     {
@@ -2039,7 +2039,7 @@
       "grain": "week",
       "period": "2026-W37",
       "period_start": "2026-09-07",
-      "count": 44,
+      "count": 45,
       "partial": false
     },
     {
@@ -2049,7 +2049,7 @@
       "grain": "week",
       "period": "2026-W38",
       "period_start": "2026-09-14",
-      "count": 50,
+      "count": 51,
       "partial": false
     },
     {
@@ -2079,7 +2079,7 @@
       "grain": "week",
       "period": "2026-W41",
       "period_start": "2026-10-05",
-      "count": 35,
+      "count": 36,
       "partial": false
     },
     {
@@ -2109,7 +2109,7 @@
       "grain": "week",
       "period": "2026-W44",
       "period_start": "2026-10-26",
-      "count": 160,
+      "count": 161,
       "partial": false
     },
     {
@@ -2129,7 +2129,7 @@
       "grain": "week",
       "period": "2026-W46",
       "period_start": "2026-11-09",
-      "count": 40,
+      "count": 42,
       "partial": false
     },
     {
@@ -2149,7 +2149,7 @@
       "grain": "week",
       "period": "2026-W48",
       "period_start": "2026-11-23",
-      "count": 24,
+      "count": 25,
       "partial": false
     },
     {
@@ -2159,7 +2159,7 @@
       "grain": "week",
       "period": "2026-W49",
       "period_start": "2026-11-30",
-      "count": 163,
+      "count": 174,
       "partial": false
     },
     {
@@ -2279,7 +2279,7 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1440,
+      "count": 1443,
       "partial": true
     },
     {
@@ -2549,7 +2549,7 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1997,
+      "count": 2008,
       "partial": true
     },
     {
@@ -2599,7 +2599,7 @@
       "grain": "week",
       "period": "2026-W39",
       "period_start": "2026-09-21",
-      "count": 34,
+      "count": 35,
       "partial": false
     },
     {
@@ -2669,7 +2669,7 @@
       "grain": "week",
       "period": "2026-W46",
       "period_start": "2026-11-09",
-      "count": 19,
+      "count": 20,
       "partial": false
     },
     {
@@ -2679,7 +2679,7 @@
       "grain": "week",
       "period": "2026-W47",
       "period_start": "2026-11-16",
-      "count": 21,
+      "count": 22,
       "partial": false
     },
     {
@@ -2689,7 +2689,7 @@
       "grain": "week",
       "period": "2026-W48",
       "period_start": "2026-11-23",
-      "count": 20,
+      "count": 22,
       "partial": false
     },
     {
@@ -2699,7 +2699,7 @@
       "grain": "week",
       "period": "2026-W49",
       "period_start": "2026-11-30",
-      "count": 95,
+      "count": 99,
       "partial": false
     },
     {
@@ -2819,7 +2819,7 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1795,
+      "count": 1810,
       "partial": true
     },
     {
@@ -2889,7 +2889,7 @@
       "grain": "week",
       "period": "2026-W41",
       "period_start": "2026-10-05",
-      "count": 21,
+      "count": 22,
       "partial": false
     },
     {
@@ -2899,7 +2899,7 @@
       "grain": "week",
       "period": "2026-W42",
       "period_start": "2026-10-12",
-      "count": 24,
+      "count": 25,
       "partial": false
     },
     {
@@ -2919,7 +2919,7 @@
       "grain": "week",
       "period": "2026-W44",
       "period_start": "2026-10-26",
-      "count": 101,
+      "count": 104,
       "partial": false
     },
     {
@@ -2939,7 +2939,7 @@
       "grain": "week",
       "period": "2026-W46",
       "period_start": "2026-11-09",
-      "count": 17,
+      "count": 18,
       "partial": false
     },
     {
@@ -2969,7 +2969,7 @@
       "grain": "week",
       "period": "2026-W49",
       "period_start": "2026-11-30",
-      "count": 125,
+      "count": 131,
       "partial": false
     },
     {
@@ -3089,7 +3089,7 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 2044,
+      "count": 2064,
       "partial": true
     },
     {
@@ -3139,7 +3139,7 @@
       "grain": "week",
       "period": "2026-W39",
       "period_start": "2026-09-21",
-      "count": 43,
+      "count": 44,
       "partial": false
     },
     {
@@ -3149,7 +3149,7 @@
       "grain": "week",
       "period": "2026-W40",
       "period_start": "2026-09-28",
-      "count": 130,
+      "count": 131,
       "partial": false
     },
     {
@@ -3159,7 +3159,7 @@
       "grain": "week",
       "period": "2026-W41",
       "period_start": "2026-10-05",
-      "count": 19,
+      "count": 20,
       "partial": false
     },
     {
@@ -3169,7 +3169,7 @@
       "grain": "week",
       "period": "2026-W42",
       "period_start": "2026-10-12",
-      "count": 17,
+      "count": 20,
       "partial": false
     },
     {
@@ -3179,7 +3179,7 @@
       "grain": "week",
       "period": "2026-W43",
       "period_start": "2026-10-19",
-      "count": 14,
+      "count": 16,
       "partial": false
     },
     {
@@ -3189,7 +3189,7 @@
       "grain": "week",
       "period": "2026-W44",
       "period_start": "2026-10-26",
-      "count": 90,
+      "count": 91,
       "partial": false
     },
     {
@@ -3209,7 +3209,7 @@
       "grain": "week",
       "period": "2026-W46",
       "period_start": "2026-11-09",
-      "count": 17,
+      "count": 18,
       "partial": false
     },
     {
@@ -3219,7 +3219,7 @@
       "grain": "week",
       "period": "2026-W47",
       "period_start": "2026-11-16",
-      "count": 11,
+      "count": 12,
       "partial": false
     },
     {
@@ -3229,7 +3229,7 @@
       "grain": "week",
       "period": "2026-W48",
       "period_start": "2026-11-23",
-      "count": 13,
+      "count": 14,
       "partial": false
     },
     {
@@ -3239,7 +3239,7 @@
       "grain": "week",
       "period": "2026-W49",
       "period_start": "2026-11-30",
-      "count": 99,
+      "count": 106,
       "partial": false
     },
     {
@@ -3359,7 +3359,7 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1600,
+      "count": 1609,
       "partial": true
     },
     {
@@ -3689,7 +3689,7 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1928,
+      "count": 1934,
       "partial": true
     },
     {
@@ -3799,7 +3799,7 @@
       "grain": "year",
       "period": "2026",
       "period_start": "2026-01-01",
-      "count": 1928,
+      "count": 1933,
       "partial": true
     }
   ],
@@ -5065,11 +5065,11 @@
       "label": "Rheumatoid arthritis",
       "period": "2026-W49",
       "period_start": "2026-11-30",
-      "count": 163,
-      "baseline_mean": 52.125,
-      "baseline_sd": 44.488963,
-      "z": 2.492191,
-      "ratio": 3.127098,
+      "count": 174,
+      "baseline_mean": 52.75,
+      "baseline_sd": 44.618222,
+      "z": 2.7175,
+      "ratio": 3.298578,
       "is_spike": true
     },
     {
@@ -5079,10 +5079,10 @@
       "period": "2026-W50",
       "period_start": "2026-12-07",
       "count": 7,
-      "baseline_mean": 80.466667,
-      "baseline_sd": 69.603845,
-      "z": -1.055497,
-      "ratio": 0.086993,
+      "baseline_mean": 81.866667,
+      "baseline_sd": 70.670126,
+      "z": -1.059382,
+      "ratio": 0.085505,
       "is_spike": false,
       "latest": true,
       "reason": "within_baseline"
@@ -5121,11 +5121,11 @@
       "label": "Ulcerative colitis",
       "period": "2026-W49",
       "period_start": "2026-11-30",
-      "count": 95,
-      "baseline_mean": 34.125,
-      "baseline_sd": 29.347365,
-      "z": 2.074292,
-      "ratio": 2.783883,
+      "count": 99,
+      "baseline_mean": 34.625,
+      "baseline_sd": 29.08086,
+      "z": 2.213655,
+      "ratio": 2.859206,
       "is_spike": true
     },
     {
@@ -5135,10 +5135,10 @@
       "period": "2026-W50",
       "period_start": "2026-12-07",
       "count": 10,
-      "baseline_mean": 47.2,
-      "baseline_sd": 35.591331,
-      "z": -1.045198,
-      "ratio": 0.211864,
+      "baseline_mean": 47.8,
+      "baseline_sd": 35.747527,
+      "z": -1.057416,
+      "ratio": 0.209205,
       "is_spike": false,
       "latest": true,
       "reason": "within_baseline"
@@ -5149,11 +5149,11 @@
       "label": "Psoriasis",
       "period": "2026-W49",
       "period_start": "2026-11-30",
-      "count": 125,
-      "baseline_mean": 27.5,
-      "baseline_sd": 30.047581,
-      "z": 3.244854,
-      "ratio": 4.545455,
+      "count": 131,
+      "baseline_mean": 28.25,
+      "baseline_sd": 31.001152,
+      "z": 3.314393,
+      "ratio": 4.637168,
       "is_spike": true
     },
     {
@@ -5163,10 +5163,10 @@
       "period": "2026-W50",
       "period_start": "2026-12-07",
       "count": 9,
-      "baseline_mean": 43.733333,
-      "baseline_sd": 42.104405,
-      "z": -0.824933,
-      "ratio": 0.205793,
+      "baseline_mean": 44.533333,
+      "baseline_sd": 43.12584,
+      "z": -0.823945,
+      "ratio": 0.202096,
       "is_spike": false,
       "latest": true,
       "reason": "within_baseline"
@@ -5177,11 +5177,11 @@
       "label": "Systemic lupus erythematosus",
       "period": "2026-W49",
       "period_start": "2026-11-30",
-      "count": 99,
-      "baseline_mean": 26.125,
-      "baseline_sd": 26.319127,
-      "z": 2.768899,
-      "ratio": 3.789474,
+      "count": 106,
+      "baseline_mean": 27.375,
+      "baseline_sd": 26.158514,
+      "z": 3.005714,
+      "ratio": 3.872146,
       "is_spike": true
     },
     {
@@ -5191,10 +5191,10 @@
       "period": "2026-W50",
       "period_start": "2026-12-07",
       "count": 7,
-      "baseline_mean": 46.133333,
-      "baseline_sd": 40.335852,
-      "z": -0.970187,
-      "ratio": 0.151734,
+      "baseline_mean": 47.4,
+      "baseline_sd": 40.760275,
+      "z": -0.991161,
+      "ratio": 0.147679,
       "is_spike": false,
       "latest": true,
       "reason": "within_baseline"

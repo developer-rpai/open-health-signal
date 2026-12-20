@@ -1,0 +1,55 @@
+{
+  "product": "Open Health Signals",
+  "slug": "2026-12-20",
+  "cadence": "weekly",
+  "kind": "weekly",
+  "subject": "Open Health Signals, 20 December 2026",
+  "headline": "Open Health Signals, 20 December 2026",
+  "kicker": "Week of 20 December 2026",
+  "intro": "",
+  "highlights": [],
+  "preheader": "",
+  "signal_caveat": "A reporting signal is not proof a drug caused an event.",
+  "snapshot_generated_at": "2026-12-20T05:59:11+00:00",
+  "openfda_last_updated": "2026-10-28",
+  "site_url": "https://openhealthsignals.org",
+  "dashboard_url": "https://openhealthsignals.org/",
+  "archive_path": "/newsletter/2026-12-20",
+  "disclaimer": "For research and informational purposes only. Not medical advice. Do not stop or change any medication without talking to your doctor. FAERS is a spontaneous-report system with under-reporting, duplicate reports, and no exposure denominator. A disproportionality signal means a reaction was reported more often than expected. It is not an incidence rate. Report adverse events to FDA MedWatch.",
+  "fda_caveat": "There is no certainty that the reported event was actually due to the product. The information in these reports has not been scientifically or otherwise verified as to a cause and effect relationship and cannot be used to estimate the incidence of these events.",
+  "research_line": "For research and informational purposes only. Not medical advice. Do not stop or change any medication without talking to your doctor.",
+  "fda_attribution": "Data provided by the U.S. Food and Drug Administration (https://open.fda.gov)",
+  "fda_independence": "This site is not affiliated with or endorsed by the U.S. Food and Drug Administration.",
+  "ncbi_disclaimer_url": "https://www.ncbi.nlm.nih.gov/home/about/policies/",
+  "postal_address": "",
+  "unsubscribe_page": "https://openhealthsignals.org/unsubscribe",
+  "sections": [
+    {
+      "id": "papers",
+      "heading": "Top new PubMed papers",
+      "empty": "None this week.",
+      "note": "Titles and links only. Abstracts are not shown. NCBI disclaimer: https://www.ncbi.nlm.nih.gov/home/about/policies/",
+      "items": [
+        {
+          "title": "Predicting 12-month renal non-response in childhood-onset lupus nephritis: added value of kidney biopsy pathology",
+          "meta": "Pediatr Nephrol",
+          "body": "",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/42955329/",
+          "badge": ""
+        },
+        {
+          "title": "Early renal response and baseline serum albumin in childhood proliferative lupus nephritis managed with a mycophenolate mofetil-first, response-guided strategy",
+          "meta": "Pediatr Nephrol",
+          "body": "",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/42895575/",
+          "badge": ""
+        }
+      ]
+    }
+  ],
+  "delivery": {
+    "mode": "dry-run",
+    "sent": false,
+    "provider": "resend"
+  }
+}
